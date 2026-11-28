@@ -41,6 +41,7 @@ Youth players' full names, results and rankings are published by Badminton Danma
 - **Chat messages** stay in the Google Sheet. A deleted message is only marked deleted (column *slettet*) so it disappears from the app; delete the row in *Beskeder* to remove it completely.
 - **Registrations** stay in the Google Sheet until deleted there. Delete rows in *Tilmeldinger*; the next sync rebuilds `hoebk.db` and `tilmeldinger.json` without them. Git history still contains older versions — to remove something from history entirely, the repo history must be rewritten (ask the maintainer).
 - **Emails:** delete the player's rows in *Spillere*, *Koder* and *Sessioner*.
+- **Trial children (Prøvespillere):** name, team, the parent's email and which sessions the child attended, in `hoebk.proevespillere` on the server. The email is only shown to administrators and only used for one mail with the Conventus signup link after the 2nd trial session. Rows are deleted automatically 14 days after the child appears in the Conventus member list, or 90 days after the last trial session; trainers and administrators can delete a child at any time.
 - **Car pool:** rows in *Kørsel* can be deleted at any time (e.g. after the season); the app only reads the match/tournament being viewed.
 - **A request to be removed from the app:** results come from Badminton Danmark, so a full removal must be raised with them; the club can hide a player by filtering their id in `fetch_holdkampe.py`.
 

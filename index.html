@@ -585,7 +585,7 @@ textarea.inp{resize:vertical;line-height:1.45}
     document.title = title + ' · HØBK';
     updHomeBtn();
     var ab = document.getElementById('adminBtn');   // administration — kun for holdledere og administratorer
-    if (ab) { ab.hidden = !(typeof isLeader === 'function' && (isLeader() || isTrainer())); ab.classList.toggle('on', /^#\/(admin|holdleder|ledere|traenere|oevelser|fremmoede|tilmeld\/(admin|holdleder|traener))/.test(location.hash)); }
+    if (ab) { ab.hidden = !(typeof isLeader === 'function' && (isLeader() || isTrainer())); ab.classList.toggle('on', /^#\/(admin|holdleder|ledere|traenere|oevelser|fremmoede|proeve|tilmeld\/(admin|holdleder|traener))/.test(location.hash)); }
     if (typeof updHelpBtn === 'function') updHelpBtn();
   }
   // "Gør til min forside": en logget-ind bruger kan vælge den side appen åbner på (gemmes på telefonen)
@@ -3410,6 +3410,7 @@ textarea.inp{resize:vertical;line-height:1.45}
     var sess = trSessions(tr.all ? trGroups() : tr.groups), nx = sess[0], nw = nx ? who(nx.eid) : null;
     h += '<span class="lbl">Træninger og øvelser</span>' +
       trCard('#/fremmoede', 'Fremmøde', nx ? 'Næste: ' + esc(trDay(nx.date).toLowerCase() + ' kl. ' + nx.time) + ' · ✓ ' + nw.ja.length + (nw.nej.length ? ' · ✕ ' + nw.nej.length : '') + ' · ' + sess.length + ' træning' + (sess.length === 1 ? '' : 'er') + ' de næste 14 dage' : 'Ingen træninger de næste 14 dage', '#2E8B57') +
+      (tr.ungdom ? trCard('#/proeve', 'Prøvespillere', 'Børn til prøvetræning — kryds af og se, hvem der skal have mail om indmeldelse', '#B7791F') : '') +
       trCard('#/oevelser', 'Øvelsesbanken', (EX.list && !EX.err ? EX.list.length + ' øvelse' + (EX.list.length === 1 ? '' : 'r') + ' · ' : '') + 'Find, del og læg nye øvelser ind', 'var(--accent)');
     if (admin) h += '<span class="lbl">Administration</span>' + trCard('#/traenere', 'Udnævn trænere', 'Ungdoms- og seniortrænere — og hvilke hold de træner', 'var(--ink)');
     return h;
@@ -3427,6 +3428,7 @@ textarea.inp{resize:vertical;line-height:1.45}
     var groups = tr.all ? (TRN.grp ? [TRN.grp] : trGroups()) : tr.groups, h = '';
     if (tr.all) h += '<div style="display:flex;flex-wrap:wrap;gap:6px">' + [['', 'Alle']].concat(trGroups().map(function (g) { return [g, g]; })).map(function (o) {
       return '<button class="chip" data-tx="tgrp:' + esc(o[0]) + '" aria-pressed="' + (TRN.grp === o[0]) + '">' + esc(o[1]) + '</button>'; }).join('') + '</div>';
+    loadPV(false);
     var list = trSessions(groups);
     if (!list.length) h += '<p class="empty">Ingen træninger de næste 14 dage.</p>';
     var day = '';
@@ -3436,9 +3438,20 @@ textarea.inp{resize:vertical;line-height:1.45}
       h += '<div class="evwrap tr"><div class="evtop"><span class="col"><b style="font-size:13px">' + esc(e.time) + '</b></span>' +
         '<span class="col"><b style="font-size:14px">' + esc(e.title) + '</b><span class="xs">' + esc(e.time) + '–' + esc(e.end) + ' · ' + esc(e.team) + '</span></span>' +
         '<span class="pill" style="background:var(--soft)">✓ ' + w.ja.length + (w.nej.length ? ' · ✕ ' + w.nej.length : '') + '</span></div>' +
-        regBlock('training', e.eid, '', true, { id: ME.id, name: ME.name, viewOnly: true }) + '</div>';
+        regBlock('training', e.eid, '', true, { id: ME.id, name: ME.name, viewOnly: true }) + pvSession(e) + '</div>';
     });
     if (list.length) h += '<p class="note">Viser dem der har svaret <i>Kommer</i> eller <i>Kommer ikke</i> i appen (forældre svarer for deres børn).</p>';
+    // Prøvespillere krydses af på dagen eller bagefter — de seneste 7 dages ungdomstræninger
+    var past = [];
+    for (var pi = 7; pi >= 1; pi--) { var pds = iso(addDays(new Date(), -pi)); (EVENTS[pds] || []).forEach(function (e) { if (e.kind === 'training' && e.team === 'Ungdom' && trSessionMatch(e, groups)) past.push(e); }); }
+    if (past.length && PV.kids && !PV.err) {
+      h += '<span class="lbl">Seneste træninger · prøvespillere</span>';
+      past.reverse().forEach(function (e) {
+        h += '<div class="evwrap tr"><div class="evtop"><span class="col"><b style="font-size:13px">' + esc(e.time) + '</b></span><span class="col"><b style="font-size:14px">' + esc(e.title) + '</b><span class="xs">' + esc(trDay(e.date)) + ' · ' + esc(e.time) + '–' + esc(e.end) + '</span></span></div>' + pvSession(e) + '</div>';
+      });
+    }
+    if (PV.err) h += '<div class="warn">' + esc(PV.err) + '</div>';
+    if (PV.kids && !PV.err) h += '<button class="card row" style="min-height:48px;border-left:5px solid #B7791F" data-go="#/proeve"><span class="col"><b style="font-size:14px">Prøvespillere</b><span class="xs">' + PV.kids.length + ' registreret · se status og mail til forældre</span></span><span class="h" style="font-size:20px">›</span></button>';
     return h;
   }
   function trSendMsg() {
@@ -3452,6 +3465,181 @@ textarea.inp{resize:vertical;line-height:1.45}
       if (bad) throw new Error(bad && bad.error === 'Ukendt handling' ? 'Klubbens server skal opdateres først' : (bad && bad.error) || 'Kunne ikke sende');
       TRN.msg = ''; rooms.forEach(function (r) { delete SNAK.msgs[r]; }); toast('Sendt til trænerne'); loadRooms(true);
     }).catch(function (err) { toast(err.message); }).then(function () { TRN.sending = false; route(true); });
+  }
+  // ---- Prøvespillere (#/proeve + afkrydsning i Fremmøde): børn til prøvetræning — to gratis træninger, så mail til forælderen ----
+  // Serveren (script 2026-11-29.1) gemmer navn, forælderens e-mail og hvilke træninger barnet er krydset af til, og sender mailen
+  // med link til indmeldelse i Conventus dagen efter anden prøvetræning — når en administrator har godkendt teksten med en prøvemail.
+  var PV_VER = '2026-11-29';
+  var PV = { kids: null, loading: false, err: '', admin: false, on: false, free: 2, cfg: null, mailLeft: 0, t: 0, form: null, f: {}, saving: false, mf: null, busy: '' };
+  function loadPV(force) {
+    if (PV.loading || !REG.url || !ME || !ME.token || (!force && PV.kids && Date.now() - PV.t < 60000)) return;
+    PV.loading = true;
+    api({ action: 'trialList', token: ME.token }).then(function (r) {
+      PV.loading = false; PV.t = Date.now();
+      if (!r || !r.ok) { PV.err = r && r.error === 'Ukendt handling' ? 'Klubbens server skal opdateres (script ' + PV_VER + '.1), før prøvespillere virker.' : (r && (r.message || r.error)) || 'Kunne ikke hente prøvespillere'; PV.kids = PV.kids || []; }
+      else {
+        PV.err = ''; PV.kids = r.kids || []; PV.admin = !!r.admin; PV.on = !!r.on; PV.free = r.free || 2; PV.mailLeft = r.mailLeft || 0;
+        if (r.cfg) { PV.cfg = r.cfg; if (!PV.mf) PV.mf = { subject: r.cfg.subject, text: r.cfg.text, contact: r.cfg.contact }; }
+      }
+      if (/^#\/(proeve|fremmoede)/.test(location.hash)) route(true);
+    }).catch(function () { PV.loading = false; PV.err = 'Ingen forbindelse'; PV.kids = PV.kids || []; route(true); });
+  }
+  function pvErr(r, fb) { return r && r.error === 'Ukendt handling' ? 'Klubbens server skal opdateres først' : (r && (r.message || r.error)) || fb; }
+  function pvHoldOf(e) { return e.team + (e.hold ? '/' + e.hold : ''); }
+  function pvDate(eid) { return dTxt(String(eid).slice(2, 12)); }
+  function pvStatus(k) {   // mailens status som kort tekst
+    if (k.member) return ['Står i Conventus ✓', '#2E8B57'];
+    if (k.mail === 'sendt') return ['Mail sendt ' + (k.mailAt ? dTxt(iso(new Date(k.mailAt))) : ''), '#2E8B57'];
+    if (k.mail === 'springes over') return ['Får ikke mail', 'var(--muted)'];
+    if (k.mail === 'fejl') return ['Mailen fejlede' + (k.err ? ': ' + k.err : ''), '#C0392B'];
+    if (!k.hasEmail) return ['Mangler forælderens e-mail', '#C0392B'];
+    if (k.count >= PV.free) return [PV.on ? 'Mail sendes dagen efter ' + PV.free + '. træning' : 'Mail venter på, at udsendelsen slås til', '#B7791F'];
+    return [k.count + ' af ' + PV.free + ' prøvetræninger', 'var(--muted)'];
+  }
+  function pvForm(eid, hold) {   // ny prøvespiller (eid: krydses af til den træning med det samme) eller ret (PV.form.id)
+    var F = PV.f, edit = PV.form && PV.form.id, h = '<div class="card" style="padding:12px;display:flex;flex-direction:column;gap:8px;margin-top:8px">';
+    h += '<b style="font-size:14px">' + (edit ? 'Ret prøvespiller' : 'Ny prøvespiller') + '</b>' +
+      '<input id="pvName" data-pvf="name" class="inp" maxlength="80" placeholder="Barnets fulde navn" value="' + esc(F.name || '') + '">' +
+      '<input id="pvEmail" data-pvf="email" class="inp" type="email" inputmode="email" autocomplete="off" maxlength="120" placeholder="' + (edit && !PV.admin && PV.form.hasEmail ? 'E-mail er gemt — skriv en ny for at ændre den' : 'Forælderens e-mail') + '" value="' + esc(F.email || '') + '">';
+    if (edit) {
+      var opts = trGroupOpts().filter(function (g) { return g.split('/')[0] === 'Ungdom'; });
+      if (F.hold && opts.indexOf(F.hold) < 0) opts.unshift(F.hold);
+      h += '<select id="pvHold" data-pvf="hold" class="inp">' + opts.map(function (g) { return '<option value="' + esc(g) + '"' + (F.hold === g ? ' selected' : '') + '>' + esc(trLbl(g)) + '</option>'; }).join('') + '</select>';
+    } else h += '<span class="xs">Hold: ' + esc(trLbl(hold)) + (eid ? (String(eid).slice(2, 12) <= iso(new Date()) ? ' · krydses af som mødt til ' : ' · kan krydses af på dagen: ') + esc(pvDate(eid).toLowerCase()) : '') + '</span>';
+    h += '<span class="xs">E-mailen bruges kun til én mail med link til indmeldelse efter ' + PV.free + '. prøvetræning. Vi sletter barnet igen, når det er meldt ind, eller senest 3 måneder efter sidste prøvetræning.</span>' +
+      '<div class="reg"><button class="rb ja" aria-pressed="true" data-tx="pvsave"' + (PV.saving ? ' disabled' : '') + '>' + (PV.saving ? 'Gemmer …' : 'Gem') + '</button><button class="pl s" data-tx="pvcancel">Annullér</button></div></div>';
+    return h;
+  }
+  // Blok under hver ungdomstræning i Fremmøde: holdets prøvespillere som afkrydsning + "Ny prøvespiller"
+  function pvSession(e) {
+    if (e.team !== 'Ungdom' || !PV.kids || PV.err) return '';
+    var hold = pvHoldOf(e), today = iso(new Date()), can = e.date <= today;
+    var kids = PV.kids.filter(function (k) { return k.sessions.indexOf(e.eid) >= 0 || (!k.member && k.hold === hold && k.count < PV.free + 2); })
+      .sort(function (a, b) { return a.name.localeCompare(b.name, 'da'); });
+    var h = '<div class="col" style="gap:6px;margin-top:8px"><span class="xs" style="font-weight:700;color:var(--ink)">Prøvespillere' + (can ? '' : ' · kan krydses af på dagen') + '</span>';
+    if (kids.length) h += '<div style="display:flex;flex-wrap:wrap;gap:6px">' + kids.map(function (k) {
+      var on = k.sessions.indexOf(e.eid) >= 0;
+      return '<button class="chip" data-tx="pvchk:' + esc(k.id) + '|' + esc(e.eid) + '" aria-pressed="' + on + '"' + (can && PV.busy !== k.id ? '' : ' disabled') + '>' + (on ? '✓ ' : '') + esc(k.name) + ' · ' + k.count + '/' + PV.free + '</button>'; }).join('') + '</div>';
+    if (PV.form && !PV.form.id && PV.form.eid === e.eid) h += pvForm(e.eid, hold);
+    else h += '<button class="pl s" data-tx="pvnew:' + esc(e.eid) + '" style="align-self:flex-start">+ Ny prøvespiller</button>';
+    return h + '</div>';
+  }
+  function viewProeve() {
+    setTab('tilmeld'); setHeader('Prøvespillere', 'Børn til prøvetræning', true);
+    var tr = trainerRole(); if (!tr) return '<p class="empty">Kun for trænere.</p>';
+    loadPV(false);
+    if (!PV.kids) return '<p class="empty">Henter …</p>';
+    var h = PV.err ? '<div class="warn">' + esc(PV.err) + '</div>' : '';
+    h += '<p class="note">Man kan være med til ' + PV.free + ' prøvetræninger, før man skal meldes ind. Kryds prøvespillerne af under <a href="#/fremmoede">Fremmøde</a> — dagen efter ' + PV.free + '. prøvetræning får forælderen en mail med link til indmeldelse i Conventus på barnets hold.</p>';
+    var kids = (PV.kids || []).slice().sort(function (a, b) { return (b.last || '').localeCompare(a.last || '') || a.name.localeCompare(b.name, 'da'); });
+    if (!kids.length && !PV.err) h += '<p class="empty">Ingen prøvespillere endnu.</p>';
+    kids.forEach(function (k) {
+      var st = pvStatus(k);
+      h += '<div class="card" style="padding:12px;display:flex;flex-direction:column;gap:6px;border-left:5px solid ' + st[1] + '">' +
+        '<b style="font-size:14px">' + esc(k.name) + '</b><span class="xs" style="margin-top:-4px">' + esc(trLbl(k.hold || 'Ungdom')) + (PV.admin && k.email ? ' · ' + esc(k.email) : '') + '</span>' +
+        (k.sessions.length ? '<span class="xs">Mødt: ' + k.sessions.map(function (s) { return esc(pvDate(s)); }).join(', ') + '</span>' : '') +
+        '<span class="xs" style="font-weight:700;color:' + st[1] + '">' + esc(st[0]) + '</span>';
+      if (PV.form && PV.form.id === k.id) h += pvForm('', k.hold);
+      else h += '<div class="reg"><button class="pl xs" data-tx="pvedit:' + esc(k.id) + '">Ret</button><button class="pl xs" data-tx="pvdel:' + esc(k.id) + '">Slet</button>' +
+        (PV.admin && k.mail !== 'sendt' && !k.member ? (k.mail === 'springes over' ? '<button class="pl xs" data-tx="pvunskip:' + esc(k.id) + '">Send mail alligevel</button>' : '<button class="pl xs" data-tx="pvskip:' + esc(k.id) + '">Send ikke mail</button>') : '') + '</div>';
+      h += '</div>';
+    });
+    if (PV.admin && PV.cfg && PV.mf) {
+      var M = PV.mf;
+      h += '<span class="lbl">Mail til forældre</span><div class="card" style="padding:12px;display:flex;flex-direction:column;gap:8px">' +
+        '<div class="warn" style="margin:0' + (PV.on ? ';color:#1E6B41;background:#E3F4EA' : '') + '">' + (PV.on ? 'Udsendelsen er slået til. Mails sendes kl. 8–20 dagen efter ' + PV.free + '. prøvetræning.' : 'Udsendelsen er slået fra — ingen forældre får mail. Send en prøve til dig selv, og slå den til, når teksten er godkendt.') + '</div>' +
+        '<span class="xs">Emne</span><input id="pvSubj" data-pvm="subject" class="inp" maxlength="140" value="' + esc(M.subject) + '">' +
+        '<span class="xs">Kontakt-e-mail (indsættes i {kontakt})</span><input id="pvContact" data-pvm="contact" class="inp" type="email" maxlength="120" placeholder="fx ungdomsudvalgets e-mail" value="' + esc(M.contact) + '">' +
+        '<span class="xs">Tekst</span><textarea id="pvText" data-pvm="text" class="inp" rows="14" maxlength="4000">' + esc(M.text) + '</textarea>' +
+        '<span class="xs">Felter: {fornavn}, {navn}, {hold}, {link} (indmeldelse i Conventus på barnets hold — skal være med), {kontakt}, {app}, {klub}. Nederst tilføjes altid, hvorfor de får mailen, og hvornår vi sletter oplysningerne.</span>' +
+        '<div class="reg"><button class="rb" data-tx="pvmsave"' + (PV.busy ? ' disabled' : '') + '>Gem</button><button class="rb ja" aria-pressed="true" data-tx="pvtest"' + (PV.busy ? ' disabled' : '') + '>' + (PV.busy === 'test' ? 'Sender …' : 'Send en prøve til mig') + '</button></div>' +
+        (PV.on ? '<button class="pl s" data-tx="pvoff" style="align-self:flex-start">Slå udsendelsen fra</button>' :
+          PV.cfg.tested ? '<button class="rb ja" aria-pressed="true" data-tx="pvon" style="align-self:flex-start"' + (PV.busy ? ' disabled' : '') + '>Teksten er godkendt — slå udsendelsen til</button>' :
+          '<span class="xs">Udsendelsen kan slås til, når du har sendt en prøve med den gemte tekst.</span>') +
+        '</div>';
+    }
+    return h;
+  }
+  function pvMailGrab() { ['subject', 'contact', 'text'].forEach(function (k) { var el = document.querySelector('[data-pvm="' + k + '"]'); if (el && PV.mf) PV.mf[k] = el.value; }); }
+  function pvClick(k, a) {
+    if (k === 'pvchk') {
+      var p = a.split('|'), kid = (PV.kids || []).filter(function (x) { return x.id === p[0]; })[0]; if (!kid || PV.busy) return;
+      var on = kid.sessions.indexOf(p[1]) < 0; PV.busy = kid.id; route(true);
+      api({ action: 'trialCheck', token: ME.token, id: kid.id, eid: p[1], on: on }).then(function (r) {
+        if (!r || !r.ok) throw new Error(pvErr(r, 'Kunne ikke gemme'));
+        kid.sessions = r.sessions; kid.count = r.count; if (on) kid.last = new Date().toISOString();
+        if (on && r.count === PV.free) toast(kid.name.split(' ')[0] + ' har nu været til ' + PV.free + ' prøvetræninger');
+      }).catch(function (err) { toast(err.message); }).then(function () { PV.busy = ''; route(true); });
+      return;
+    }
+    if (k === 'pvnew') { PV.form = { eid: a }; PV.f = {}; route(true); var n = document.getElementById('pvName'); if (n) n.focus(); return; }
+    if (k === 'pvedit') {
+      var x = (PV.kids || []).filter(function (y) { return y.id === a; })[0]; if (!x) return;
+      PV.form = { id: a, hasEmail: x.hasEmail }; PV.f = { name: x.name, email: x.email || '', hold: x.hold }; route(true); return;
+    }
+    if (k === 'pvcancel') { PV.form = null; PV.f = {}; route(true); return; }
+    if (k === 'pvsave') {
+      if (PV.saving || !PV.form) return;
+      var F = PV.f, name = String(F.name || '').trim().replace(/\s+/g, ' '), email = String(F.email || '').trim();
+      if (name.length < 2 || name.indexOf(' ') < 0) { toast('Skriv barnets fulde navn'); return; }
+      if (email && !/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email)) { toast('Tjek e-mailen'); return; }
+      if (!PV.form.id && !email && !confirm('Uden forælderens e-mail kan appen ikke sende mailen om indmeldelse. Gem alligevel?')) return;
+      var body = { action: 'trialSave', token: ME.token, name: name, email: email }, ev = null;
+      if (PV.form.id) { body.id = PV.form.id; body.hold = F.hold || ''; }
+      else {
+        Object.keys(EVENTS).some(function (d) { return (EVENTS[d] || []).some(function (e) { if (e.eid === PV.form.eid) { ev = e; return true; } }); });
+        body.hold = ev ? pvHoldOf(ev) : 'Ungdom'; if (ev && ev.date <= iso(new Date())) body.eid = ev.eid;
+      }
+      PV.saving = true; route(true);
+      api(body).then(function (r) {
+        if (r && !r.ok && r.id && body.eid) {   // findes allerede → kryds det eksisterende barn af i stedet
+          return api({ action: 'trialCheck', token: ME.token, id: r.id, eid: body.eid, on: true }).then(function (r2) {
+            if (!r2 || !r2.ok) throw new Error(pvErr(r2, 'Kunne ikke gemme')); toast(name + ' fandtes allerede og er krydset af');
+          });
+        }
+        if (!r || !r.ok) throw new Error(pvErr(r, 'Kunne ikke gemme'));
+        toast(body.id ? 'Rettet' : name.split(' ')[0] + ' er registreret' + (body.eid ? ' og krydset af' : ''));
+      }).then(function () { PV.form = null; PV.f = {}; PV.saving = false; loadPV(true); route(true); })
+        .catch(function (err) { PV.saving = false; route(true); toast(err.message); });
+      return;
+    }
+    if (k === 'pvdel') {
+      var d = (PV.kids || []).filter(function (y) { return y.id === a; })[0];
+      if (!d || !confirm('Slet ' + d.name + ' som prøvespiller? Afkrydsningerne slettes også.')) return;
+      api({ action: 'trialDel', token: ME.token, id: a }).then(function (r) {
+        if (!r || !r.ok) throw new Error(pvErr(r, 'Kunne ikke slette'));
+        PV.kids = PV.kids.filter(function (y) { return y.id !== a; }); toast('Slettet'); route(true);
+      }).catch(function (err) { toast(err.message); });
+      return;
+    }
+    if (k === 'pvskip' || k === 'pvunskip') {
+      api({ action: 'trialSkip', token: ME.token, id: a, skip: k === 'pvskip' }).then(function (r) {
+        if (!r || !r.ok) throw new Error(pvErr(r, 'Kunne ikke gemme')); loadPV(true);
+      }).catch(function (err) { toast(err.message); });
+      return;
+    }
+    if (k === 'pvmsave' || k === 'pvtest') {
+      pvMailGrab(); if (PV.busy) return;
+      var M = PV.mf, test = k === 'pvtest';
+      if (M.text.indexOf('{link}') < 0) { toast('Teksten skal indeholde {link}'); return; }
+      PV.busy = test ? 'test' : 'save'; route(true);
+      api({ action: 'trialMail', token: ME.token, subject: M.subject, text: M.text, contact: M.contact, test: test }).then(function (r) {
+        if (!r || !r.ok) throw new Error(pvErr(r, test ? 'Prøven kunne ikke sendes' : 'Kunne ikke gemme'));
+        toast(test ? 'Prøven er sendt til din e-mail' + (r.group ? ' (link til ' + r.group.split(' - ')[0] + ')' : '') : 'Gemt' + (r.on ? '' : ' — udsendelsen er slået fra, til teksten er godkendt'));
+        PV.mf = null; loadPV(true);
+      }).catch(function (err) { toast(err.message); }).then(function () { PV.busy = ''; route(true); });
+      return;
+    }
+    if (k === 'pvon' || k === 'pvoff') {
+      var wait = (PV.kids || []).filter(function (x) { return !x.mail && !x.member && x.hasEmail && x.count >= PV.free; }).length;
+      if (k === 'pvon' && !confirm('Slå udsendelsen til?' + (wait ? ' ' + wait + (wait === 1 ? ' forælder' : ' forældre') + ', hvis barn allerede har været til ' + PV.free + ' prøvetræninger, får mailen inden for den næste time (kl. 8–20).' : '') + ' Derefter får forældre mailen dagen efter barnets ' + PV.free + '. prøvetræning.')) return;
+      PV.busy = 'on'; route(true);
+      api({ action: 'trialMail', token: ME.token, on: k === 'pvon' }).then(function (r) {
+        if (!r || !r.ok) throw new Error(pvErr(r, 'Kunne ikke gemme'));
+        PV.on = !!r.on; toast(PV.on ? 'Udsendelsen er slået til' : 'Udsendelsen er slået fra');
+      }).catch(function (err) { toast(err.message); }).then(function () { PV.busy = ''; route(true); });
+      return;
+    }
   }
   // ---- Administrator: udnævn trænere ----
   function trnGrab() {
@@ -3612,6 +3800,7 @@ textarea.inp{resize:vertical;line-height:1.45}
   }
   function txClick(v) {
     var i = v.indexOf(':'), k = i < 0 ? v : v.slice(0, i), a = i < 0 ? '' : v.slice(i + 1);
+    if (/^pv/.test(k)) { pvClick(k, a); return; }
     if (k === 'to') { var tm = document.getElementById('trMsg'); if (tm) TRN.msg = tm.value; TRN.to = a; route(true); return; }
     if (k === 'send') { trSendMsg(); return; }
     if (k === 'tgrp') { var tm2 = document.getElementById('trMsg'); if (tm2) TRN.msg = tm2.value; TRN.grp = a; route(true); return; }
@@ -4935,6 +5124,7 @@ textarea.inp{resize:vertical;line-height:1.45}
     else if (parts[0] === 'ledere') { html = viewLedere(); }
     else if (parts[0] === 'traenere') { lastTab = 'tilmeld'; html = viewTraenere(); }
     else if (parts[0] === 'fremmoede') { lastTab = 'tilmeld'; html = viewFremmoede(); }
+    else if (parts[0] === 'proeve') { lastTab = 'tilmeld'; html = viewProeve(); }
     else if (parts[0] === 'oevelser' && parts[1] === 'ny') { lastTab = 'tilmeld'; html = viewExForm(''); }
     else if (parts[0] === 'oevelser' && parts[2] === 'ret') { lastTab = 'tilmeld'; html = viewExForm(decodeURIComponent(parts[1] || '')); }
     else if (parts[0] === 'oevelser') { lastTab = 'tilmeld'; html = viewOevelser(); }
@@ -5082,6 +5272,10 @@ textarea.inp{resize:vertical;line-height:1.45}
           .catch(function () { ta.style.position = 'static'; ta.select(); try { document.execCommand('copy'); toast('Kopieret'); } catch (e) { toast('Markér teksten og kopiér'); } });
       });
       var me2 = document.getElementById('markEntered'); if (me2) me2.addEventListener('click', function () { saveLineup(eti, emi, { status: 'indtastet' }, function () { route(true); }); });
+    }
+    if (parts[0] === 'proeve' || parts[0] === 'fremmoede') {   // prøvespillere: behold det skrevne, når siden tegnes igen
+      document.querySelectorAll('[data-pvf]').forEach(function (el) { el.addEventListener('input', function () { PV.f[el.dataset.pvf] = el.value; }); el.addEventListener('change', function () { PV.f[el.dataset.pvf] = el.value; }); });
+      document.querySelectorAll('[data-pvm]').forEach(function (el) { el.addEventListener('input', function () { if (PV.mf) PV.mf[el.dataset.pvm] = el.value; }); });
     }
     if (parts[0] === 'oevelser' && document.getElementById('exQ')) {
       document.getElementById('exQ').addEventListener('input', function (e) { EX.q = e.target.value; route(true); var x = document.getElementById('exQ'); x.focus(); x.setSelectionRange(x.value.length, x.value.length); });
