@@ -2,7 +2,7 @@
 """
 fetch_turneringskampe.py — HØBK-spillernes kampe i individuelle turneringer (program og resultater).
 
-For turneringer i data/turneringer.json, der slutter tidligst for 3 dage siden og starter senest om 12 dage,
+For turneringer i data/turneringer.json, der slutter tidligst for 3 dage siden og starter senest om 21 dage,
 kaldes badmintonplayer.dk's SearchTournamentMatches med klubfilteret (clubid = HØBK). Svaret er HTML med
 rækkerne (kampnr., runde/pulje, spillere, resultat, tidspunkt). Vi gemmer kun kampe med en HØBK-spiller.
 
@@ -113,7 +113,7 @@ def main():
     ap.add_argument("--club", default="1151")
     ap.add_argument("--data", default="data")
     ap.add_argument("--back", type=int, default=3, help="Dage bagud (turneringer der sluttede for nylig — resultater)")
-    ap.add_argument("--ahead", type=int, default=12, help="Dage frem (programmet kommer ca. en uge før)")
+    ap.add_argument("--ahead", type=int, default=21, help="Dage frem (programmet kommer typisk ca. en uge før, nogle tidligere)")
     ap.add_argument("--only", default="", help="Kun disse turnerings-id'er (kommasepareret) — til test")
     opts = ap.parse_args()
 

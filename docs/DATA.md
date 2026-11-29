@@ -234,7 +234,7 @@ FROM registrations GROUP BY player_id ORDER BY changes DESC;
 
 ## `data/turneringskampe.json` — HØBK players' matches in individual tournaments
 
-Written by `fetch_turneringskampe.py` (workflow *HØBK turneringskampe*, three times a day plus every second hour on Saturdays and Sundays). For tournaments in `turneringer.json` with a programme or results link that end at most 3 days ago and start within 12 days, it calls `SearchTournamentMatches` on badmintonplayer.dk with the club filter (1151) — first for the tournament (player list + event tabs), then once per event — and keeps only matches with a Hørsholm player. Player numbers are stripped.
+Written by `fetch_turneringskampe.py` (workflow *HØBK turneringskampe*, three times a day plus every second hour on Saturdays and Sundays). For tournaments in `turneringer.json` with a programme or results link that end at most 3 days ago and start within 21 days, it calls `SearchTournamentMatches` on badmintonplayer.dk with the club filter (1151) — first for the tournament (player list + event tabs), then once per event — and keeps only matches with a Hørsholm player. Player numbers are stripped.
 
 ```jsonc
 {

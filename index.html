@@ -1423,6 +1423,7 @@ textarea.inp{resize:vertical;line-height:1.45}
     });
     return out;
   }
+  function tkDone(m) { if (m.result) return true; if (!m.time) return false; var t = new Date(m.time + ':00'); return Date.now() - t.getTime() > 3 * 3600000; }
   function tkWhen(m) {
     if (m.time) { var d = m.time.slice(0, 10), now = iso(new Date()); return (d === now ? 'I dag' : dTxt(d)) + ' kl. ' + m.time.slice(11, 16); }
     return m.result ? 'Spillet' : 'Tid ikke fastsat endnu';
@@ -1436,7 +1437,8 @@ textarea.inp{resize:vertical;line-height:1.45}
     var res = usA || !m.result ? m.result : m.result.split(',').map(function (x) { return x.split('/').reverse().join('/'); }).join(',');   // resultatet set fra HØBK-spilleren
     return '<div style="display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px 10px;padding:10px 12px;border-top:1px solid var(--line2)">' +
       '<span style="font-size:14px">' + tkSide(us) + ' <span class="xs">mod</span> ' + tkSide(them) + '</span>' +
-      (m.result ? '<b style="font-size:13px;color:' + (won ? '#2E8B57' : won === false ? '#C0392B' : 'inherit') + '">' + (won ? 'V ' : won === false ? 'T ' : '') + esc(res) + '</b>' : '<b style="font-size:13px">' + esc(m.time ? m.time.slice(11, 16) : '–') + '</b>') +
+      (m.result ? '<b style="font-size:13px;color:' + (won ? '#2E8B57' : won === false ? '#C0392B' : 'inherit') + '">' + (won ? 'V ' : won === false ? 'T ' : '') + esc(res) + '</b>'
+        : tkDone(m) ? '<span class="xs" style="font-weight:700;text-align:right">Resultat<br>mangler</span>' : '<b style="font-size:13px">' + esc(m.time ? m.time.slice(11, 16) : '–') + '</b>') +
       '<span class="xs" style="grid-column:1/-1">' + esc(tkWhen(m)) + ' · ' + esc(m.ev) + (m.round ? ' · ' + esc(m.round) : '') + (m.no ? ' · kamp ' + esc(m.no) : '') + '</span></div>';
   }
   function tkBlock(x, link) {
@@ -1458,10 +1460,10 @@ textarea.inp{resize:vertical;line-height:1.45}
       return '<button class="chip" data-tx="tkall:' + o[0] + '" aria-pressed="' + (all === !!o[1]) + '">' + o[1] + '</button>'; }).join('') + '</div>';
     var list = tkList(all), today = iso(new Date());
     if (admin) {   // administratorer: skift mellem kommende og spillede kampe
-      var nUp = 0, nPl = 0; list.forEach(function (x) { x.matches.forEach(function (m) { if (m.result) nPl++; else nUp++; }); });
+      var nUp = 0, nPl = 0; list.forEach(function (x) { x.matches.forEach(function (m) { if (tkDone(m)) nPl++; else nUp++; }); });
       h += '<div class="seg" style="grid-template-columns:1fr 1fr">' + [[0, 'Kommende', nUp], [1, 'Spillede', nPl]].map(function (o) {
         return '<button data-tx="tkplayed:' + o[0] + '" aria-selected="' + (TK.played === !!o[0]) + '">' + o[1] + ' (' + o[2] + ')</button>'; }).join('') + '</div>';
-      var sel = list.map(function (x) { return { t: x.t, matches: x.matches.filter(function (m) { return TK.played ? !!m.result : !m.result; }) }; })
+      var sel = list.map(function (x) { return { t: x.t, matches: x.matches.filter(function (m) { return TK.played ? tkDone(m) : !tkDone(m); }) }; })
         .filter(function (x) { return x.matches.length; });
       if (TK.played) sel.sort(function (a, b) { return (b.t.end || b.t.start).localeCompare(a.t.end || a.t.start); });
       else sel.sort(function (a, b) { return (a.t.start || '').localeCompare(b.t.start || ''); });
