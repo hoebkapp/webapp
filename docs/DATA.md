@@ -231,3 +231,28 @@ WHERE type = 'training' AND status = 'ja' GROUP BY grp;
 SELECT player_name, count(*) - count(DISTINCT event_id) AS changes
 FROM registrations GROUP BY player_id ORDER BY changes DESC;
 ```
+
+## `data/turneringskampe.json` — HØBK players' matches in individual tournaments
+
+Written by `fetch_turneringskampe.py` (workflow *HØBK turneringskampe*, three times a day plus every second hour on Saturdays and Sundays). For tournaments in `turneringer.json` with a programme or results link that end at most 3 days ago and start within 12 days, it calls `SearchTournamentMatches` on badmintonplayer.dk with the club filter (1151) — first for the tournament (player list + event tabs), then once per event — and keeps only matches with a Hørsholm player. Player numbers are stripped.
+
+```jsonc
+{
+  "updated": "2026-11-29T20:22:00Z",
+  "club": "1151",
+  "tournaments": [{
+    "id": "118947", "name": "Kredsmesterskaber Sjælland i Værløse og Solrød", "start": "2026-11-28", "end": "2026-12-01",
+    "url": "https://www.badmintonplayer.dk/DBF/Turnering/VisResultater/#118947,-8",
+    "program": true,                       // at least one match has a time or a result
+    "players": [{ "id": "324944", "name": "…" }],   // HØBK players in the tournament
+    "matches": [{
+      "ev": "Herresingle", "round": "Pulje 1", "no": "",     // event tab, round/pool heading, match number
+      "time": "2026-12-12T12:30",          // Danish time from the programme, "" if none yet
+      "when": "lø 12-12-2026 12:30",       // the programme's own text
+      "a": [{ "id": "…", "name": "…", "club": "Holte", "us": false, "seed": "1" }],   // placeholders ("Vinder af kamp 66") only have name
+      "b": [ … ], "result": "15/12,15/9", "win": "a"   // result as written (side a first), win "a"/"b"/""
+    }]
+  }]
+}
+```
+

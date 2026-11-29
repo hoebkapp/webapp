@@ -1392,6 +1392,74 @@ textarea.inp{resize:vertical;line-height:1.45}
     return h;
   }
   function updTxtOf(s) { var u = new Date(s); return 'opdateret ' + u.getDate() + '. ' + MONS[u.getMonth()]; }
+  // ---- Turneringskampe: HØBK-spillernes kampe og tider i individuelle turneringer (data/turneringskampe.json) ----
+  // Hentes af fetch_turneringskampe.py (GitHub Actions) fra badmintonplayer.dk's program. Forældre ser deres egne børns kampe,
+  // administratorer ser alle HØBK-spillere. Spillere uden forælder i appen ser intet her.
+  var TK = { data: null, loading: false, t: 0, all: false };
+  function loadTK() {
+    if (TK.loading || (TK.data && Date.now() - TK.t < 300000)) return;
+    TK.loading = true;
+    fetch('data/turneringskampe.json' + bustParam(60000)).then(function (r) { return r.ok ? r.json() : null; }).catch(function () { return null; }).then(function (d) {
+      TK.loading = false; TK.t = Date.now(); TK.data = d || { tournaments: [] };
+      if (/^#\/(turneringskampe|turnering\/|tilmeld\/foraelder|admin)/.test(location.hash)) route(true);
+    });
+  }
+  function tkAdmin() { return !!(ME && ME.token && ME.role && ME.role.admin); }
+  function tkKidIds() { return ((ME && ME.token && ME.kids) || []).map(function (k) { return String(k.id); }); }
+  function tkMine(m, ids) { return m.a.concat(m.b).some(function (p) { return p.id && ids.indexOf(String(p.id)) >= 0; }); }
+  // Turneringer med kampe, man må se: [{t, matches}] — all = alle HØBK-spillere (kun administratorer)
+  function tkList(all, onlyT) {
+    if (!TK.data) return [];
+    var ids = tkKidIds(), admin = tkAdmin(), out = [];
+    (TK.data.tournaments || []).forEach(function (t) {
+      if (onlyT && t.id !== onlyT) return;
+      var ms = t.matches.filter(function (m) { return (all && admin) || tkMine(m, ids); });
+      if (ms.length) out.push({ t: t, matches: ms.slice().sort(function (a, b) { return (a.time || '9').localeCompare(b.time || '9'); }) });
+    });
+    return out;
+  }
+  function tkWhen(m) {
+    if (m.time) { var d = m.time.slice(0, 10), now = iso(new Date()); return (d === now ? 'I dag' : dTxt(d)) + ' kl. ' + m.time.slice(11, 16); }
+    return m.result ? 'Spillet' : 'Tid ikke fastsat endnu';
+  }
+  function tkSide(arr) {
+    return arr.map(function (p) { return (p.us ? '<b>' : '') + esc(p.name) + (p.us ? '</b>' : '') + (p.club && !p.us ? ' <span class="xs">' + esc(p.club) + '</span>' : '') + (p.seed ? ' <span class="xs">(' + esc(p.seed) + ')</span>' : ''); }).join(' / ');
+  }
+  function tkMatch(m) {
+    var usA = m.a.some(function (p) { return p.us; }), won = m.win ? (m.win === 'a') === usA : null;
+    var us = usA ? m.a : m.b, them = usA ? m.b : m.a;
+    var res = usA || !m.result ? m.result : m.result.split(',').map(function (x) { return x.split('/').reverse().join('/'); }).join(',');   // resultatet set fra HØBK-spilleren
+    return '<div style="display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px 10px;padding:10px 12px;border-top:1px solid var(--line2)">' +
+      '<span style="font-size:14px">' + tkSide(us) + ' <span class="xs">mod</span> ' + tkSide(them) + '</span>' +
+      (m.result ? '<b style="font-size:13px;color:' + (won ? '#2E8B57' : won === false ? '#C0392B' : 'inherit') + '">' + (won ? 'V ' : won === false ? 'T ' : '') + esc(res) + '</b>' : '<b style="font-size:13px">' + esc(m.time ? m.time.slice(11, 16) : '–') + '</b>') +
+      '<span class="xs" style="grid-column:1/-1">' + esc(tkWhen(m)) + ' · ' + esc(m.ev) + (m.round ? ' · ' + esc(m.round) : '') + (m.no ? ' · kamp ' + esc(m.no) : '') + '</span></div>';
+  }
+  function tkBlock(x, link) {
+    var t = x.t;
+    return '<div class="card" style="overflow:hidden"><div style="padding:12px 12px 8px;display:flex;flex-direction:column;gap:2px">' +
+      (link ? '<button class="pl" data-go="#/turnering/' + encodeURIComponent(t.id) + '" style="align-self:flex-start;text-align:left"><b style="font-size:15px">' + esc(t.name) + ' ›</b></button>' : '') +
+      '<span class="xs">' + esc(dRange(t)) + (t.url ? ' · <a href="' + esc(t.url) + '" target="_blank" rel="noopener">Program på badmintonplayer.dk ↗</a>' : '') + '</span></div>' +
+      x.matches.map(tkMatch).join('') + '</div>';
+  }
+  function viewTurneringskampe() {
+    setTab('tilmeld'); setHeader('Turneringskampe', 'Kampe og tider i individuelle turneringer', true);
+    if (!ME || !ME.token) return '<p class="empty">Log ind på Min side.</p>';
+    var admin = tkAdmin(), ids = tkKidIds();
+    if (!admin && !ids.length) return '<p class="empty">Kun for forældre i appen — vælg dine børn under Min side → Forælder.</p>';
+    loadTK();
+    if (!TK.data) return '<p class="empty">Henter …</p>';
+    var all = admin && (TK.all || !ids.length), h = '';
+    if (admin && ids.length) h += '<div style="display:flex;gap:6px">' + [[0, 'Mine børn'], [1, 'Alle HØBK-spillere']].map(function (o) {
+      return '<button class="chip" data-tx="tkall:' + o[0] + '" aria-pressed="' + (all === !!o[1]) + '">' + o[1] + '</button>'; }).join('') + '</div>';
+    var list = tkList(all), today = iso(new Date());
+    var up = list.filter(function (x) { return (x.t.end || x.t.start) >= today; }), past = list.filter(function (x) { return (x.t.end || x.t.start) < today; });
+    if (!list.length) h += '<p class="empty">' + (all ? 'Ingen HØBK-spillere i turneringer med program lige nu.' : 'Ingen turneringskampe for dine børn lige nu.') + '</p>';
+    if (up.length) h += '<span class="lbl">Kommende og i gang</span>' + up.map(function (x) { return tkBlock(x, true); }).join('');
+    if (past.length) h += '<span class="lbl">Seneste dage</span>' + past.reverse().map(function (x) { return tkBlock(x, true); }).join('');
+    h += '<p class="note">Fra programmet på badmintonplayer.dk — opdateres flere gange om dagen. Programmet offentliggøres typisk ca. en uge før turneringen; tider kan ændre sig på dagen, så tjek altid arrangørens program.' +
+      (TK.data.updated ? ' Senest hentet ' + esc(dTxt(iso(new Date(TK.data.updated)))) + ' kl. ' + esc(new Date(TK.data.updated).toTimeString().slice(0, 5)) + '.' : '') + '</p>';
+    return h;
+  }
   function viewTurnering(id) {
     var t = (D.tours || []).filter(function (x) { return x.id === id; })[0];
     if (!t) { setHeader('Turnering', '', true); return '<p class="empty">Turneringen findes ikke længere i kalenderen.</p>'; }
@@ -1413,6 +1481,11 @@ textarea.inp{resize:vertical;line-height:1.45}
       '<span class="xs">Arrangør: ' + esc(t.organiser) + '. Placering og køretid er beregnet ud fra arrangørens navn — tjek spillestedet i arrangørens indbydelse.</span></div>';
     if ((t.end || t.start || '') >= today && !atHomeHall(t.organiser + ' ' + ((t.place && t.place.name) || ''))) h += rideSection('t:' + t.id, t.organiser + ' · ' + dRange(t), '#/turnering/' + encodeURIComponent(t.id), (ME && ME.kids) || [],
       { youth: t.classes.length > 0 && t.classes.every(function (c) { return /^U\d/.test(c.raw); }) });
+    if (ME && ME.token && (tkAdmin() || tkKidIds().length)) {
+      loadTK();
+      var tkx = tkList(tkAdmin(), t.id)[0];
+      if (tkx) h += '<span class="lbl">' + (tkAdmin() ? 'HØBK-spillernes kampe' : 'Dine børns kampe') + '</span>' + tkBlock(tkx, false);
+    }
     var news = (D.tourNews || {})[t.id] || [];
     if (news.length) h += '<span class="lbl">Nyt</span><div class="card" style="overflow:hidden">' + news.map(function (n, i) {
       return '<div style="display:grid;grid-template-columns:auto minmax(0,1fr);gap:10px;padding:10px 12px;' + (i ? 'border-top:1px solid var(--line2)' : '') + '">' +
@@ -2642,6 +2715,13 @@ textarea.inp{resize:vertical;line-height:1.45}
           : '<span class="xs">Ingen kommende holdkampe.</span>') + '</div>';
     });
     h += '<button class="rb" data-go="#/boern" style="min-height:44px;border-style:dashed;border-color:' + PARENT.bg + ';color:' + PARENT.bg + '">+ Tilføj barn</button>';
+    if (kids.length) {
+      loadTK();
+      var tkn = 0, tkNext = null;
+      tkList(false).forEach(function (x) { x.matches.forEach(function (m) { if (!m.result) { tkn++; if (m.time && m.time.slice(0, 10) >= today && (!tkNext || m.time < tkNext.time)) tkNext = m; } }); });
+      h += '<button class="card row" style="min-height:52px;border-left:5px solid ' + PARENT.bg + '" data-go="#/turneringskampe"><span class="col"><b style="font-size:14px">Turneringskampe</b><span class="xs">' +
+        (tkNext ? 'Næste: ' + esc(tkWhen(tkNext)) + ' · ' + tkn + ' kamp' + (tkn === 1 ? '' : 'e') + ' i programmet' : tkn ? tkn + ' kamp' + (tkn === 1 ? '' : 'e') + ' — tider ikke fastsat endnu' : 'Dine børns kampe og tider, når programmet er ude') + '</span></span><span class="h" style="font-size:20px">›</span></button>';
+    }
     var rooms = roomsFor(function (r) { return kidTeamIds[r.id]; });
     if (rooms.length) h += '<span class="lbl">Chat</span>' + rooms.map(function (r) { return roomRow(r, '💬 ' + r.title + ' · holdchat'); }).join('');
     h += '<p class="note">Kampe dine børn bliver udtaget til, står også i dit Program.</p>';
@@ -2953,6 +3033,7 @@ textarea.inp{resize:vertical;line-height:1.45}
       h += '<span class="lbl">Personer</span>' +
         card('#/holdliste', 'Holdlister', 'Hvem er på hvert hold og i hver træningsgruppe', 'var(--accent)') +
         card('#/traenere', 'Trænere', 'Udnævn ungdoms- og seniortrænere · trænersiden ligger under fanen Træner', '#2E8B57') +
+        card('#/turneringskampe', 'Turneringskampe', 'Alle HØBK-spilleres kampe og tider i individuelle turneringer', '#B7791F') +
         card('#/brugere', 'Registrerede brugere', 'Alle der har logget ind — søg, se roller, børn og sidst aktiv', 'var(--ink)') +
         card('#/daekning', 'Appens dækning pr. hold', 'Hvor mange på hvert træningshold og holdkamp-hold der bruger appen — og invitér resten på mail', '#1F4E86') +
         '<a class="card row" style="min-height:56px;border-left:5px solid var(--ink);text-decoration:none;color:inherit" href="guide.html"><span class="col"><b style="font-size:15px">Oversigt over appen</b><span class="xs">Alle skærme, roller, farver og vejledning — kan deles med udvalgte</span></span><span class="h" style="font-size:20px">↗</span></a>' +
@@ -3925,6 +4006,7 @@ textarea.inp{resize:vertical;line-height:1.45}
     var i = v.indexOf(':'), k = i < 0 ? v : v.slice(0, i), a = i < 0 ? '' : v.slice(i + 1);
     if (/^pv/.test(k)) { pvClick(k, a); return; }
     if (k === 'rost' || k === 'att' || k === 'attper') { roClick(k, a); return; }
+    if (k === 'tkall') { TK.all = a === '1'; route(true); return; }
     if (k === 'to') { var tm = document.getElementById('trMsg'); if (tm) TRN.msg = tm.value; TRN.to = a; route(true); return; }
     if (k === 'send') { trSendMsg(); return; }
     if (k === 'tgrp') { var tm2 = document.getElementById('trMsg'); if (tm2) TRN.msg = tm2.value; TRN.grp = a; route(true); return; }
@@ -5242,6 +5324,7 @@ textarea.inp{resize:vertical;line-height:1.45}
     else if (parts[0] === 'tilmeld') { lastTab = 'tilmeld'; html = viewTilmeld(parts[1]); }
     else if (parts[0] === 'turneringer') { html = viewTurneringer(); }
     else if (parts[0] === 'turnering') { html = viewTurnering(decodeURIComponent(parts[1] || '')); }
+    else if (parts[0] === 'turneringskampe') { lastTab = 'tilmeld'; html = viewTurneringskampe(); }
     else if (parts[0] === 'udtag') { html = viewUdtag(parts[1] !== undefined ? +parts[1] : undefined, parts[2] !== undefined ? +parts[2] : undefined); }
     else if (parts[0] === 'opstilling') { html = viewOpstilling(+parts[1], +parts[2]); }
     else if (parts[0] === 'eksport') { html = viewEksport(+parts[1], +parts[2]); }

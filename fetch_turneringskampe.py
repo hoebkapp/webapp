@@ -1,0 +1,178 @@
+#!/usr/bin/env python3
+"""
+fetch_turneringskampe.py — HØBK-spillernes kampe i individuelle turneringer (program og resultater).
+
+For turneringer i data/turneringer.json, der slutter tidligst for 3 dage siden og starter senest om 12 dage,
+kaldes badmintonplayer.dk's SearchTournamentMatches med klubfilteret (clubid = HØBK). Svaret er HTML med
+rækkerne (kampnr., runde/pulje, spillere, resultat, tidspunkt). Vi gemmer kun kampe med en HØBK-spiller.
+
+Skriver data/turneringskampe.json:
+  {"updated": ISO, "club": "1151", "tournaments": [{"id", "name", "start", "end", "url", "program": bool,
+     "players": [{"id","name"}], "matches": [{"ev","round","no","time","when","a":[{"id","name","club","us"}],"b":[…],
+     "result","win"}]}]}
+  time = "2026-12-13T13:30" (dansk tid) hvis programmet har et tidspunkt, ellers "". when = teksten fra programmet.
+
+Samme data, som badmintonplayer.dk viser offentligt under Turneringsresultater og Program. Spillernumre
+(indeholder fødselsdato) gemmes aldrig. Appen viser kampene til forældre (deres egne børn) og administratorer.
+"""
+import argparse
+import html
+import json
+import os
+import re
+import sys
+import time
+from datetime import date, datetime, timedelta, timezone
+
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import fetch_holdkampe as f  # http(), cookies, headers, PAUSE
+
+EP = f.BASE + "/SportsResults/Components/WebService1.asmx/SearchTournamentMatches"
+REFERER = f.BASE + "/DBF/Turnering/VisResultater/"
+EVENT_RE = re.compile(r"SelectEvent\('(\d+)','(-?\d+)','[^']*','[^']*','(\d+)','[^']*','[^']*'\);\">(.*?)</a>", re.S)
+TIME_RE = re.compile(r"(\d{1,2})-(\d{1,2})-(\d{4})\s+(\d{1,2}):(\d{2})")
+PNO_RE = f.PLAYERNO_RE
+
+
+def clean(s):
+    return re.sub(r"\s+", " ", html.unescape(f.TAG_RE.sub(" ", s or ""))).strip()
+
+
+def call(token, tid, ev, club, retries=2):
+    payload = {"callbackcontextkey": token, "tournamentclassid": int(tid), "tournamenteventid": int(ev), "clubid": str(club),
+               "playerid": 0, "tabnumber": 0, "groupnumber": 0, "locationnumber": 0, "clientselectfunction": ""}
+    last = None
+    for attempt in range(retries + 1):
+        time.sleep(f.PAUSE)
+        try:
+            _, _, body = f.http(EP, data=json.dumps(payload).encode("utf-8"), extra_headers={
+                "Content-Type": "application/json; charset=utf-8", "X-Requested-With": "XMLHttpRequest", "Referer": REFERER})
+            d = json.loads(body).get("d") or {}
+            return PNO_RE.sub("", d.get("Html") or "")
+        except Exception as e:  # noqa — netværk/JSON: prøv igen
+            last = e
+            time.sleep(2 + attempt * 2)
+    print(f"  fejl: turnering {tid} række {ev}: {last}", file=sys.stderr)
+    return None
+
+
+def side(cell):
+    """Spillerne i en celle: [{"id","name","club","us"}]; pladsholdere ("Vinder af kamp 66", "Pulje 1 #1") som {"name"}."""
+    out = []
+    for part in re.split(r"<br\s*/?>", cell or ""):
+        m = f.PLAYER_A_RE.search(part)
+        if m:
+            after = clean(part[m.end():]).lstrip(", ").strip()
+            nm, seed = clean(m.group(2)), ""
+            sm = re.match(r"^\(([^)]*)\)\s*(.*)$", nm)
+            if sm:
+                seed, nm = sm.group(1), sm.group(2)
+            p = {"id": m.group(1), "name": nm, "club": after, "us": bool(f.US_RE.search(after))}
+            if seed:
+                p["seed"] = seed
+            out.append(p)
+        else:
+            t = clean(part)
+            if t:
+                out.append({"name": t})
+    return out
+
+
+def parse_matches(fragment, ev_name):
+    i = fragment.find("matchlist")
+    if i < 0:
+        return []
+    out, rnd = [], ""
+    for row in f.ROW_RE.findall(fragment[i:]):
+        cells = f.CELL_RE.findall(row)
+        if len(cells) == 1:
+            t = clean(cells[0])
+            if t.startswith("BP resultat"):
+                continue
+            rnd = t.split(" - ")[0].strip()
+            continue
+        if len(cells) < 6:
+            continue
+        a, b = side(cells[1]), side(cells[3])
+        if not any(p.get("us") for p in a + b):
+            continue   # kun kampe med en HØBK-spiller
+        when = clean(cells[5])
+        m = TIME_RE.search(when)
+        tm = f"{m.group(3)}-{int(m.group(2)):02d}-{int(m.group(1)):02d}T{int(m.group(4)):02d}:{m.group(5)}" if m else ""
+        win = ""
+        tds = re.findall(r"<td\b([^>]*)>", row)
+        if len(tds) >= 4:
+            win = "a" if "winner" in tds[1] else "b" if "winner" in tds[3] else ""
+        out.append({"ev": ev_name, "round": rnd, "no": clean(cells[0]), "time": tm, "when": when,
+                    "a": a, "b": b, "result": clean(cells[4]), "win": win})
+    return out
+
+
+def main():
+    ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    ap.add_argument("--club", default="1151")
+    ap.add_argument("--data", default="data")
+    ap.add_argument("--back", type=int, default=3, help="Dage bagud (turneringer der sluttede for nylig — resultater)")
+    ap.add_argument("--ahead", type=int, default=12, help="Dage frem (programmet kommer ca. en uge før)")
+    ap.add_argument("--only", default="", help="Kun disse turnerings-id'er (kommasepareret) — til test")
+    opts = ap.parse_args()
+
+    tpath = os.path.join(opts.data, "turneringer.json")
+    out_path = os.path.join(opts.data, "turneringskampe.json")
+    tours = (json.load(open(tpath, encoding="utf-8")).get("tournaments") or []) if os.path.exists(tpath) else []
+    today = date.today()
+    lo, hi = (today - timedelta(days=opts.back)).isoformat(), (today + timedelta(days=opts.ahead)).isoformat()
+    only = [x.strip() for x in opts.only.split(",") if x.strip()]
+    if only:
+        cand = [t for t in tours if t["id"] in only]
+    else:
+        cand = [t for t in tours if (t.get("end") or t.get("start") or "") >= lo and (t.get("start") or "") <= hi
+                and ("program" in (t.get("links") or []) or "resultater" in (t.get("links") or []))]   # uden program: intet at vise endnu
+    print(f"{len(cand)} turneringer mellem {lo} og {hi}")
+
+    token = f.token_from(f.http(REFERER, extra_headers={"Accept": "text/html"})[2])
+    result = []
+    for t in sorted(cand, key=lambda x: (x.get("start") or "", x["id"])):
+        first = call(token, t["id"], 0, opts.club)
+        if first is None:
+            continue
+        players = []
+        for pid, txt in re.findall(r"<option value=\"(\d+)\">(.*?)</option>", first, re.S):
+            nm = clean(txt)
+            if f.US_RE.search(nm) and pid != "0":
+                players.append({"id": pid, "name": re.sub(r"\s*\([^)]*\)\s*$", "", nm)})
+        if not players:
+            continue
+        evs = []
+        for tid, ev, tab, label in EVENT_RE.findall(first):
+            if tab == "0" and int(ev) > 0 and ev not in [e[0] for e in evs]:
+                evs.append((ev, clean(label)))
+        matches = []
+        for ev, label in evs:
+            frag = call(token, t["id"], ev, opts.club)
+            if frag:
+                matches += parse_matches(frag, label)
+        print(f"  {t['id']} {t.get('organiser','')}: {len(players)} HØBK-spillere, {len(evs)} rækker, {len(matches)} kampe")
+        result.append({"id": t["id"], "name": t.get("organiser", ""), "start": t.get("start", ""), "end": t.get("end", ""),
+                       "url": (t.get("urls") or {}).get("program") or (t.get("urls") or {}).get("resultater") or "",
+                       "program": any(m["time"] or m["result"] for m in matches), "players": players, "matches": matches})
+
+    data = {"updated": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"), "club": opts.club, "tournaments": result}
+    old = None
+    if os.path.exists(out_path):
+        try:
+            old = json.load(open(out_path, encoding="utf-8"))
+        except Exception:  # noqa
+            old = None
+    if old and old.get("tournaments") == result:
+        print("Ingen ændringer.")
+        return
+    tmp = out_path + ".tmp"
+    with open(tmp, "w", encoding="utf-8") as fh:
+        json.dump(data, fh, ensure_ascii=False, indent=1)
+    os.replace(tmp, out_path)
+    print(f"Skrev {out_path}: {len(result)} turneringer med HØBK-spillere")
+
+
+if __name__ == "__main__":
+    main()

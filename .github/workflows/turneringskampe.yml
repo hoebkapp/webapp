@@ -1,0 +1,42 @@
+name: HØBK turneringskampe
+
+# HØBK-spillernes kampe og tider i individuelle turneringer (program og resultater fra badmintonplayer.dk)
+# → data/turneringskampe.json. Appen viser dem til forældre (egne børn) og administratorer (alle).
+on:
+  schedule:
+    - cron: "41 5,10,15 * * *"     # ca. 06:41, 11:41, 16:41 dansk vintertid
+    - cron: "11 7-17/2 * * 6,0"    # turneringsdage: hver anden time
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: holdkampe-data
+  cancel-in-progress: false
+
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Hent turneringskampe
+        run: python fetch_turneringskampe.py --club 1151
+
+      - name: Gem
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          [ -f data/turneringskampe.json ] && git add data/turneringskampe.json
+          if git diff --cached --quiet; then
+            echo "Ingen ændringer."
+          else
+            git commit -m "Turneringskampe $(date -u +%Y-%m-%dT%H:%MZ)"
+            for i in 1 2 3 4 5; do git pull --rebase -q origin main && git push && break; echo "Push afvist — prøver igen"; sleep $((i*5)); done
+          fi

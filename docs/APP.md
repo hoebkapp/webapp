@@ -49,7 +49,8 @@ Navigation uses the URL hash, so the browser's back button works and every scree
 | `#/spillere` | Player search with filter chips *Alle / Har spillet / Har rangering / Uden rangering* (remembered, `hoebk_pf`). Administrators also filter by source (*hvor findes spilleren?*, `hoebk_psrc`) and by **training team in Conventus** (*hold i Conventus*: member or leader of the team; not remembered) |
 | `#/spiller/<id>` | Player profile (`id` = badmintonplayer.dk player id), incl. *Turneringer for dit niveau* |
 | `#/turneringer` | All upcoming individual tournaments, chips per age group, sections per level (Elite, Mester, A–D) |
-| `#/turnering/<id>` | One tournament: dates, entry deadline, follow, news, classes per day, **Samkørsel** (until it ends), Hørsholm players whose level fits |
+| `#/turnering/<id>` | One tournament: dates, entry deadline, follow, **HØBK players' matches** (parents: their children's; administrators: all — from `data/turneringskampe.json`), news, classes per day, **Samkørsel** (until it ends), Hørsholm players whose level fits |
+| `#/turneringskampe` | Parents and administrators: *Turneringskampe* — matches, times, opponents and results in individual tournaments from the published programme on badmintonplayer.dk. Parents see their own children (card under Min side → Forælder with the next match); administrators can switch to *Alle HØBK-spillere* (card under Admin → Personer). Players without a parent in the app don't see it |
 | `#/udtag[/<i>/<m>]` | Leaders: pick players for a team's upcoming match |
 | `#/opstilling/<i>/<m>` | Leaders: lineup per game with rule warnings and status |
 | `#/eksport/<i>/<m>` | Leaders: lineup ready to enter on badmintonplayer.dk |
