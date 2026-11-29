@@ -234,7 +234,7 @@ FROM registrations GROUP BY player_id ORDER BY changes DESC;
 
 ## `data/turneringskampe.json` — HØBK players' matches in individual tournaments
 
-Written by `fetch_turneringskampe.py` (workflow *HØBK turneringskampe*, three times a day plus every second hour on Saturdays and Sundays). For tournaments in `turneringer.json` with a programme or results link that end at most 3 days ago and start within 21 days, it calls `SearchTournamentMatches` on badmintonplayer.dk with the club filter (1151) — first for the tournament (player list + event tabs), then once per event — and keeps only matches with a Hørsholm player. Player numbers are stripped.
+Written by `fetch_turneringskampe.py` (workflow *HØBK turneringskampe*, three times a day plus every second hour on Saturdays and Sundays). For tournaments in `turneringer.json` (not abroad) that end at most 3 days ago and start within 21 days: upcoming ones get their participant list from `SearchRegistrationsByClass` (HØBK registrations only; who registered them is not stored; refreshed at most every 20 hours — it works before the list link appears in the season plan); those with a programme or results link get `SearchTournamentMatches` on badmintonplayer.dk with the club filter (1151) — first for the tournament (player list + event tabs), then once per event — and keeps only matches with a Hørsholm player. Player numbers are stripped.
 
 ```jsonc
 {
@@ -245,6 +245,10 @@ Written by `fetch_turneringskampe.py` (workflow *HØBK turneringskampe*, three t
     "url": "https://www.badmintonplayer.dk/DBF/Turnering/VisResultater/#118947,-8",
     "program": true,                       // at least one match has a time or a result
     "players": [{ "id": "324944", "name": "…" }],   // HØBK players in the tournament
+    "deadline": "2026-11-26", "links": ["invitation", "program"],   // copied from turneringer.json
+    "regUrl": "https://www.badmintonplayer.dk/DBF/Turnering/DeltagerListe/115718",
+    "regs": [{ "ev": "Herredouble", "players": [{ "id": "…", "name": "…", "club": "Hørsholm", "us": true }, { … }] }],   // HØBK registrations (participant list)
+    "regAt": "2026-11-29T21:08:34Z",       // when the participant list was fetched (at most once per 20 h)
     "matches": [{
       "ev": "Herresingle", "round": "Pulje 1", "no": "",     // event tab, round/pool heading, match number
       "time": "2026-12-12T12:30",          // Danish time from the programme, "" if none yet

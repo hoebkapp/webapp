@@ -1421,7 +1421,8 @@ textarea.inp{resize:vertical;line-height:1.45}
     (TK.data.tournaments || []).forEach(function (t) {
       if (onlyT && t.id !== onlyT) return;
       var ms = t.matches.filter(function (m) { return (all && admin) || tkMine(m, ids); });
-      if (ms.length) out.push({ t: t, matches: ms.slice().sort(function (a, b) { return (a.time || '9').localeCompare(b.time || '9'); }) });
+      var rg = (t.regs || []).filter(function (r) { return (all && admin) || r.players.some(function (p) { return ids.indexOf(String(p.id)) >= 0; }); });
+      if (ms.length || rg.length) out.push({ t: t, regs: rg, matches: ms.slice().sort(function (a, b) { return (a.time || '9').localeCompare(b.time || '9'); }) });
     });
     return out;
   }
@@ -1443,11 +1444,39 @@ textarea.inp{resize:vertical;line-height:1.45}
         : tkDone(m) ? '<span class="xs" style="font-weight:700;text-align:right">Resultat<br>mangler</span>' : '<b style="font-size:13px">' + esc(m.time ? m.time.slice(11, 16) : '–') + '</b>') +
       '<span class="xs" style="grid-column:1/-1">' + esc(tkWhen(m)) + ' · ' + esc(m.ev) + (m.round ? ' · ' + esc(m.round) : '') + (m.no ? ' · kamp ' + esc(m.no) : '') + '</span></div>';
   }
+  // Programmets status: [tekst, farve]
+  function tkStatus(t, ms) {
+    var today = iso(new Date());
+    if ((t.end || t.start) < today) return ['Afsluttet', 'var(--muted)'];
+    if (t.start <= today) return ['I gang', '#2E8B57'];
+    if (t.program || (ms || []).some(function (m) { return m.time; })) return ['Program offentliggjort', '#2E8B57'];
+    if (t.deadline && t.deadline >= today) return ['Tilmelding åben til ' + dTxt(t.deadline).toLowerCase() + ' · program kommer senere', '#B7791F'];
+    return ['Program ikke offentliggjort endnu', '#B7791F'];
+  }
+  // Tilmeldte HØBK-spillere: én linje pr. spiller med rækker og makker
+  function tkRegs(regs) {
+    var by = {}, order = [];
+    regs.forEach(function (r) {
+      r.players.filter(function (p) { return p.us; }).forEach(function (p) {
+        if (!by[p.id]) { by[p.id] = { name: p.name, evs: [] }; order.push(p.id); }
+        var mates = r.players.filter(function (q) { return q.id !== p.id; }).map(function (q) { return q.name + (q.us ? '' : ' (' + q.club + ')'); });
+        by[p.id].evs.push(r.ev + (mates.length ? ' m. ' + mates.join(', ') : ''));
+      });
+    });
+    order.sort(function (a, b) { return by[a].name.localeCompare(by[b].name, 'da'); });
+    return order.map(function (id) {
+      return '<div style="padding:8px 12px;border-top:1px solid var(--line2);display:flex;flex-direction:column;gap:1px"><b style="font-size:14px">' + esc(by[id].name) + '</b><span class="xs">' + esc(by[id].evs.join(' · ')) + '</span></div>'; }).join('');
+  }
+  function tkRegN(regs) { var ids = {}; regs.forEach(function (r) { r.players.forEach(function (p) { if (p.us) ids[p.id] = 1; }); }); return Object.keys(ids).length; }
   function tkBlock(x, link) {
-    var t = x.t;
+    var t = x.t, st = tkStatus(t, x.matches), today = iso(new Date()), upcoming = (t.end || t.start) >= today;
+    var showRegs = upcoming && (x.regs || []).length && !x.matches.some(function (m) { return m.time; });   // når programmet er ude, står kampene i stedet
     return '<div class="card" style="overflow:hidden"><div style="padding:12px 12px 8px;display:flex;flex-direction:column;gap:2px">' +
       (link ? '<button class="pl" data-go="#/turnering/' + encodeURIComponent(t.id) + '" style="align-self:flex-start;text-align:left"><b style="font-size:15px">' + esc(t.name) + ' ›</b></button>' : '') +
-      '<span class="xs">' + esc(dRange(t)) + (t.url ? ' · <a href="' + esc(t.url) + '" target="_blank" rel="noopener">Program på badmintonplayer.dk ↗</a>' : '') + '</span></div>' +
+      '<span class="xs">' + esc(dRange(t)) + (t.url && (t.program || x.matches.length) ? ' · <a href="' + esc(t.url) + '" target="_blank" rel="noopener">Program på badmintonplayer.dk ↗</a>' : '') + '</span>' +
+      (upcoming ? '<span class="xs" style="font-weight:700;color:' + st[1] + '">' + esc(st[0]) + '</span>' : '') + '</div>' +
+      (showRegs ? '<div class="xs" style="padding:6px 12px;background:var(--soft);font-weight:700">Tilmeldt fra HØBK (' + tkRegN(x.regs) + ')' +
+        (t.regUrl ? ' · <a href="' + esc(t.regUrl) + '" target="_blank" rel="noopener" style="font-weight:400">Deltagerliste ↗</a>' : '') + '</div>' + tkRegs(x.regs) : '') +
       x.matches.map(tkMatch).join('') + '</div>';
   }
   function viewTurneringskampe() {
@@ -1462,15 +1491,17 @@ textarea.inp{resize:vertical;line-height:1.45}
       return '<button class="chip" data-tx="tkall:' + o[0] + '" aria-pressed="' + (all === !!o[1]) + '">' + o[1] + '</button>'; }).join('') + '</div>';
     var list = tkList(all), today = iso(new Date());
     if (admin) {   // administratorer: skift mellem kommende og spillede kampe
-      var nUp = 0, nPl = 0; list.forEach(function (x) { x.matches.forEach(function (m) { if (tkDone(m)) nPl++; else nUp++; }); });
-      h += '<div class="seg" style="grid-template-columns:1fr 1fr">' + [[0, 'Kommende', nUp], [1, 'Spillede', nPl]].map(function (o) {
-        return '<button data-tx="tkplayed:' + o[0] + '" aria-selected="' + (TK.played === !!o[0]) + '">' + o[1] + ' (' + o[2] + ')</button>'; }).join('') + '</div>';
-      var sel = list.map(function (x) { return { t: x.t, matches: x.matches.filter(function (m) { return TK.played ? tkDone(m) : !tkDone(m); }) }; })
-        .filter(function (x) { return x.matches.length; });
+      var isUp = function (x) { return (x.t.end || x.t.start) >= today; };
+      var nUp = list.filter(function (x) { return isUp(x) && (x.regs.length || x.matches.some(function (m) { return !tkDone(m); })); }).length, nPl = 0;
+      list.forEach(function (x) { x.matches.forEach(function (m) { if (tkDone(m)) nPl++; }); });
+      h += '<div class="seg" style="grid-template-columns:1fr 1fr">' + [[0, 'Kommende', nUp + ' turnering' + (nUp === 1 ? '' : 'er')], [1, 'Spillede', nPl + ' kamp' + (nPl === 1 ? '' : 'e')]].map(function (o) {
+        return '<button data-tx="tkplayed:' + o[0] + '" aria-selected="' + (TK.played === !!o[0]) + '">' + o[1] + ' · ' + o[2] + '</button>'; }).join('') + '</div>';
+      var sel = list.map(function (x) { return { t: x.t, regs: TK.played ? [] : x.regs, matches: x.matches.filter(function (m) { return TK.played ? tkDone(m) : !tkDone(m); }) }; })
+        .filter(function (x) { return x.matches.length || (!TK.played && isUp(x) && x.regs.length); });
       if (TK.played) sel.sort(function (a, b) { return (b.t.end || b.t.start).localeCompare(a.t.end || a.t.start); });
       else sel.sort(function (a, b) { return (a.t.start || '').localeCompare(b.t.start || ''); });
       h += sel.length ? sel.map(function (x) { return tkBlock(x, true); }).join('')
-        : '<p class="empty">' + (TK.played ? 'Ingen spillede kampe de seneste dage.' : 'Ingen kommende kampe i programmerne lige nu.') + '</p>';
+        : '<p class="empty">' + (TK.played ? 'Ingen spillede kampe de seneste dage.' : 'Ingen HØBK-spillere tilmeldt turneringer de næste 3 uger.') + '</p>';
     } else {
     var up = list.filter(function (x) { return (x.t.end || x.t.start) >= today; }), past = list.filter(function (x) { return (x.t.end || x.t.start) < today; });
     if (!list.length) h += '<p class="empty">' + (all ? 'Ingen HØBK-spillere i turneringer med program lige nu.' : 'Ingen turneringskampe for dine børn lige nu.') + '</p>';
@@ -2770,8 +2801,10 @@ textarea.inp{resize:vertical;line-height:1.45}
       loadTK();
       var tkn = 0, tkNext = null;
       tkList(false).forEach(function (x) { x.matches.forEach(function (m) { if (!m.result) { tkn++; if (m.time && m.time.slice(0, 10) >= today && (!tkNext || m.time < tkNext.time)) tkNext = m; } }); });
+      var tkReg = tkList(false).filter(function (x) { return x.regs.length && x.t.start >= today; }).sort(function (a, b) { return a.t.start.localeCompare(b.t.start); })[0];
       h += '<button class="card row" style="min-height:52px;border-left:5px solid ' + PARENT.bg + '" data-go="#/turneringskampe"><span class="col"><b style="font-size:14px">Turneringskampe</b><span class="xs">' +
-        (tkNext ? 'Næste: ' + esc(tkWhen(tkNext)) + ' · ' + tkn + ' kamp' + (tkn === 1 ? '' : 'e') + ' i programmet' : tkn ? tkn + ' kamp' + (tkn === 1 ? '' : 'e') + ' — tider ikke fastsat endnu' : 'Dine børns kampe og tider, når programmet er ude') + '</span></span><span class="h" style="font-size:20px">›</span></button>';
+        (tkNext ? 'Næste: ' + esc(tkWhen(tkNext)) + ' · ' + tkn + ' kamp' + (tkn === 1 ? '' : 'e') + ' i programmet' : tkn ? tkn + ' kamp' + (tkn === 1 ? '' : 'e') + ' — tider ikke fastsat endnu'
+          : tkReg ? 'Tilmeldt ' + esc(tkReg.t.name) + ' ' + esc(dRange(tkReg.t)) + ' · program ikke ude endnu' : 'Dine børns kampe og tider, når programmet er ude') + '</span></span><span class="h" style="font-size:20px">›</span></button>';
     }
     var rooms = roomsFor(function (r) { return kidTeamIds[r.id]; });
     if (rooms.length) h += '<span class="lbl">Chat</span>' + rooms.map(function (r) { return roomRow(r, '💬 ' + r.title + ' · holdchat'); }).join('');
