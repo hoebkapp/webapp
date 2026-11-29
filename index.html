@@ -1400,7 +1400,7 @@ textarea.inp{resize:vertical;line-height:1.45}
   // ---- Turneringskampe: HØBK-spillernes kampe og tider i individuelle turneringer (data/turneringskampe.json) ----
   // Hentes af fetch_turneringskampe.py (GitHub Actions) fra badmintonplayer.dk's program. Forældre ser deres egne børns kampe,
   // administratorer ser alle HØBK-spillere. Spillere uden forælder i appen ser intet her.
-  var TK = { data: null, loading: false, t: 0, all: false };
+  var TK = { data: null, loading: false, t: 0, all: false, played: false };
   function loadTK() {
     if (TK.loading || (TK.data && Date.now() - TK.t < 300000)) return;
     TK.loading = true;
@@ -1457,10 +1457,22 @@ textarea.inp{resize:vertical;line-height:1.45}
     if (admin && ids.length) h += '<div style="display:flex;gap:6px">' + [[0, 'Mine børn'], [1, 'Alle HØBK-spillere']].map(function (o) {
       return '<button class="chip" data-tx="tkall:' + o[0] + '" aria-pressed="' + (all === !!o[1]) + '">' + o[1] + '</button>'; }).join('') + '</div>';
     var list = tkList(all), today = iso(new Date());
+    if (admin) {   // administratorer: skift mellem kommende og spillede kampe
+      var nUp = 0, nPl = 0; list.forEach(function (x) { x.matches.forEach(function (m) { if (m.result) nPl++; else nUp++; }); });
+      h += '<div class="seg" style="grid-template-columns:1fr 1fr">' + [[0, 'Kommende', nUp], [1, 'Spillede', nPl]].map(function (o) {
+        return '<button data-tx="tkplayed:' + o[0] + '" aria-selected="' + (TK.played === !!o[0]) + '">' + o[1] + ' (' + o[2] + ')</button>'; }).join('') + '</div>';
+      var sel = list.map(function (x) { return { t: x.t, matches: x.matches.filter(function (m) { return TK.played ? !!m.result : !m.result; }) }; })
+        .filter(function (x) { return x.matches.length; });
+      if (TK.played) sel.sort(function (a, b) { return (b.t.end || b.t.start).localeCompare(a.t.end || a.t.start); });
+      else sel.sort(function (a, b) { return (a.t.start || '').localeCompare(b.t.start || ''); });
+      h += sel.length ? sel.map(function (x) { return tkBlock(x, true); }).join('')
+        : '<p class="empty">' + (TK.played ? 'Ingen spillede kampe de seneste dage.' : 'Ingen kommende kampe i programmerne lige nu.') + '</p>';
+    } else {
     var up = list.filter(function (x) { return (x.t.end || x.t.start) >= today; }), past = list.filter(function (x) { return (x.t.end || x.t.start) < today; });
     if (!list.length) h += '<p class="empty">' + (all ? 'Ingen HØBK-spillere i turneringer med program lige nu.' : 'Ingen turneringskampe for dine børn lige nu.') + '</p>';
     if (up.length) h += '<span class="lbl">Kommende og i gang</span>' + up.map(function (x) { return tkBlock(x, true); }).join('');
     if (past.length) h += '<span class="lbl">Seneste dage</span>' + past.reverse().map(function (x) { return tkBlock(x, true); }).join('');
+    }
     h += '<p class="note">Fra programmet på badmintonplayer.dk — opdateres flere gange om dagen. Programmet offentliggøres typisk ca. en uge før turneringen; tider kan ændre sig på dagen, så tjek altid arrangørens program.' +
       (TK.data.updated ? ' Senest hentet ' + esc(dTxt(iso(new Date(TK.data.updated)))) + ' kl. ' + esc(new Date(TK.data.updated).toTimeString().slice(0, 5)) + '.' : '') + '</p>';
     return h;
@@ -4027,6 +4039,7 @@ textarea.inp{resize:vertical;line-height:1.45}
     if (/^pv/.test(k)) { pvClick(k, a); return; }
     if (k === 'rost' || k === 'att' || k === 'attper') { roClick(k, a); return; }
     if (k === 'tkall') { TK.all = a === '1'; route(true); return; }
+    if (k === 'tkplayed') { TK.played = a === '1'; route(true); return; }
     if (k === 'simple') {
       var onS = a === '1'; if (onS === simpleMode()) return;
       lsSet('hoebk_simple', onS ? '1' : '0');
