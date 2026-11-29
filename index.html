@@ -3665,7 +3665,7 @@ textarea.inp{resize:vertical;line-height:1.45}
     var today = iso(new Date()), can = e.date <= today, kids = R.members.filter(function (m) { return !m.leader; });
     var att = RO.att[e.eid] || [], here = kids.filter(function (m) { return att.indexOf(m.cid) >= 0; }).length;
     var open = RO.open[e.eid] != null ? RO.open[e.eid] : e.date === today;
-    var h = '<div class="col" style="gap:6px;margin-top:8px"><button class="pl s" data-tx="rost:' + esc(e.eid) + '" style="align-self:flex-start" aria-expanded="' + !!open + '">' +
+    var h = '<div class="col" style="gap:6px;margin-top:8px"><button class="rb add" data-tx="rost:' + esc(e.eid) + '" style="align-self:flex-start" aria-expanded="' + !!open + '">' +
       (open ? '▾ ' : '▸ ') + 'Holdet i Conventus · ' + (can && RO.att[e.eid] ? 'mødt ' + here + ' af ' + kids.length : kids.length + ' børn') + '</button>';
     if (open) {
       h += '<span class="xs">' + esc(R.groups.join(' + ')) + (can ? ' · tryk på de børn, der er mødt' : ' · kan krydses af på dagen') + '</span>';
