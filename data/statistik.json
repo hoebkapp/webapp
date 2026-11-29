@@ -1,6 +1,6 @@
 {
- "updated": "2026-11-28T22:00:13+00:00",
- "scriptVersion": "2026-11-26.1",
+ "updated": "2026-11-29T00:00:12+00:00",
+ "scriptVersion": "2026-11-29.1",
  "latest": {
   "players": 95,
   "emails": 88,
@@ -600,6 +600,23 @@
    "admins": 8,
    "parents": 57,
    "date": "2026-11-28"
+  },
+  {
+   "players": 95,
+   "emails": 88,
+   "loggedIn": 130,
+   "active7": 56,
+   "active30": 94,
+   "followers": 28,
+   "teamFollows": 34,
+   "tourFollows": 0,
+   "pushDevices": 12,
+   "pushUsers": 11,
+   "mailOff": 2,
+   "leaders": 9,
+   "admins": 8,
+   "parents": 57,
+   "date": "2026-11-29"
   }
  ]
 }
