@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T20:30:57Z",
+ "updated": "2026-11-29T21:17:13Z",
  "club": "1151",
  "tournaments": [
   {
@@ -7,7 +7,15 @@
    "name": "Kredsmesterskaber Sjælland i Værløse og Solrød",
    "start": "2026-11-28",
    "end": "2026-12-01",
+   "deadline": "2026-11-12",
+   "links": [
+    "deltagere",
+    "invitation",
+    "program",
+    "resultater"
+   ],
    "url": "https://www.badmintonplayer.dk/DBF/Turnering/VisResultater/#118947,-8",
+   "regUrl": "https://www.badmintonplayer.dk/DBF/Turnering/DeltagerListe/118947",
    "program": true,
    "players": [
     {
@@ -709,14 +717,23 @@
      "result": "15/5,15/10",
      "win": "a"
     }
-   ]
+   ],
+   "regs": [],
+   "regAt": ""
   },
   {
    "id": "118959",
    "name": "Kredsmesterskaber Sjælland: Finaler i Herlev",
    "start": "2026-11-28",
    "end": "2026-11-29",
+   "deadline": "2026-11-12",
+   "links": [
+    "deltagere",
+    "program",
+    "resultater"
+   ],
    "url": "https://www.badmintonplayer.dk/DBF/Turnering/VisResultater/#118959,-8",
+   "regUrl": "https://www.badmintonplayer.dk/DBF/Turnering/DeltagerListe/118959",
    "program": true,
    "players": [
     {
@@ -766,14 +783,23 @@
      "result": "15/11,15/7",
      "win": "a"
     }
-   ]
+   ],
+   "regs": [],
+   "regAt": ""
   },
   {
    "id": "118967",
    "name": "Kredsmesterskaber Sjælland i Farum",
    "start": "2026-11-28",
    "end": "2026-11-29",
+   "deadline": "2026-11-12",
+   "links": [
+    "deltagere",
+    "program",
+    "resultater"
+   ],
    "url": "https://www.badmintonplayer.dk/DBF/Turnering/VisResultater/#118967,-8",
+   "regUrl": "https://www.badmintonplayer.dk/DBF/Turnering/DeltagerListe/118967",
    "program": true,
    "players": [
     {
@@ -858,14 +884,23 @@
      "result": "15/13,12/15,15/6",
      "win": "a"
     }
-   ]
+   ],
+   "regs": [],
+   "regAt": ""
   },
   {
    "id": "118970",
    "name": "Kredsmesterskaber Sjælland i Køge",
    "start": "2026-11-28",
    "end": "2026-11-29",
+   "deadline": "2026-11-12",
+   "links": [
+    "deltagere",
+    "program",
+    "resultater"
+   ],
    "url": "https://www.badmintonplayer.dk/DBF/Turnering/VisResultater/#118970,-8",
+   "regUrl": "https://www.badmintonplayer.dk/DBF/Turnering/DeltagerListe/118970",
    "program": true,
    "players": [
     {
@@ -1500,14 +1535,23 @@
      "result": "15/8,15/8",
      "win": "a"
     }
-   ]
+   ],
+   "regs": [],
+   "regAt": ""
   },
   {
    "id": "118971",
    "name": "Kredsmesterskaber Sjælland i Toksværd",
    "start": "2026-11-28",
    "end": "2026-11-29",
+   "deadline": "2026-11-12",
+   "links": [
+    "deltagere",
+    "program",
+    "resultater"
+   ],
    "url": "https://www.badmintonplayer.dk/DBF/Turnering/VisResultater/#118971,-8",
+   "regUrl": "https://www.badmintonplayer.dk/DBF/Turnering/DeltagerListe/118971",
    "program": true,
    "players": [
     {
@@ -1772,14 +1816,23 @@
      "result": "9/15,15/7,15/12",
      "win": "a"
     }
-   ]
+   ],
+   "regs": [],
+   "regAt": ""
   },
   {
    "id": "118976",
    "name": "Kredsmesterskaber Sjælland i Herlev",
    "start": "2026-11-28",
    "end": "2026-11-29",
+   "deadline": "2026-11-12",
+   "links": [
+    "deltagere",
+    "program",
+    "resultater"
+   ],
    "url": "https://www.badmintonplayer.dk/DBF/Turnering/VisResultater/#118976,-8",
+   "regUrl": "https://www.badmintonplayer.dk/DBF/Turnering/DeltagerListe/118976",
    "program": true,
    "players": [
     {
@@ -2391,7 +2444,85 @@
      "result": "15/12,15/11",
      "win": "a"
     }
-   ]
+   ],
+   "regs": [],
+   "regAt": ""
+  },
+  {
+   "id": "115718",
+   "name": "Hørsholm",
+   "start": "2026-12-12",
+   "end": "2026-12-13",
+   "deadline": "2026-11-26",
+   "links": [
+    "invitation",
+    "program",
+    "resultater"
+   ],
+   "url": "https://www.badmintonplayer.dk/DBF/Turnering/VisResultater/#115718,-8",
+   "regUrl": "https://www.badmintonplayer.dk/DBF/Turnering/DeltagerListe/115718",
+   "program": false,
+   "players": [],
+   "matches": [],
+   "regs": [
+    {
+     "ev": "Herresingle",
+     "players": [
+      {
+       "id": "348495",
+       "name": "Alexander Dahl Plougmann",
+       "club": "Hørsholm",
+       "us": true
+      }
+     ]
+    },
+    {
+     "ev": "Damesingle",
+     "players": [
+      {
+       "id": "357024",
+       "name": "Ella Baldvinsson Frewald",
+       "club": "Hørsholm",
+       "us": true
+      }
+     ]
+    },
+    {
+     "ev": "Herredouble",
+     "players": [
+      {
+       "id": "348495",
+       "name": "Alexander Dahl Plougmann",
+       "club": "Hørsholm",
+       "us": true
+      },
+      {
+       "id": "357970",
+       "name": "Oliver Krogshede Møller Madsen",
+       "club": "FKIF Frederiksberg",
+       "us": false
+      }
+     ]
+    },
+    {
+     "ev": "Damedouble",
+     "players": [
+      {
+       "id": "357018",
+       "name": "Bjørg Hartvig",
+       "club": "Humlebæk",
+       "us": false
+      },
+      {
+       "id": "357024",
+       "name": "Ella Baldvinsson Frewald",
+       "club": "Hørsholm",
+       "us": true
+      }
+     ]
+    }
+   ],
+   "regAt": "2026-11-29T21:17:13Z"
   }
  ]
 }
