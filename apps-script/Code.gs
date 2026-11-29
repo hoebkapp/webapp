@@ -2080,7 +2080,9 @@ function relay_(b) {
       var to = clean_(b.to, 2000), subject = clean_(b.subject, 200), body = String(b.body || '').slice(0, 20000);
       if (!to || !subject) return { ok: false, error: 'Mangler modtager eller emne' };
       if (MailApp.getRemainingDailyQuota() < to.split(',').length) return { ok: false, error: 'kvote' };
-      MailApp.sendEmail({ to: to, subject: subject, body: body, name: clean_(b.name, 80) || CLUB });
+      var mo = { to: to, subject: subject, body: body, name: clean_(b.name, 80) || CLUB }, rt = clean_(b.replyTo, 120);
+      if (rt && /^[^\s@,]+@[^\s@,]+\.[^\s@,]{2,}$/.test(rt)) mo.replyTo = rt;   // svar går til fx ungdomsudvalgets e-mail
+      MailApp.sendEmail(mo);
       return { ok: true, left: MailApp.getRemainingDailyQuota() };
     }
     var file = String(b.file || '');
