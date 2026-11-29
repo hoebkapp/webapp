@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29T19:33:29+00:00",
+  "updated": "2026-11-29T19:45:22+00:00",
   "season": "2026",
   "clubID": "1151",
   "source": "badmintonplayer.dk",
@@ -2679,7 +2679,7 @@
       "name": "Hørsholm 3",
       "pulje": "MOT 4+4 Serie 3-4 Pulje 1",
       "label": "MOT 4+4 Serie 3-4",
-      "position": "2",
+      "position": "3",
       "standing": [
         {
           "pos": "1",
@@ -2694,6 +2694,17 @@
         },
         {
           "pos": "2",
+          "team": "Hillerød 2",
+          "teamID": "122727",
+          "isUs": false,
+          "played": "3",
+          "won": "2",
+          "score": "27-9",
+          "sets": "61-24",
+          "points": "7"
+        },
+        {
+          "pos": "3",
           "team": "Hørsholm 3",
           "teamID": "122731",
           "isUs": true,
@@ -2702,17 +2713,6 @@
           "score": "23-13",
           "sets": "48-35",
           "points": "7"
-        },
-        {
-          "pos": "3",
-          "team": "Hillerød 2",
-          "teamID": "122727",
-          "isUs": false,
-          "played": "2",
-          "won": "1",
-          "score": "16-8",
-          "sets": "38-21",
-          "points": "4"
         },
         {
           "pos": "4",
@@ -2763,10 +2763,10 @@
           "team": "Måløv 2",
           "teamID": "122733",
           "isUs": false,
-          "played": "2",
+          "played": "3",
           "won": "0",
-          "score": "8-16",
-          "sets": "20-29",
+          "score": "9-27",
+          "sets": "23-52",
           "points": "1"
         }
       ],
