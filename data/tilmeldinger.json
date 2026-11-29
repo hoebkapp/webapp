@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T07:15:15+00:00",
+ "updated": "2026-11-29T07:30:10+00:00",
  "status": [
   {
    "e": "m:507825",
@@ -975,6 +975,20 @@
    "ts": "2026-11-12T20:02:15.305Z"
   },
   {
+   "e": "t:2026-12-01:Ungdom:Øvede 3",
+   "p": "335593",
+   "n": "Oliver Vedsted Nørrelund",
+   "s": "ja",
+   "ts": "2026-11-29T07:18:20.537Z"
+  },
+  {
+   "e": "t:2026-12-02:Ungdom:Elite 2",
+   "p": "335593",
+   "n": "Oliver Vedsted Nørrelund",
+   "s": "ja",
+   "ts": "2026-11-29T07:18:24.180Z"
+  },
+  {
    "e": "t:2026-12-02:Voksenfjer",
    "p": "n:daniel-lee-skriver",
    "n": "Daniel Lee Skriver",
@@ -987,6 +1001,13 @@
    "n": "Signe Baldvinsson",
    "s": "nej",
    "ts": "2026-11-12T20:02:38.796Z"
+  },
+  {
+   "e": "t:2026-12-03:Ungdom:Øvede 3",
+   "p": "335593",
+   "n": "Oliver Vedsted Nørrelund",
+   "s": "ja",
+   "ts": "2026-11-29T07:18:26.198Z"
   },
   {
    "e": "t:2026-12-04:Ungdom:Bredde 1",
