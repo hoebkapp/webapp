@@ -72,7 +72,7 @@ Team order is fixed in `ORDER` at the top of the script (seniors, motion, youth)
 
 ## Parent view (Forældrevisning)
 
-Logins with children (parents, or players who added children) get a switch at the top of Min side: **Forældrevisning** / **Hele appen**. The choice is stored on the device (`hoebk_simple` = `1`/`0`; default is the full app) and applied by `applySimple()` in `route()` (body class `simple`).
+Logins with children (parents, or players who added children) get a switch at the top of Min side: **Forældrevisning** / **Hele appen**. The choice is stored on the device (`hoebk_simple` = `1`/`0`). Parent-only logins (id `p:…`) start in the parent view: the first time `applySimple()` sees one without a stored choice it sets `hoebk_simple=1`, switches the calendar to *Mit* (unless the user already chose a calendar filter) and shows a one-time notice on Nyt and Min side (*Nyt: Appen er gjort enklere for forældre* — *Fint* / *Vis hele appen*; `hoebk_simple_new`). Players with children start in the full app and applied by `applySimple()` in `route()` (body class `simple`).
 
 In the parent view:
 - The tab bar shows only **Nyt, Kalender, Min side** (Hold, Spillere and Sider are hidden; their pages still open from links).

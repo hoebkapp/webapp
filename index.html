@@ -2402,7 +2402,23 @@ textarea.inp{resize:vertical;line-height:1.45}
   // Vælges på Min side og gemmes på telefonen (hoebk_simple). Kun for logins med børn; den fulde app er altid ét tryk væk.
   function hasKidsMe() { return !!(ME && ME.token && (isParentId(ME.id) || (ME.kids && ME.kids.length))); }
   function simpleMode() { return hasKidsMe() && lsGet('hoebk_simple') === '1'; }
-  function applySimple() { document.body.classList.toggle('simple', simpleMode()); }
+  // Rene forælder-logins (ingen spillerprofil) starter i forældrevisning — én gang, med en besked om ændringen (simpleNote)
+  function applySimple() {
+    if (ME && ME.token && isParentId(ME.id) && !lsGet('hoebk_simple')) {
+      lsSet('hoebk_simple', '1'); lsSet('hoebk_simple_new', '1');
+      if (!CAL.applied) calPreset(CAL_MIT, true);
+    }
+    document.body.classList.toggle('simple', simpleMode());
+  }
+  function simpleNote() {
+    if (!simpleMode() || lsGet('hoebk_simple_new') !== '1') return '';
+    return '<div class="card" style="padding:14px;display:flex;flex-direction:column;gap:8px;border-left:5px solid ' + PARENT.bg + '">' +
+      '<b style="font-size:15px">Nyt: Appen er gjort enklere for forældre</b>' +
+      '<span class="s">Du ser nu kun det, der handler om dine børn: deres kampe og resultater, træning, turneringskampe, chat og klubbens nyheder. ' +
+      'Fanerne er Nyt, Kalender og Min side.</span>' +
+      '<span class="xs">Vil du se alle hold, spillere og sider, kan du altid skifte til <b>Hele appen</b> øverst på Min side.</span>' +
+      '<div class="reg"><button class="rb ja" aria-pressed="true" data-tx="simplenote:ok">Fint</button><button class="pl s" data-tx="simplenote:full">Vis hele appen</button></div></div>';
+  }
   function viewSwitch() {
     if (!hasKidsMe()) return '';
     var on = simpleMode();
@@ -2509,7 +2525,7 @@ textarea.inp{resize:vertical;line-height:1.45}
       var on = sub === x[0], n = badge[x[0]] || 0;
       return '<button class="chip' + (x[0] === 'foraelder' ? ' par' : '') + '" aria-pressed="' + on + '" data-go="#/tilmeld/' + x[0] + '">' + x[1] +
         (n ? ' <span class="badge sm' + (x[0] === 'snak' ? '' : ' warnb') + '">' + n + '</span>' : '') + '</button>'; }).join('') + '</nav>';
-    h = viewSwitch() + h;
+    h = simpleNote() + viewSwitch() + h;
     if (sub === 'snak') return h + minSnak();
     if (sub === 'spiller') return h + minSpiller(P, myTeams);
     if (sub === 'foraelder') return h + minForaelder(parent);
@@ -4040,9 +4056,10 @@ textarea.inp{resize:vertical;line-height:1.45}
     if (k === 'rost' || k === 'att' || k === 'attper') { roClick(k, a); return; }
     if (k === 'tkall') { TK.all = a === '1'; route(true); return; }
     if (k === 'tkplayed') { TK.played = a === '1'; route(true); return; }
+    if (k === 'simplenote') { lsSet('hoebk_simple_new', ''); if (a === 'full') { lsSet('hoebk_simple', '0'); toast('Hele appen er slået til'); } route(true); return; }
     if (k === 'simple') {
       var onS = a === '1'; if (onS === simpleMode()) return;
-      lsSet('hoebk_simple', onS ? '1' : '0');
+      lsSet('hoebk_simple', onS ? '1' : '0'); lsSet('hoebk_simple_new', '');
       if (onS) calPreset(CAL_MIT, true);   // kalenderen viser børnenes hold, træning og aktiviteter
       toast(onS ? 'Forældrevisning: kun det, der handler om dine børn' : 'Hele appen er slået til');
       location.hash = '#/tilmeld/program'; route(true); return;
@@ -5056,7 +5073,7 @@ textarea.inp{resize:vertical;line-height:1.45}
     setTab('nyt'); setHeader('Nyt', 'Nyheder, kommende og resultater · ' + updTxt(), false);
     if (ME && ME.token) loadRooms(false); else loadPub();
     loadActs(false);
-    var h = helpBanner(), news = allNews(), today = iso(new Date());
+    var h = simpleNote() + helpBanner(), news = allNews(), today = iso(new Date());
     if (REG.url && !(ME && ME.token)) h += '<div class="regtwo">' +
       '<button class="card row regcta" data-go="#/tilmeld/spiller"><span class="col"><b style="font-size:15px">Registrér dig som spiller</b>' +
       '<span class="xs">Find dit navn på listen</span></span><span class="h" style="font-size:20px">›</span></button>' +
