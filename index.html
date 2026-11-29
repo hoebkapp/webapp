@@ -120,6 +120,11 @@ nav.tabs{flex:0 0 auto;position:relative;z-index:5;background:#fff;border-top:1p
 nav.tabs .in{max-width:560px;margin:0 auto;display:flex;justify-content:space-evenly;gap:0}
 nav.tabs a{flex:0 1 auto;min-width:44px;padding:0 4px;letter-spacing:-.2px;min-height:54px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;color:var(--muted2);font-size:12px;font-weight:700;text-decoration:none;border-radius:12px}
 nav.tabs a[aria-current=page]{color:var(--ink)}
+body.simple nav.tabs a[data-tab=hold],body.simple nav.tabs a[data-tab=spillere],body.simple nav.tabs a[data-tab=sider]{display:none}
+.viewsw{display:grid;grid-template-columns:1fr 1fr;gap:4px;background:var(--soft);border-radius:12px;padding:4px}
+.viewsw button{border:0;background:none;border-radius:9px;min-height:40px;font:inherit;font-size:13px;font-weight:700;color:var(--muted2);display:flex;flex-direction:column;align-items:center;justify-content:center;line-height:1.15}
+.viewsw button span{font-size:11px;font-weight:600}
+.viewsw button[aria-pressed=true]{background:#fff;color:var(--ink);box-shadow:0 1px 3px rgba(0,0,0,.12)}
 .empty{margin:6px 4px;color:var(--muted);font-size:14px}
 .note{margin:2px 4px;font-size:12px;color:var(--muted)}
 .big{font-family:Archivo,sans-serif;font-weight:800;font-size:36px;line-height:1}
@@ -585,7 +590,7 @@ textarea.inp{resize:vertical;line-height:1.45}
     document.title = title + ' · HØBK';
     updHomeBtn();
     var ab = document.getElementById('adminBtn');   // administration — kun for holdledere og administratorer
-    if (ab) { ab.hidden = !(typeof isLeader === 'function' && (isLeader() || isTrainer())); ab.classList.toggle('on', /^#\/(admin|holdleder|ledere|traenere|oevelser|fremmoede|proeve|tilmeld\/(admin|holdleder|traener))/.test(location.hash)); }
+    if (ab) { ab.hidden = !(typeof isLeader === 'function' && (isLeader() || isTrainer())) || (typeof simpleMode === 'function' && simpleMode()); ab.classList.toggle('on', /^#\/(admin|holdleder|ledere|traenere|oevelser|fremmoede|proeve|tilmeld\/(admin|holdleder|traener))/.test(location.hash)); }
     if (typeof updHelpBtn === 'function') updHelpBtn();
   }
   // "Gør til min forside": en logget-ind bruger kan vælge den side appen åbner på (gemmes på telefonen)
@@ -2381,6 +2386,17 @@ textarea.inp{resize:vertical;line-height:1.45}
   // ---- Første besøg: vælg Spiller / Spiller og forælder / Forælder / Gæst (gemmes på telefonen) ----
   function lsGet(k) { try { return localStorage.getItem(k) || ''; } catch (e) { return ''; } }
   function lsSet(k, v) { try { if (v) localStorage.setItem(k, v); else localStorage.removeItem(k); } catch (e) {} }
+  // ---- Forældrevisning: en enkel udgave af appen for forældre (Nyt, Kalender, Min side med Program/Forælder/Chat) ----
+  // Vælges på Min side og gemmes på telefonen (hoebk_simple). Kun for logins med børn; den fulde app er altid ét tryk væk.
+  function hasKidsMe() { return !!(ME && ME.token && (isParentId(ME.id) || (ME.kids && ME.kids.length))); }
+  function simpleMode() { return hasKidsMe() && lsGet('hoebk_simple') === '1'; }
+  function applySimple() { document.body.classList.toggle('simple', simpleMode()); }
+  function viewSwitch() {
+    if (!hasKidsMe()) return '';
+    var on = simpleMode();
+    return '<div class="viewsw" role="group" aria-label="Visning"><button data-tx="simple:1" aria-pressed="' + on + '">Forældrevisning<span>kun det, der handler om dine børn</span></button>' +
+      '<button data-tx="simple:0" aria-pressed="' + !on + '">Hele appen<span>alle hold, spillere og sider</span></button></div>';
+  }
   function needWelcome() { return !!REG.url && !(ME && ME.token) && !lsGet('hoebk_welcome'); }
   function viewWelcome() {
     setTab('nyt'); setHeader('Velkommen til HØBK', 'Hvordan vil du bruge appen?', false);
@@ -2470,8 +2486,10 @@ textarea.inp{resize:vertical;line-height:1.45}
     var roles = myRoles(), hasPl = roles.some(function (r) { return r[0] === 'spiller'; });
     // Spillere ser deres spillerside først; forældre uden spillerprofil starter på Program
     var tabs = (hasPl ? [['spiller', 'Min spillerside']] : []).concat([['program', 'Program'], ['snak', 'Chat']], roles.filter(function (r) { return r[0] !== 'spiller'; }));
+    var simple = simpleMode();
+    if (simple) tabs = [['program', 'Program'], ['foraelder', 'Mine børn'], ['snak', 'Chat']];   // forældrevisning: kun det, der handler om børnene
     if (sub === 'profil') sub = roles.length ? roles[0][0] : 'program';   // gammel adresse
-    if (!sub) sub = hasPl ? 'spiller' : 'program';
+    if (!sub) sub = hasPl && !simple ? 'spiller' : 'program';
     if (!tabs.some(function (t) { return t[0] === sub; })) sub = tabs[0][0];
     var unreadRooms = (SNAK.rooms || []).reduce(function (n, r) { return n + (r.muted || r.extra ? 0 : unread(r)); }, 0);
     var badge = { snak: unreadRooms, holdleder: missingSelections(), admin: adminChatUnread() + fbOpen(), traener: trUnread() };
@@ -2479,6 +2497,7 @@ textarea.inp{resize:vertical;line-height:1.45}
       var on = sub === x[0], n = badge[x[0]] || 0;
       return '<button class="chip' + (x[0] === 'foraelder' ? ' par' : '') + '" aria-pressed="' + on + '" data-go="#/tilmeld/' + x[0] + '">' + x[1] +
         (n ? ' <span class="badge sm' + (x[0] === 'snak' ? '' : ' warnb') + '">' + n + '</span>' : '') + '</button>'; }).join('') + '</nav>';
+    h = viewSwitch() + h;
     if (sub === 'snak') return h + minSnak();
     if (sub === 'spiller') return h + minSpiller(P, myTeams);
     if (sub === 'foraelder') return h + minForaelder(parent);
@@ -2726,6 +2745,7 @@ textarea.inp{resize:vertical;line-height:1.45}
     if (rooms.length) h += '<span class="lbl">Chat</span>' + rooms.map(function (r) { return roomRow(r, '💬 ' + r.title + ' · holdchat'); }).join('');
     h += '<p class="note">Kampe dine børn bliver udtaget til, står også i dit Program.</p>';
     if (parent) h += groupsBlock() + followBlock(kidTeams()) + settingsBlock();   // ren forælder: ingen Spiller-fane
+    else if (simpleMode()) h += settingsBlock();   // forældrevisning: Spiller-fanen er skjult, men indstillinger og log ud skal kunne findes
     return h;
   }
   // ---- Min side · Holdleder ----
@@ -4007,6 +4027,13 @@ textarea.inp{resize:vertical;line-height:1.45}
     if (/^pv/.test(k)) { pvClick(k, a); return; }
     if (k === 'rost' || k === 'att' || k === 'attper') { roClick(k, a); return; }
     if (k === 'tkall') { TK.all = a === '1'; route(true); return; }
+    if (k === 'simple') {
+      var onS = a === '1'; if (onS === simpleMode()) return;
+      lsSet('hoebk_simple', onS ? '1' : '0');
+      if (onS) calPreset(CAL_MIT, true);   // kalenderen viser børnenes hold, træning og aktiviteter
+      toast(onS ? 'Forældrevisning: kun det, der handler om dine børn' : 'Hele appen er slået til');
+      location.hash = '#/tilmeld/program'; route(true); return;
+    }
     if (k === 'to') { var tm = document.getElementById('trMsg'); if (tm) TRN.msg = tm.value; TRN.to = a; route(true); return; }
     if (k === 'send') { trSendMsg(); return; }
     if (k === 'tgrp') { var tm2 = document.getElementById('trMsg'); if (tm2) TRN.msg = tm2.value; TRN.grp = a; route(true); return; }
@@ -5026,12 +5053,13 @@ textarea.inp{resize:vertical;line-height:1.45}
     h += news.length ? news.slice(0, 3).map(newsCard).join('') : '<p class="empty">' + ((ME && ME.token ? SNAK.rooms : SNAK.pub) || !REG.url ? 'Ingen nyheder lige nu.' : 'Henter …') + '</p>';
     if (SNAK.canNews) h += '<button class="rb" style="align-self:flex-start;min-height:42px" data-go="#/nyheder/ny">+ Skriv en nyhed</button>';
     var next = []; for (var i = 0; i < 14; i++) next.push(iso(addDays(new Date(), i)));
-    var up = dayGroups(next, function (e) { return (e.kind === 'match' && !e.result) || e.kind === 'akt' || e.kind === 'plan'; }, 12);
+    var simple = simpleMode(), mineT = simple ? myTeamLabels() : null;   // forældrevisning: kun børnenes (og fulgte) hold
+    var up = dayGroups(next, function (e) { return (e.kind === 'match' && !e.result && (!simple || mineT[e.team])) || e.kind === 'akt' || e.kind === 'plan'; }, 12);
     h += '<div style="display:flex;justify-content:space-between;align-items:baseline"><span class="lbl">Det sker de næste 14 dage</span><button class="pl xs" data-go="#/kalender/uge/' + today + '">Kalender ›</button></div>' +
       (up.n ? up.h : '<p class="empty">Ingen kampe eller aktiviteter de næste 14 dage.</p>');
     var back = []; for (var j = 0; j < 30; j++) back.push(iso(addDays(new Date(), -j)));
-    var res = dayGroups(back, function (e) { return e.kind === 'match' && !!e.result; }, 10);
-    h += '<div style="display:flex;justify-content:space-between;align-items:baseline"><span class="lbl">Seneste resultater</span><button class="pl xs" data-go="#/hold">Alle hold ›</button></div>' +
+    var res = dayGroups(back, function (e) { return e.kind === 'match' && !!e.result && (!simple || mineT[e.team]); }, 10);
+    h += '<div style="display:flex;justify-content:space-between;align-items:baseline"><span class="lbl">Seneste resultater' + (simple ? ' · dine børns hold' : '') + '</span>' + (simple ? '' : '<button class="pl xs" data-go="#/hold">Alle hold ›</button>') + '</div>' +
       (res.n ? res.h : '<p class="empty">Ingen resultater de sidste 30 dage.</p>');
     return h;
   }
@@ -5302,6 +5330,7 @@ textarea.inp{resize:vertical;line-height:1.45}
   var lastTab = 'hold';
   function route(keepScroll) {
     if (!D) return;
+    applySimple();
     var y = $main.scrollTop;
     var parts = (location.hash || '#/nyt').replace(/^#\/?/, '').split('/');
     if (parts[0] === 'chat') parts[0] = 'snak';   // #/chat/… er det samme som #/snak/… (gamle links fra notifikationer)

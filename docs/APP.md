@@ -70,6 +70,16 @@ Navigation uses the URL hash, so the browser's back button works and every scree
 
 Team order is fixed in `ORDER` at the top of the script (seniors, motion, youth). A team not listed there goes last — add new team labels to `ORDER` when a new division appears.
 
+## Parent view (Forældrevisning)
+
+Logins with children (parents, or players who added children) get a switch at the top of Min side: **Forældrevisning** / **Hele appen**. The choice is stored on the device (`hoebk_simple` = `1`/`0`; default is the full app) and applied by `applySimple()` in `route()` (body class `simple`).
+
+In the parent view:
+- The tab bar shows only **Nyt, Kalender, Min side** (Hold, Spillere and Sider are hidden; their pages still open from links).
+- Min side has only **Program, Mine børn** (the Forælder page, incl. *Turneringskampe*) and **Chat**; other role tabs (Spiller, Holdleder, Træner, Admin) and the shield button are hidden. Settings and *Log ud* are shown at the bottom of *Mine børn* for players with children.
+- **Nyt** lists only matches and results for the children's (and followed) teams (`myTeamLabels()`), plus club and app activities.
+- Switching on sets the calendar to the *Mit* preset (children's teams, training and activities).
+
 ## Chat and news
 
 **Rooms.** Every team has a room (`h:<leagueGroupTeamID>`) and every training group has one (`g:Senior` …). The server decides who is in a room: a team room is for players who have played for the team (from `data/holdkampe.json`), people who follow the team, its leaders and administrators; a training-group room is for everyone who picked that group under *Træning* on Min side (the app sends the chosen groups with every `rooms` call). Following a team is how parents and new players get in. Trainer rooms `x:tr-ungdom` / `x:tr-senior` are for trainers of that part (tab *Trænere*) — administrators can read and write in both but get no push from them; trainers are also members (and can write) in the training-group rooms of the groups they train.
