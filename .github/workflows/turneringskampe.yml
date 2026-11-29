@@ -12,7 +12,7 @@ permissions:
   contents: write
 
 concurrency:
-  group: holdkampe-data
+  group: turneringskampe-data
   cancel-in-progress: false
 
 jobs:
