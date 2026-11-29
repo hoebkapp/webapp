@@ -209,6 +209,8 @@ body.simple nav.tabs a[data-tab=hold],body.simple nav.tabs a[data-tab=spillere],
 .rb:disabled{opacity:.6}
 .rb.go{background:var(--ink);border-color:var(--ink);color:#fff;font-size:16px;min-height:50px;box-shadow:0 2px 6px rgba(14,34,54,.25)}
 .rb.go:active{transform:translateY(1px);box-shadow:none}
+.rb.add{border-style:dashed;background:var(--soft);min-height:44px;font-size:14px}
+.rb.add:active{transform:translateY(1px)}
 .rb.follow{align-self:flex-start;min-height:44px;font-size:14px}
 .rb.follow[aria-pressed=true]{background:var(--accent);border-color:var(--accent)}
 .star{color:#C99A06}
@@ -3759,12 +3761,12 @@ textarea.inp{resize:vertical;line-height:1.45}
         (others.length ? '<div style="display:flex;flex-wrap:wrap;gap:6px">' + others.map(function (k) {
           return '<button class="chip" data-tx="pvchk:' + esc(k.id) + '|' + esc(e.eid) + '" aria-pressed="false"' + (can && PV.busy !== k.id ? '' : ' disabled') + '>' + esc(k.name) + ' · ' + esc(String(k.hold || '').split('/').pop()) + ' · ' + k.count + '/' + PV.free + '</button>'; }).join('') + '</div>'
           : '<span class="xs">Ingen andre registrerede prøvespillere.</span>') +
-        '<button class="pl xs" data-tx="pvpick:" style="align-self:flex-start">Luk</button></div>';
+        '<button class="rb" data-tx="pvpick:" style="align-self:flex-start">Luk</button></div>';
     }
     if (PV.form && !PV.form.id && PV.form.eid === e.eid) h += pvForm(e.eid, hold);
     else {
-      h += '<div class="reg">' + (others.length && PV.pick !== e.eid ? '<button class="pl s" data-tx="pvpick:' + esc(e.eid) + '">Vælg fra listen</button>' : '') +
-        (PV.admin ? '<button class="pl s" data-tx="pvnew:' + esc(e.eid) + '">+ Ny prøvespiller</button>' : '') + '</div>';
+      h += '<div class="reg">' + (others.length && PV.pick !== e.eid ? '<button class="rb add" data-tx="pvpick:' + esc(e.eid) + '">☰ Vælg fra listen</button>' : '') +
+        (PV.admin ? '<button class="rb add" data-tx="pvnew:' + esc(e.eid) + '">+ Ny prøvespiller</button>' : '') + '</div>';
       if (!PV.admin) h += '<span class="xs">Står barnet ikke på listen? Bed en administrator registrere det under Prøvespillere (navn og forælderens e-mail).</span>';
     }
     return h + '</div>';
