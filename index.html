@@ -1442,7 +1442,7 @@ textarea.inp{resize:vertical;line-height:1.45}
       '<span style="font-size:14px">' + tkSide(us) + ' <span class="xs">mod</span> ' + tkSide(them) + '</span>' +
       (m.result ? '<b style="font-size:13px;color:' + (won ? '#2E8B57' : won === false ? '#C0392B' : 'inherit') + '">' + (won ? 'V ' : won === false ? 'T ' : '') + esc(res) + '</b>'
         : tkDone(m) ? '<span class="xs" style="font-weight:700;text-align:right">Resultat<br>mangler</span>' : '<b style="font-size:13px">' + esc(m.time ? m.time.slice(11, 16) : '–') + '</b>') +
-      '<span class="xs" style="grid-column:1/-1">' + esc(tkWhen(m)) + ' · ' + esc(m.ev) + (m.round ? ' · ' + esc(m.round) : '') + (m.no ? ' · kamp ' + esc(m.no) : '') + '</span></div>';
+      '<span class="xs" style="grid-column:1/-1">' + esc(tkWhen(m)) + ' · ' + (m.cls ? esc(m.cls) + ' ' : '') + esc(m.ev) + (m.round ? ' · ' + esc(m.round) : '') + (m.no ? ' · kamp ' + esc(m.no) : '') + '</span></div>';
   }
   // Programmets status: [tekst, farve]
   function tkStatus(t, ms) {
@@ -1458,14 +1458,18 @@ textarea.inp{resize:vertical;line-height:1.45}
     var by = {}, order = [];
     regs.forEach(function (r) {
       r.players.filter(function (p) { return p.us; }).forEach(function (p) {
-        if (!by[p.id]) { by[p.id] = { name: p.name, evs: [] }; order.push(p.id); }
+        if (!by[p.id]) { by[p.id] = { name: p.name, evs: [], cls: [] }; order.push(p.id); }
         var mates = r.players.filter(function (q) { return q.id !== p.id; }).map(function (q) { return q.name + (q.us ? '' : ' (' + q.club + ')'); });
-        by[p.id].evs.push(r.ev + (mates.length ? ' m. ' + mates.join(', ') : ''));
+        if (r.cls && by[p.id].cls.indexOf(r.cls) < 0) by[p.id].cls.push(r.cls);
+        by[p.id].evs.push({ cls: r.cls || '', t: r.ev + (mates.length ? ' m. ' + mates.join(', ') : '') });
       });
     });
     order.sort(function (a, b) { return by[a].name.localeCompare(by[b].name, 'da'); });
     return order.map(function (id) {
-      return '<div style="padding:8px 12px;border-top:1px solid var(--line2);display:flex;flex-direction:column;gap:1px"><b style="font-size:14px">' + esc(by[id].name) + '</b><span class="xs">' + esc(by[id].evs.join(' · ')) + '</span></div>'; }).join('');
+      var P = by[id], many = P.cls.length > 1;   // række (fx U11 B) som mærke; står spilleren i flere rækker, skrives rækken ved hver
+      return '<div style="padding:8px 12px;border-top:1px solid var(--line2);display:flex;flex-direction:column;gap:2px"><span style="display:flex;gap:8px;align-items:center;flex-wrap:wrap"><b style="font-size:14px">' + esc(P.name) + '</b>' +
+        (!many && P.cls.length ? '<span class="pill" style="background:var(--soft);font-size:12px;font-weight:700">' + esc(P.cls[0]) + '</span>' : '') + '</span>' +
+        '<span class="xs">' + esc(P.evs.map(function (e) { return (many && e.cls ? e.cls + ' ' : '') + e.t; }).join(' · ')) + '</span></div>'; }).join('');
   }
   function tkRegN(regs) { var ids = {}; regs.forEach(function (r) { r.players.forEach(function (p) { if (p.us) ids[p.id] = 1; }); }); return Object.keys(ids).length; }
   function tkBlock(x, link) {

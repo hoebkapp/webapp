@@ -113,9 +113,13 @@ REG_EP = f.BASE + "/SportsResults/Components/WebService1.asmx/SearchRegistration
 H3_RE = re.compile(r"<h3>(.*?)</h3>(.*?)(?=<h3>|$)", re.S)
 
 
+CLASS_RE = re.compile(r"<option value=\"(\d+)\"[^>]*>(.*?)</option>", re.S)
+
+
 def registrations(token, tid, retries=2):
-    """Deltagerlisten: HØBK-spillernes tilmeldinger [{"ev", "players": [{id,name,club,us}]}]. None ved fejl.
-    "Tilmeldt af" (brugernavne) gemmes ikke."""
+    """Deltagerlisten for én række (tournamentclassid): (tilmeldinger, rækker).
+    tilmeldinger = HØBK-spillernes [{"ev", "players": [{id,name,club,us}]}]; rækker = turneringens rækker [(id, "U11 B"), …]
+    fra rækkevælgeren i svaret (en turnering har ét tournamentclassid pr. række). None ved fejl. "Tilmeldt af" gemmes ikke."""
     payload = {"callbackcontextkey": token, "tournamentclassid": int(tid), "clientselectfunction": ""}
     last = None
     for attempt in range(retries + 1):
@@ -123,7 +127,9 @@ def registrations(token, tid, retries=2):
         try:
             _, _, body = f.http(REG_EP, data=json.dumps(payload).encode("utf-8"), extra_headers={
                 "Content-Type": "application/json; charset=utf-8", "X-Requested-With": "XMLHttpRequest", "Referer": REFERER})
-            h = PNO_RE.sub("", (json.loads(body).get("d") or {}).get("Html") or "")
+            d = json.loads(body).get("d") or {}
+            h = PNO_RE.sub("", d.get("Html") or "")
+            ci = (d.get("ClassInfo") or "") + h
             break
         except Exception as e:  # noqa
             last = e
@@ -140,7 +146,9 @@ def registrations(token, tid, retries=2):
             ps = [p for p in side(cells[0]) if p.get("id")]
             if any(p["us"] for p in ps):
                 out.append({"ev": clean(ev), "players": ps})
-    return out
+    sel = re.search(r"<select[^>]*>(.*?)</select>", ci, re.S)
+    classes = [(cid, clean(nm)) for cid, nm in CLASS_RE.findall(sel.group(1))] if sel else []
+    return out, classes
 
 
 def main():
@@ -180,44 +188,72 @@ def main():
     for t in sorted(window, key=lambda x: (x.get("start") or "", x["id"])):
         prev = old_t.get(t["id"]) or {}
         upcoming = (t.get("start") or "") >= today.isoformat()
-        # 1) tilmeldte HØBK-spillere (kommende turneringer) — genbrug, hvis hentet for nylig
-        regs, reg_at = prev.get("regs") or [], prev.get("regAt") or ""
-        if upcoming:
+        # 0+1) rækkerne (ét tournamentclassid pr. række, fx U11 B / U11 C / U11 D) og HØBK-tilmeldingerne i hver række.
+        #      Deltagerlister ændrer sig sjældent: hentes højst hver reg-hours time, og kun for kommende turneringer.
+        regs, reg_at, classes = prev.get("regs") or [], prev.get("regAt") or "", [tuple(c) for c in prev.get("classes") or []]
+        fresh = False
+        try:
+            fresh = bool(reg_at) and (now - datetime.fromisoformat(reg_at.replace("Z", "+00:00"))).total_seconds() < opts.reg_hours * 3600
+        except ValueError:
             fresh = False
-            try:
-                fresh = reg_at and (now - datetime.fromisoformat(reg_at.replace("Z", "+00:00"))).total_seconds() < opts.reg_hours * 3600
-            except ValueError:
-                fresh = False
-            if not fresh:
-                r = registrations(token, t["id"])
-                if r is not None:
-                    regs, reg_at = r, now.strftime("%Y-%m-%dT%H:%M:%SZ")
-        # 2) programmet (kun når arrangøren har lagt program/resultater ud)
+        if (upcoming and not fresh) or not classes:
+            r = registrations(token, t["id"])
+            if r is not None:
+                first_regs, classes = r[0], r[1] or [(t["id"], "")]
+                if upcoming:
+                    name0 = dict(classes).get(t["id"], "")
+                    new_regs, ok = [dict(x, cls=name0) for x in first_regs], True
+                    for cid, cname in classes:
+                        if cid == t["id"]:
+                            continue
+                        rr = registrations(token, cid)
+                        if rr is None:
+                            ok = False
+                            break
+                        new_regs += [dict(x, cls=cname) for x in rr[0]]
+                    if ok:
+                        regs, reg_at = new_regs, now.strftime("%Y-%m-%dT%H:%M:%SZ")
+        if not classes:
+            classes = [(t["id"], "")]
+        # 2) programmet (kun når arrangøren har lagt program/resultater ud) — pr. række; har vi tilmeldingerne,
+        #    kun de rækker hvor HØBK-spillere er tilmeldt
         players, matches = [], []
-        if "program" in links(t) or "resultater" in links(t):
-            first = call(token, t["id"], 0, opts.club)
-            if first is not None:
+        ended = (t.get("end") or t.get("start") or "") < (today - timedelta(days=1)).isoformat()
+        if ended and prev.get("classes"):   # sluttede før i går: resultaterne ligger fast — genbrug
+            players, matches = prev.get("players") or [], prev.get("matches") or []
+        elif "program" in links(t) or "resultater" in links(t):
+            reg_cls = set(x.get("cls") for x in regs)
+            todo = [c for c in classes if not regs or c[1] in reg_cls]
+            failed = False
+            for cid, cname in todo:
+                first = call(token, cid, 0, opts.club)
+                if first is None:
+                    failed = True
+                    break
+                found = []
                 for pid, txt in re.findall(r"<option value=\"(\d+)\">(.*?)</option>", first, re.S):
                     nm = clean(txt)
                     if f.US_RE.search(nm) and pid != "0":
-                        players.append({"id": pid, "name": re.sub(r"\s*\([^)]*\)\s*$", "", nm)})
-                if players:
-                    evs = []
-                    for tid, ev, tab, label in EVENT_RE.findall(first):
-                        if tab == "0" and int(ev) > 0 and ev not in [e[0] for e in evs]:
-                            evs.append((ev, clean(label)))
-                    for ev, label in evs:
-                        frag = call(token, t["id"], ev, opts.club)
-                        if frag:
-                            matches += parse_matches(frag, label)
-            else:
+                        found.append({"id": pid, "name": re.sub(r"\s*\([^)]*\)\s*$", "", nm), "cls": cname})
+                if not found:
+                    continue
+                players += [p for p in found if p["id"] not in [q["id"] for q in players]]
+                evs = []
+                for tid, ev, tab, label in EVENT_RE.findall(first):
+                    if tab == "0" and int(ev) > 0 and ev not in [e[0] for e in evs]:
+                        evs.append((ev, clean(label)))
+                for ev, label in evs:
+                    frag = call(token, cid, ev, opts.club)
+                    if frag:
+                        matches += [dict(m, cls=cname) for m in parse_matches(frag, label)]
+            if failed:
                 players, matches = prev.get("players") or [], prev.get("matches") or []   # fejl: behold det gamle
         if not regs and not matches and not players:
             continue
-        print(f"  {t['id']} {t.get('organiser','')}: {len(regs)} HØBK-tilmeldinger, {len(players)} i programmet, {len(matches)} kampe")
+        print(f"  {t['id']} {t.get('organiser','')}: {len(classes)} rækker, {len(regs)} HØBK-tilmeldinger, {len(players)} i programmet, {len(matches)} kampe")
         urls = t.get("urls") or {}
         result.append({"id": t["id"], "name": t.get("organiser", ""), "start": t.get("start", ""), "end": t.get("end", ""),
-                       "deadline": t.get("deadline", ""), "links": links(t),
+                       "deadline": t.get("deadline", ""), "links": links(t), "classes": [list(c) for c in classes],
                        "url": urls.get("program") or urls.get("resultater") or "",
                        "regUrl": urls.get("deltagere") or f.BASE + "/DBF/Turnering/DeltagerListe/" + t["id"],
                        "program": any(m["time"] or m["result"] for m in matches), "players": players, "matches": matches,

@@ -234,7 +234,7 @@ FROM registrations GROUP BY player_id ORDER BY changes DESC;
 
 ## `data/turneringskampe.json` — HØBK players' matches in individual tournaments
 
-Written by `fetch_turneringskampe.py` (workflow *HØBK turneringskampe*, three times a day plus every second hour on Saturdays and Sundays). For tournaments in `turneringer.json` (not abroad) that end at most 3 days ago and start within 21 days: upcoming ones get their participant list from `SearchRegistrationsByClass` (HØBK registrations only; who registered them is not stored; refreshed at most every 20 hours — it works before the list link appears in the season plan); those with a programme or results link get `SearchTournamentMatches` on badmintonplayer.dk with the club filter (1151) — first for the tournament (player list + event tabs), then once per event — and keeps only matches with a Hørsholm player. Player numbers are stripped.
+Written by `fetch_turneringskampe.py` (workflow *HØBK turneringskampe*, three times a day plus every second hour on Saturdays and Sundays). For tournaments in `turneringer.json` (not abroad) that end at most 3 days ago and start within 21 days: each tournament's classes come from the class selector in the `SearchRegistrationsByClass` answer (a tournament has one tournamentclassid per class, e.g. U11 B/C/D — the id in `turneringer.json` is only the first); upcoming ones get every class's participant list from `SearchRegistrationsByClass` (HØBK registrations only; who registered them is not stored; refreshed at most every 20 hours — it works before the list link appears in the season plan); those with a programme or results link get `SearchTournamentMatches` per class (only classes with HØBK registrations when those are known; tournaments that ended before yesterday reuse the stored matches) on badmintonplayer.dk with the club filter (1151) — first for the tournament (player list + event tabs), then once per event — and keeps only matches with a Hørsholm player. Player numbers are stripped.
 
 ```jsonc
 {
@@ -247,10 +247,11 @@ Written by `fetch_turneringskampe.py` (workflow *HØBK turneringskampe*, three t
     "players": [{ "id": "324944", "name": "…" }],   // HØBK players in the tournament
     "deadline": "2026-11-26", "links": ["invitation", "program"],   // copied from turneringer.json
     "regUrl": "https://www.badmintonplayer.dk/DBF/Turnering/DeltagerListe/115718",
-    "regs": [{ "ev": "Herredouble", "players": [{ "id": "…", "name": "…", "club": "Hørsholm", "us": true }, { … }] }],   // HØBK registrations (participant list)
+    "classes": [["115718", "U11 B"], ["115719", "U11 C"], ["115720", "U11 D"]],   // one tournamentclassid per class; the tournament id is the first class
+    "regs": [{ "cls": "U11 B", "ev": "Herredouble", "players": [{ "id": "…", "name": "…", "club": "Hørsholm", "us": true }, { … }] }],   // HØBK registrations (participant list)
     "regAt": "2026-11-29T21:08:34Z",       // when the participant list was fetched (at most once per 20 h)
     "matches": [{
-      "ev": "Herresingle", "round": "Pulje 1", "no": "",     // event tab, round/pool heading, match number
+      "cls": "U11 B", "ev": "Herresingle", "round": "Pulje 1", "no": "",     // class, event tab, round/pool heading, match number
       "time": "2026-12-12T12:30",          // Danish time from the programme, "" if none yet
       "when": "lø 12-12-2026 12:30",       // the programme's own text
       "a": [{ "id": "…", "name": "…", "club": "Holte", "us": false, "seed": "1" }],   // placeholders ("Vinder af kamp 66") only have name
