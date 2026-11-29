@@ -3430,7 +3430,10 @@ textarea.inp{resize:vertical;line-height:1.45}
       return '<button class="chip" data-tx="tgrp:' + esc(o[0]) + '" aria-pressed="' + (TRN.grp === o[0]) + '">' + esc(o[1]) + '</button>'; }).join('') + '</div>';
     loadPV(false);
     var list = trSessions(groups);
-    loadRO(list.filter(function (e) { return e.hold; }).map(pvHoldOf));
+    var roPast = [];
+    for (var ri = 7; ri >= 1; ri--) (EVENTS[iso(addDays(new Date(), -ri))] || []).forEach(function (e) { if (e.kind === 'training' && e.team === 'Ungdom' && e.hold && trSessionMatch(e, groups)) roPast.push(e); });
+    var roAll = list.filter(function (e) { return e.team === 'Ungdom' && e.hold; }).concat(roPast);
+    loadRO(roAll.map(pvHoldOf), roAll.filter(function (e) { return e.date <= iso(new Date()); }).map(function (e) { return e.eid; }));
     if (!list.length) h += '<p class="empty">Ingen træninger de næste 14 dage.</p>';
     var day = '';
     list.forEach(function (e) {
@@ -3445,12 +3448,13 @@ textarea.inp{resize:vertical;line-height:1.45}
     // Prøvespillere krydses af på dagen eller bagefter — de seneste 7 dages ungdomstræninger
     var past = [];
     for (var pi = 7; pi >= 1; pi--) { var pds = iso(addDays(new Date(), -pi)); (EVENTS[pds] || []).forEach(function (e) { if (e.kind === 'training' && e.team === 'Ungdom' && trSessionMatch(e, groups)) past.push(e); }); }
-    if (past.length && PV.kids && !PV.err) {
-      h += '<span class="lbl">Seneste træninger · prøvespillere</span>';
+    if (past.length && ((PV.kids && !PV.err) || Object.keys(RO.data).length)) {
+      h += '<span class="lbl">Seneste træninger · fremmøde og prøvespillere</span>';
       past.reverse().forEach(function (e) {
-        h += '<div class="evwrap tr"><div class="evtop"><span class="col"><b style="font-size:13px">' + esc(e.time) + '</b></span><span class="col"><b style="font-size:14px">' + esc(e.title) + '</b><span class="xs">' + esc(trDay(e.date)) + ' · ' + esc(e.time) + '–' + esc(e.end) + '</span></span></div>' + pvSession(e) + '</div>';
+        h += '<div class="evwrap tr"><div class="evtop"><span class="col"><b style="font-size:13px">' + esc(e.time) + '</b></span><span class="col"><b style="font-size:14px">' + esc(e.title) + '</b><span class="xs">' + esc(trDay(e.date)) + ' · ' + esc(e.time) + '–' + esc(e.end) + '</span></span></div>' + roSession(e) + pvSession(e) + '</div>';
       });
     }
+    if (Object.keys(RO.data).length) h += '<button class="card row" style="min-height:48px;border-left:5px solid #2E8B57" data-go="#/fremmoede/oversigt"><span class="col"><b style="font-size:14px">Fremmøde pr. barn</b><span class="xs">Hvor mange træninger hvert barn har været til · pr. måned</span></span><span class="h" style="font-size:20px">›</span></button>';
     if (PV.err) h += '<div class="warn">' + esc(PV.err) + '</div>';
     if (PV.kids && !PV.err) h += '<button class="card row" style="min-height:48px;border-left:5px solid #B7791F" data-go="#/proeve"><span class="col"><b style="font-size:14px">Prøvespillere</b><span class="xs">' + PV.kids.length + ' registreret · se status og mail til forældre</span></span><span class="h" style="font-size:20px">›</span></button>';
     return h;
@@ -3467,34 +3471,98 @@ textarea.inp{resize:vertical;line-height:1.45}
       TRN.msg = ''; rooms.forEach(function (r) { delete SNAK.msgs[r]; }); toast('Sendt til trænerne'); loadRooms(true);
     }).catch(function (err) { toast(err.message); }).then(function () { TRN.sending = false; route(true); });
   }
-  // ---- Holdet i Conventus (Fremmøde): navnene på holdets medlemmer i Conventus (script 2026-11-29.3, action teamRoster) ----
-  // Serveren afgør, hvilke hold træneren må se: dem administratorerne har givet træneren under Trænere, eller grupper hvor
-  // træneren står som leder i Conventus. Administratorer ser alle. Kun navne.
-  var RO = { data: {}, denied: {}, loading: false, t: 0, off: false, open: {} };
-  function loadRO(holds) {
+  // ---- Holdet i Conventus + fremmøde (Fremmøde): børnene på holdet i Conventus, og trænerne krydser af, hvem der var der ----
+  // Erstatter papirlisterne. Serveren (script 2026-11-29.4: teamRoster/attSet/attStats) afgør, hvilke hold træneren må se: dem
+  // administratorerne har givet træneren under Trænere, eller grupper hvor træneren står som leder i Conventus. Kun ungdomshold, kun navne.
+  var RO = { data: {}, denied: {}, att: {}, loading: false, t: 0, off: false, open: {}, busy: '', st: null, stKey: '', stLoading: false, per: 0 };
+  function loadRO(holds, eids) {
     if (RO.off || RO.loading || !REG.url || !ME || !ME.token) return;
-    var fresh = Date.now() - RO.t < 600000, want = holds.filter(function (h, i, a) { return a.indexOf(h) === i && !(fresh && (RO.data[h] || RO.denied[h])); });
-    if (!want.length) return;
+    var fresh = Date.now() - RO.t < 300000;
+    holds = holds.filter(function (h, i, a) { return a.indexOf(h) === i; });
+    var want = holds.filter(function (h, i, a) { return a.indexOf(h) === i && !(fresh && (RO.data[h] || RO.denied[h])); });
+    var wantE = eids.filter(function (e, i, a) { return a.indexOf(e) === i && !(fresh && RO.att[e]); });
+    if (!want.length && !wantE.length) return;
     RO.loading = true;
-    api({ action: 'teamRoster', token: ME.token, holds: want }).then(function (r) {
+    api({ action: 'teamRoster', token: ME.token, holds: fresh ? want.concat(holds.filter(function (h) { return RO.data[h]; })) : holds, eids: fresh ? wantE : eids }).then(function (r) {
       RO.loading = false;
       if (!r || !r.ok) { RO.off = true; return; }   // gammel server, Conventus slået fra eller ingen adgang: vis intet
-      if (!fresh) { RO.data = {}; RO.denied = {}; }
-      RO.t = Date.now();
+      if (!fresh) { RO.data = {}; RO.denied = {}; RO.att = {}; RO.t = Date.now(); }
       Object.keys(r.rosters || {}).forEach(function (h) { RO.data[h] = r.rosters[h]; });
       (r.denied || []).forEach(function (h) { RO.denied[h] = true; });
+      (fresh ? wantE : eids).forEach(function (e) { RO.att[e] = (r.att && r.att[e]) || []; });
       if (/^#\/fremmoede/.test(location.hash)) route(true);
     }).catch(function () { RO.loading = false; });
   }
   function roSession(e) {
-    if (!e.hold) return '';
-    var key = pvHoldOf(e), R = RO.data[key]; if (!R || !R.groups.length) return '';
-    var open = RO.open[e.eid], n = R.members.filter(function (m) { return !m.leader; }).length;
+    if (e.team !== 'Ungdom' || !e.hold) return '';
+    var R = RO.data[pvHoldOf(e)]; if (!R || !R.groups.length) return '';
+    var today = iso(new Date()), can = e.date <= today, kids = R.members.filter(function (m) { return !m.leader; });
+    var att = RO.att[e.eid] || [], here = kids.filter(function (m) { return att.indexOf(m.cid) >= 0; }).length;
+    var open = RO.open[e.eid] != null ? RO.open[e.eid] : e.date === today;
     var h = '<div class="col" style="gap:6px;margin-top:8px"><button class="pl s" data-tx="rost:' + esc(e.eid) + '" style="align-self:flex-start" aria-expanded="' + !!open + '">' +
-      (open ? '▾ ' : '▸ ') + 'Holdet i Conventus (' + n + ')</button>';
-    if (open) h += '<div class="card" style="padding:10px;display:flex;flex-direction:column;gap:4px"><span class="xs">' + esc(R.groups.join(' + ')) + '</span>' +
-      (R.members.length ? R.members.map(function (m) { return '<span style="font-size:14px">' + esc(m.name) + (m.leader ? ' <span class="xs">(leder)</span>' : '') + '</span>'; }).join('') : '<span class="xs">Ingen tilmeldt i Conventus.</span>') + '</div>';
+      (open ? '▾ ' : '▸ ') + 'Holdet i Conventus · ' + (can && RO.att[e.eid] ? 'mødt ' + here + ' af ' + kids.length : kids.length + ' børn') + '</button>';
+    if (open) {
+      h += '<span class="xs">' + esc(R.groups.join(' + ')) + (can ? ' · tryk på de børn, der er mødt' : ' · kan krydses af på dagen') + '</span>';
+      h += kids.length ? '<div style="display:flex;flex-wrap:wrap;gap:6px">' + kids.map(function (m) {
+        var on = att.indexOf(m.cid) >= 0;
+        return '<button class="chip" data-tx="att:' + esc(m.cid) + '|' + esc(e.eid) + '" aria-pressed="' + on + '"' + (can && RO.att[e.eid] && RO.busy !== m.cid + e.eid ? '' : ' disabled') + '>' + (on ? '✓ ' : '') + esc(m.name) + '</button>'; }).join('') + '</div>'
+        : '<span class="xs">Ingen børn tilmeldt i Conventus.</span>';
+    }
     return h + '</div>';
+  }
+  function roClick(k, a) {
+    if (k === 'rost') { var cur = RO.open[a] != null ? RO.open[a] : a.slice(2, 12) === iso(new Date()); RO.open[a] = !cur; route(true); return; }
+    if (k === 'att') {
+      var p = a.split('|'), cid = p[0], eid = p[1], list = RO.att[eid]; if (!list || RO.busy) return;
+      var on = list.indexOf(cid) < 0; RO.busy = cid + eid;
+      if (on) list.push(cid); else list.splice(list.indexOf(cid), 1);   // vis med det samme
+      route(true);
+      api({ action: 'attSet', token: ME.token, eid: eid, cid: cid, on: on }).then(function (r) {
+        if (!r || !r.ok) throw new Error(r && r.error === 'Ukendt handling' ? 'Klubbens server skal opdateres først' : (r && (r.message || r.error)) || 'Kunne ikke gemme');
+      }).catch(function (err) {
+        var l = RO.att[eid] || []; if (on) { if (l.indexOf(cid) >= 0) l.splice(l.indexOf(cid), 1); } else if (l.indexOf(cid) < 0) l.push(cid);
+        toast(err.message);
+      }).then(function () { RO.busy = ''; RO.st = null; route(true); });
+      return;
+    }
+    if (k === 'attper') { RO.per = +a || 0; RO.st = null; route(true); return; }
+  }
+  // ---- Fremmøde pr. barn (#/fremmoede/oversigt): hvor mange træninger hvert barn har været til, pr. måned ----
+  function roPeriod(n) {   // n = 0: denne måned, 1: sidste måned …; 'sæson' = fra 1. august
+    var d = new Date(), y = d.getFullYear(), m = d.getMonth();
+    if (n === 9) { var sy = m >= 7 ? y : y - 1, f = sy + '-08-01'; return { from: f, to: iso(d), label: 'Sæsonen ' + sy + '/' + String(sy + 1).slice(2) }; }
+    var a = new Date(y, m - n, 1), b = new Date(y, m - n + 1, 0);
+    return { from: iso(a), to: iso(b > d ? d : b), label: MONS[a.getMonth()].replace(/\.$/, '') + ' ' + a.getFullYear() };
+  }
+  function viewFremmoedeOversigt() {
+    setTab('tilmeld'); setHeader('Fremmøde pr. barn', 'Ungdomsholdene i Conventus', true);
+    var tr = trainerRole(); if (!tr) return '<p class="empty">Kun for trænere.</p>';
+    var P = roPeriod(RO.per), key = P.from + '|' + P.to;
+    var h = '<div style="display:flex;flex-wrap:wrap;gap:6px">' + [[0, roPeriod(0).label], [1, roPeriod(1).label], [2, roPeriod(2).label], [9, 'Hele sæsonen']].map(function (o) {
+      return '<button class="chip" data-tx="attper:' + o[0] + '" aria-pressed="' + (RO.per === o[0]) + '">' + esc(o[1]) + '</button>'; }).join('') + '</div>';
+    if ((!RO.st || RO.stKey !== key) && !RO.stLoading && REG.url && ME && ME.token) {
+      RO.stLoading = true; RO.stKey = key;
+      api({ action: 'attStats', token: ME.token, from: P.from, to: P.to, holds: trHolds('Ungdom').map(function (x) { return 'Ungdom/' + x; }) }).then(function (r) {
+        RO.stLoading = false; RO.st = r && r.ok ? r : { err: r && r.error === 'Ukendt handling' ? 'Klubbens server skal opdateres først' : (r && (r.message || r.error)) || 'Kunne ikke hente' };
+        if (/^#\/fremmoede\/oversigt/.test(location.hash)) route(true);
+      }).catch(function () { RO.stLoading = false; RO.st = { err: 'Ingen forbindelse' }; route(true); });
+    }
+    if (!RO.st || RO.stKey !== key) return h + '<p class="empty">Henter …</p>';
+    if (RO.st.err) return h + '<div class="warn">' + esc(RO.st.err) + '</div>';
+    var holds = Object.keys(RO.st.holds || {}).sort(function (a, b) { var o = trHolds('Ungdom'); return o.indexOf(a.split('/').pop()) - o.indexOf(b.split('/').pop()); });
+    if (!holds.length) h += '<p class="empty">Ingen hold at vise.</p>';
+    holds.forEach(function (hk) {
+      var H = RO.st.holds[hk];
+      h += '<div class="card" style="padding:12px;display:flex;flex-direction:column;gap:6px"><b style="font-size:14px">' + esc(hk.split('/').pop()) + '</b>' +
+        '<span class="xs" style="margin-top:-4px">' + esc(H.groups.join(' + ')) + ' · ' + H.sessions + ' træning' + (H.sessions === 1 ? '' : 'er') + ' krydset af · ' + esc(P.label.toLowerCase()) + '</span>';
+      if (!H.kids.length) h += '<span class="xs">Ingen børn på holdet.</span>';
+      H.kids.forEach(function (k) {
+        h += '<div style="display:flex;justify-content:space-between;gap:8px;font-size:14px' + (k.n ? '' : ';color:var(--muted)') + '"><span>' + esc(k.name) + (k.member ? '' : ' <span class="xs">(ikke længere på holdet)</span>') + '</span><b>' + k.n + (H.sessions ? ' / ' + H.sessions : '') + '</b></div>';
+      });
+      h += '</div>';
+    });
+    h += '<p class="note">Tæller de træninger, hvor en træner har krydset barnet af under Fremmøde. Børn med 0 står nederst. Fremmøde gemmes i 400 dage.</p>';
+    return h;
   }
   // ---- Prøvespillere (#/proeve + afkrydsning i Fremmøde): børn til prøvetræning — to gratis træninger, så mail til forælderen ----
   // Serveren (script 2026-11-29.1) gemmer navn, forælderens e-mail og hvilke træninger barnet er krydset af til, og sender mailen
@@ -3856,7 +3924,7 @@ textarea.inp{resize:vertical;line-height:1.45}
   function txClick(v) {
     var i = v.indexOf(':'), k = i < 0 ? v : v.slice(0, i), a = i < 0 ? '' : v.slice(i + 1);
     if (/^pv/.test(k)) { pvClick(k, a); return; }
-    if (k === 'rost') { RO.open[a] = !RO.open[a]; route(true); return; }
+    if (k === 'rost' || k === 'att' || k === 'attper') { roClick(k, a); return; }
     if (k === 'to') { var tm = document.getElementById('trMsg'); if (tm) TRN.msg = tm.value; TRN.to = a; route(true); return; }
     if (k === 'send') { trSendMsg(); return; }
     if (k === 'tgrp') { var tm2 = document.getElementById('trMsg'); if (tm2) TRN.msg = tm2.value; TRN.grp = a; route(true); return; }
@@ -5179,6 +5247,7 @@ textarea.inp{resize:vertical;line-height:1.45}
     else if (parts[0] === 'eksport') { html = viewEksport(+parts[1], +parts[2]); }
     else if (parts[0] === 'ledere') { html = viewLedere(); }
     else if (parts[0] === 'traenere') { lastTab = 'tilmeld'; html = viewTraenere(); }
+    else if (parts[0] === 'fremmoede' && parts[1] === 'oversigt') { lastTab = 'tilmeld'; html = viewFremmoedeOversigt(); }
     else if (parts[0] === 'fremmoede') { lastTab = 'tilmeld'; html = viewFremmoede(); }
     else if (parts[0] === 'proeve') { lastTab = 'tilmeld'; html = viewProeve(); }
     else if (parts[0] === 'oevelser' && parts[1] === 'ny') { lastTab = 'tilmeld'; html = viewExForm(''); }

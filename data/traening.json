@@ -198,6 +198,14 @@
    "ages": "U15+U17"
   },
   {
+   "group": "Ungdom",
+   "weekday": 6,
+   "start": "09:00",
+   "end": "10:00",
+   "hold": "MiniTon",
+   "ages": "4–8 år"
+  },
+  {
    "group": "Veteran",
    "weekday": 7,
    "start": "19:00",
