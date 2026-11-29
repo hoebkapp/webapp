@@ -3430,6 +3430,7 @@ textarea.inp{resize:vertical;line-height:1.45}
       return '<button class="chip" data-tx="tgrp:' + esc(o[0]) + '" aria-pressed="' + (TRN.grp === o[0]) + '">' + esc(o[1]) + '</button>'; }).join('') + '</div>';
     loadPV(false);
     var list = trSessions(groups);
+    loadRO(list.filter(function (e) { return e.hold; }).map(pvHoldOf));
     if (!list.length) h += '<p class="empty">Ingen træninger de næste 14 dage.</p>';
     var day = '';
     list.forEach(function (e) {
@@ -3438,7 +3439,7 @@ textarea.inp{resize:vertical;line-height:1.45}
       h += '<div class="evwrap tr"><div class="evtop"><span class="col"><b style="font-size:13px">' + esc(e.time) + '</b></span>' +
         '<span class="col"><b style="font-size:14px">' + esc(e.title) + '</b><span class="xs">' + esc(e.time) + '–' + esc(e.end) + ' · ' + esc(e.team) + '</span></span>' +
         '<span class="pill" style="background:var(--soft)">✓ ' + w.ja.length + (w.nej.length ? ' · ✕ ' + w.nej.length : '') + '</span></div>' +
-        regBlock('training', e.eid, '', true, { id: ME.id, name: ME.name, viewOnly: true }) + pvSession(e) + '</div>';
+        regBlock('training', e.eid, '', true, { id: ME.id, name: ME.name, viewOnly: true }) + roSession(e) + pvSession(e) + '</div>';
     });
     if (list.length) h += '<p class="note">Viser dem der har svaret <i>Kommer</i> eller <i>Kommer ikke</i> i appen (forældre svarer for deres børn).</p>';
     // Prøvespillere krydses af på dagen eller bagefter — de seneste 7 dages ungdomstræninger
@@ -3465,6 +3466,35 @@ textarea.inp{resize:vertical;line-height:1.45}
       if (bad) throw new Error(bad && bad.error === 'Ukendt handling' ? 'Klubbens server skal opdateres først' : (bad && bad.error) || 'Kunne ikke sende');
       TRN.msg = ''; rooms.forEach(function (r) { delete SNAK.msgs[r]; }); toast('Sendt til trænerne'); loadRooms(true);
     }).catch(function (err) { toast(err.message); }).then(function () { TRN.sending = false; route(true); });
+  }
+  // ---- Holdet i Conventus (Fremmøde): navnene på holdets medlemmer i Conventus (script 2026-11-29.3, action teamRoster) ----
+  // Serveren afgør, hvilke hold træneren må se: dem administratorerne har givet træneren under Trænere, eller grupper hvor
+  // træneren står som leder i Conventus. Administratorer ser alle. Kun navne.
+  var RO = { data: {}, denied: {}, loading: false, t: 0, off: false, open: {} };
+  function loadRO(holds) {
+    if (RO.off || RO.loading || !REG.url || !ME || !ME.token) return;
+    var fresh = Date.now() - RO.t < 600000, want = holds.filter(function (h, i, a) { return a.indexOf(h) === i && !(fresh && (RO.data[h] || RO.denied[h])); });
+    if (!want.length) return;
+    RO.loading = true;
+    api({ action: 'teamRoster', token: ME.token, holds: want }).then(function (r) {
+      RO.loading = false;
+      if (!r || !r.ok) { RO.off = true; return; }   // gammel server, Conventus slået fra eller ingen adgang: vis intet
+      if (!fresh) { RO.data = {}; RO.denied = {}; }
+      RO.t = Date.now();
+      Object.keys(r.rosters || {}).forEach(function (h) { RO.data[h] = r.rosters[h]; });
+      (r.denied || []).forEach(function (h) { RO.denied[h] = true; });
+      if (/^#\/fremmoede/.test(location.hash)) route(true);
+    }).catch(function () { RO.loading = false; });
+  }
+  function roSession(e) {
+    if (!e.hold) return '';
+    var key = pvHoldOf(e), R = RO.data[key]; if (!R || !R.groups.length) return '';
+    var open = RO.open[e.eid], n = R.members.filter(function (m) { return !m.leader; }).length;
+    var h = '<div class="col" style="gap:6px;margin-top:8px"><button class="pl s" data-tx="rost:' + esc(e.eid) + '" style="align-self:flex-start" aria-expanded="' + !!open + '">' +
+      (open ? '▾ ' : '▸ ') + 'Holdet i Conventus (' + n + ')</button>';
+    if (open) h += '<div class="card" style="padding:10px;display:flex;flex-direction:column;gap:4px"><span class="xs">' + esc(R.groups.join(' + ')) + '</span>' +
+      (R.members.length ? R.members.map(function (m) { return '<span style="font-size:14px">' + esc(m.name) + (m.leader ? ' <span class="xs">(leder)</span>' : '') + '</span>'; }).join('') : '<span class="xs">Ingen tilmeldt i Conventus.</span>') + '</div>';
+    return h + '</div>';
   }
   // ---- Prøvespillere (#/proeve + afkrydsning i Fremmøde): børn til prøvetræning — to gratis træninger, så mail til forælderen ----
   // Serveren (script 2026-11-29.1) gemmer navn, forælderens e-mail og hvilke træninger barnet er krydset af til, og sender mailen
@@ -3826,6 +3856,7 @@ textarea.inp{resize:vertical;line-height:1.45}
   function txClick(v) {
     var i = v.indexOf(':'), k = i < 0 ? v : v.slice(0, i), a = i < 0 ? '' : v.slice(i + 1);
     if (/^pv/.test(k)) { pvClick(k, a); return; }
+    if (k === 'rost') { RO.open[a] = !RO.open[a]; route(true); return; }
     if (k === 'to') { var tm = document.getElementById('trMsg'); if (tm) TRN.msg = tm.value; TRN.to = a; route(true); return; }
     if (k === 'send') { trSendMsg(); return; }
     if (k === 'tgrp') { var tm2 = document.getElementById('trMsg'); if (tm2) TRN.msg = tm2.value; TRN.grp = a; route(true); return; }
