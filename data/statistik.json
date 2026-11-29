@@ -1,11 +1,11 @@
 {
- "updated": "2026-11-29T19:45:12+00:00",
- "scriptVersion": "2026-11-29.3",
+ "updated": "2026-11-29T22:18:56+00:00",
+ "scriptVersion": "2026-11-29.4",
  "latest": {
   "players": 99,
   "emails": 92,
   "loggedIn": 135,
-  "active7": 58,
+  "active7": 59,
   "active30": 98,
   "followers": 28,
   "teamFollows": 34,
@@ -605,7 +605,7 @@
    "players": 99,
    "emails": 92,
    "loggedIn": 135,
-   "active7": 58,
+   "active7": 59,
    "active30": 98,
    "followers": 28,
    "teamFollows": 34,
