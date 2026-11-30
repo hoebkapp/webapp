@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T14:15:22+00:00",
+ "updated": "2026-11-30T20:25:10+00:00",
  "season": "2026",
  "app": "https://app.hoebk.dk/",
  "teams": 15,
@@ -82,15 +82,15 @@
    "url": "https://badmintonplayer.dk/DBF/HoldTurnering/Stilling/#5,2026,19102,5,10,,514342,1151,"
   },
   {
-   "team": "4 Spillere A-række",
-   "club": "Hørsholm",
+   "team": "U15 A",
+   "club": "Hørsholm 1",
    "date": "2026-12-06",
-   "time": "14:00",
-   "opponent": "Greve 2",
-   "home": true,
+   "time": "13:45",
+   "opponent": "Køge 1",
+   "home": false,
    "listedHome": true,
-   "venue": "Hørsholm Badminton Hal 1-2",
-   "url": "https://badmintonplayer.dk/DBF/HoldTurnering/Stilling/#5,2026,19068,9,10,,513115,1151,"
+   "venue": "Køge Nord Sports Center",
+   "url": "https://badmintonplayer.dk/DBF/HoldTurnering/Stilling/#5,2026,19106,5,8,,516375,1151,"
   }
  ],
  "results": [

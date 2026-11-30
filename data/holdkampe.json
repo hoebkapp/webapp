@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30T19:45:24+00:00",
+  "updated": "2026-11-30T20:25:10+00:00",
   "season": "2026",
   "clubID": "1151",
   "source": "badmintonplayer.dk",
@@ -11698,29 +11698,29 @@
           }
         },
         {
-          "date": "2026-11-15",
-          "time": "13:00",
+          "date": "2026-12-06",
+          "time": "13:45",
           "home": "Hørsholm 1",
           "away": "Køge 1",
           "isHome": true,
           "opponent": "Køge 1",
           "organiser": "Køge",
-          "venue": "Ravnsborghallen 1-3",
+          "venue": "Køge Nord Sports Center",
           "result": null,
           "points": null,
           "outcome": null,
-          "walkover": "Udsat",
+          "walkover": "",
           "played": false,
           "matchID": "516375",
           "url": "https://badmintonplayer.dk/DBF/HoldTurnering/Stilling/#5,2026,19106,5,8,,516375,1151,",
           "games": [],
           "travel": {
-            "min": 54,
-            "km": 64,
-            "precision": "hal",
-            "lat": 55.443,
-            "lon": 12.174,
-            "query": "Ravnsborghallen, Køge"
+            "min": 51,
+            "km": 63,
+            "precision": "by",
+            "lat": 55.4565,
+            "lon": 12.1819,
+            "query": "Køge Nord Sports Center, Køge"
           }
         },
         {
