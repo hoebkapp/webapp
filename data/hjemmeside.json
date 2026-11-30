@@ -1,31 +1,9 @@
 {
- "updated": "2026-11-24T08:15:27+00:00",
+ "updated": "2026-11-30T05:22:35+00:00",
  "season": "2026",
  "app": "https://app.hoebk.dk/",
  "teams": 15,
  "upcoming": [
-  {
-   "team": "MOT 4+4 Elite/Mester",
-   "club": "Hørsholm 2",
-   "date": "2026-11-29",
-   "time": "10:00",
-   "opponent": "Stenløse 1",
-   "home": true,
-   "listedHome": true,
-   "venue": "Hørsholm Badminton Hal 1-4",
-   "url": "https://badmintonplayer.dk/DBF/HoldTurnering/Stilling/#5,2026,18971,16,19,,510463,1151,"
-  },
-  {
-   "team": "MOT 4+4 Serie 3-4",
-   "club": "Hørsholm 3",
-   "date": "2026-11-29",
-   "time": "12:00",
-   "opponent": "Frederikssund 5",
-   "home": false,
-   "listedHome": false,
-   "venue": "Frederikssundhallen",
-   "url": "https://badmintonplayer.dk/DBF/HoldTurnering/Stilling/#5,2026,18972,16,19,,510523,1151,"
-  },
   {
    "team": "MOT 4 spillere Mester",
    "club": "Hørsholm 1",
@@ -91,6 +69,28 @@
    "listedHome": false,
    "venue": "Skinderskovhallen 7-8",
    "url": "https://badmintonplayer.dk/DBF/HoldTurnering/Stilling/#5,2026,18960,16,19,,510396,1151,"
+  },
+  {
+   "team": "U15 B",
+   "club": "Hørsholm 2",
+   "date": "2026-12-06",
+   "time": "12:00",
+   "opponent": "Frederikssund 1",
+   "home": false,
+   "listedHome": true,
+   "venue": "Frederikssundhallen",
+   "url": "https://badmintonplayer.dk/DBF/HoldTurnering/Stilling/#5,2026,19102,5,10,,514342,1151,"
+  },
+  {
+   "team": "4 Spillere A-række",
+   "club": "Hørsholm",
+   "date": "2026-12-06",
+   "time": "14:00",
+   "opponent": "Greve 2",
+   "home": true,
+   "listedHome": true,
+   "venue": "Hørsholm Badminton Hal 1-2",
+   "url": "https://badmintonplayer.dk/DBF/HoldTurnering/Stilling/#5,2026,19068,9,10,,513115,1151,"
   }
  ],
  "results": [
