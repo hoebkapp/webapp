@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T16:45:12+00:00",
+ "updated": "2026-11-30T17:00:18+00:00",
  "status": [
   {
    "e": "m:507825",
@@ -602,6 +602,13 @@
    "n": "Steffen Bille Rannes",
    "s": "ja",
    "ts": "2026-11-07T08:47:42.545Z"
+  },
+  {
+   "e": "t:2026-11-14:Ungdom:MiniTon",
+   "p": "328467",
+   "n": "Mathilde Baldvinsson Frewald",
+   "s": "ja",
+   "ts": "2026-11-30T16:50:20.050Z"
   },
   {
    "e": "t:2026-11-15:Veteran",
