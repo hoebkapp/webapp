@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T05:22:35+00:00",
+ "updated": "2026-11-30T14:15:22+00:00",
  "season": "2026",
  "app": "https://app.hoebk.dk/",
  "teams": 15,
@@ -95,6 +95,20 @@
  ],
  "results": [
   {
+   "team": "MOT 4+4 Elite/Mester",
+   "club": "Hørsholm 2",
+   "date": "2026-11-29",
+   "time": "10:00",
+   "opponent": "Stenløse 1",
+   "home": true,
+   "listedHome": true,
+   "venue": "Hørsholm Badminton Hal 1-4",
+   "url": "https://badmintonplayer.dk/DBF/HoldTurnering/Stilling/#5,2026,18971,16,19,,510463,1151,",
+   "result": "1-11",
+   "outcome": "T",
+   "walkover": ""
+  },
+  {
    "team": "MOT 4+4 Serie 3-4",
    "club": "Hørsholm 3",
    "date": "2026-11-22",
@@ -189,20 +203,6 @@
    "venue": "Værløsehallerne 5-7",
    "url": "https://badmintonplayer.dk/DBF/HoldTurnering/Stilling/#5,2026,18975,4,8,,510584,1151,",
    "result": "3-5",
-   "outcome": "T",
-   "walkover": ""
-  },
-  {
-   "team": "U15 B",
-   "club": "Hørsholm 2",
-   "date": "2026-11-15",
-   "time": "10:00",
-   "opponent": "Lillerød 1",
-   "home": true,
-   "listedHome": true,
-   "venue": "Hørsholm Badminton Hal 2-5",
-   "url": "https://badmintonplayer.dk/DBF/HoldTurnering/Stilling/#5,2026,19102,5,10,,514330,1151,",
-   "result": "1-7",
    "outcome": "T",
    "walkover": ""
   }

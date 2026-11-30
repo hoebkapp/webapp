@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T13:45:20+00:00",
+ "updated": "2026-11-30T14:15:22+00:00",
  "season": "2026",
  "clubRanking": [
   {
@@ -1100,12 +1100,12 @@
     "MOT 4+4 Elite/Mester",
     "MOT 4+4 Serie 3-4"
    ],
-   "played": 9,
-   "won": 3,
+   "played": 12,
+   "won": 4,
    "winPct": 33,
-   "pointsFor": 235,
-   "avgPoints": 26.1,
-   "avgDiff": -3.4
+   "pointsFor": 326,
+   "avgPoints": 27.2,
+   "avgDiff": -2.9
   },
   {
    "rank": 79,
@@ -1180,21 +1180,6 @@
   },
   {
    "rank": 84,
-   "id": "339512",
-   "name": "Anders Franck Berger Christensen",
-   "teams": [
-    "MOT 4+4 Elite/Mester",
-    "MOT 4+4 Serie 3-4"
-   ],
-   "played": 15,
-   "won": 4,
-   "winPct": 27,
-   "pointsFor": 365,
-   "avgPoints": 24.3,
-   "avgDiff": -6.5
-  },
-  {
-   "rank": 85,
    "id": "310855",
    "name": "Emil Tvedergaard Blöndal",
    "teams": [
@@ -1208,21 +1193,7 @@
    "avgDiff": -4.2
   },
   {
-   "rank": 86,
-   "id": "330871",
-   "name": "Peter Østergaard",
-   "teams": [
-    "MOT 4+4 Elite/Mester"
-   ],
-   "played": 12,
-   "won": 3,
-   "winPct": 25,
-   "pointsFor": 327,
-   "avgPoints": 27.2,
-   "avgDiff": -3.7
-  },
-  {
-   "rank": 87,
+   "rank": 85,
    "id": "357481",
    "name": "Nikolaj Feodor Nilsson",
    "teams": [
@@ -1236,7 +1207,22 @@
    "avgDiff": -2.4
   },
   {
-   "rank": 88,
+   "rank": 86,
+   "id": "339512",
+   "name": "Anders Franck Berger Christensen",
+   "teams": [
+    "MOT 4+4 Elite/Mester",
+    "MOT 4+4 Serie 3-4"
+   ],
+   "played": 18,
+   "won": 4,
+   "winPct": 22,
+   "pointsFor": 446,
+   "avgPoints": 24.8,
+   "avgDiff": -6.8
+  },
+  {
+   "rank": 87,
    "id": "341039",
    "name": "Ole Friis",
    "teams": [
@@ -1250,22 +1236,7 @@
    "avgDiff": -6.8
   },
   {
-   "rank": 89,
-   "id": "330569",
-   "name": "Anders Johannessen",
-   "teams": [
-    "MOT 4+4 Elite/Mester",
-    "4 Spillere"
-   ],
-   "played": 5,
-   "won": 1,
-   "winPct": 20,
-   "pointsFor": 133,
-   "avgPoints": 26.6,
-   "avgDiff": -4.8
-  },
-  {
-   "rank": 90,
+   "rank": 88,
    "id": "365636",
    "name": "Bertram Stenbæk Bro",
    "teams": [
@@ -1279,21 +1250,36 @@
    "avgDiff": -10.0
   },
   {
-   "rank": 91,
-   "id": "330795",
-   "name": "Brit Johannessen",
+   "rank": 89,
+   "id": "330871",
+   "name": "Peter Østergaard",
    "teams": [
     "MOT 4+4 Elite/Mester"
    ],
-   "played": 11,
-   "won": 2,
-   "winPct": 18,
-   "pointsFor": 252,
-   "avgPoints": 22.9,
-   "avgDiff": -7.5
+   "played": 15,
+   "won": 3,
+   "winPct": 20,
+   "pointsFor": 430,
+   "avgPoints": 28.7,
+   "avgDiff": -3.7
   },
   {
-   "rank": 92,
+   "rank": 90,
+   "id": "337891",
+   "name": "Ina Finlander",
+   "teams": [
+    "MOT 4+4 Elite/Mester",
+    "MOT 4+4 Serie 3-4"
+   ],
+   "played": 17,
+   "won": 3,
+   "winPct": 18,
+   "pointsFor": 449,
+   "avgPoints": 26.4,
+   "avgDiff": -6.0
+  },
+  {
+   "rank": 91,
    "id": "268924",
    "name": "Marianne Seydel Jørgensen",
    "teams": [
@@ -1307,19 +1293,33 @@
    "avgDiff": -5.3
   },
   {
-   "rank": 93,
-   "id": "337891",
-   "name": "Ina Finlander",
+   "rank": 92,
+   "id": "330795",
+   "name": "Brit Johannessen",
    "teams": [
-    "MOT 4+4 Elite/Mester",
-    "MOT 4+4 Serie 3-4"
+    "MOT 4+4 Elite/Mester"
    ],
    "played": 14,
    "won": 2,
    "winPct": 14,
-   "pointsFor": 372,
-   "avgPoints": 26.6,
-   "avgDiff": -6.4
+   "pointsFor": 323,
+   "avgPoints": 23.1,
+   "avgDiff": -7.6
+  },
+  {
+   "rank": 93,
+   "id": "330569",
+   "name": "Anders Johannessen",
+   "teams": [
+    "MOT 4+4 Elite/Mester",
+    "4 Spillere"
+   ],
+   "played": 8,
+   "won": 1,
+   "winPct": 12,
+   "pointsFor": 203,
+   "avgPoints": 25.4,
+   "avgDiff": -6.5
   },
   {
    "rank": 94,
@@ -1343,12 +1343,12 @@
     "MOT 4+4 Elite/Mester",
     "MOT 4+4 Serie 3-4"
    ],
-   "played": 11,
+   "played": 14,
    "won": 1,
-   "winPct": 9,
-   "pointsFor": 237,
-   "avgPoints": 21.5,
-   "avgDiff": -9.7
+   "winPct": 7,
+   "pointsFor": 288,
+   "avgPoints": 20.6,
+   "avgDiff": -10.4
   },
   {
    "rank": 96,
@@ -1358,12 +1358,12 @@
     "MOT 4+4 Elite/Mester",
     "4 Spillere"
    ],
-   "played": 13,
+   "played": 16,
    "won": 1,
-   "winPct": 8,
-   "pointsFor": 290,
-   "avgPoints": 22.3,
-   "avgDiff": -11.7
+   "winPct": 6,
+   "pointsFor": 340,
+   "avgPoints": 21.2,
+   "avgDiff": -12.0
   },
   {
    "rank": 97,
@@ -3061,6 +3061,95 @@
    "adult": true,
    "games": [
     {
+     "date": "2026-11-29",
+     "team": "MOT 4+4 Elite/Mester",
+     "teamName": "Hørsholm 2",
+     "opponentTeam": "Stenløse 1",
+     "matchID": "510463",
+     "discipline": "4. MD",
+     "partner": [
+      "Stine Lund Nielsen"
+     ],
+     "opponents": [
+      "Louise Tønning",
+      "Mads Østergaard"
+     ],
+     "sets": [
+      [
+       9,
+       15
+      ],
+      [
+       15,
+       6
+      ],
+      [
+       9,
+       15
+      ]
+     ],
+     "won": false,
+     "walkover": ""
+    },
+    {
+     "date": "2026-11-29",
+     "team": "MOT 4+4 Elite/Mester",
+     "teamName": "Hørsholm 2",
+     "opponentTeam": "Stenløse 1",
+     "matchID": "510463",
+     "discipline": "2. HD",
+     "partner": [
+      "Malthe Kiilerich"
+     ],
+     "opponents": [
+      "Morten Riis Laursen",
+      "Mads Østergaard"
+     ],
+     "sets": [
+      [
+       6,
+       15
+      ],
+      [
+       10,
+       15
+      ]
+     ],
+     "won": false,
+     "walkover": ""
+    },
+    {
+     "date": "2026-11-29",
+     "team": "MOT 4+4 Elite/Mester",
+     "teamName": "Hørsholm 2",
+     "opponentTeam": "Stenløse 1",
+     "matchID": "510463",
+     "discipline": "4. HD",
+     "partner": [
+      "Peter Østergaard"
+     ],
+     "opponents": [
+      "Henrik Trzepacz",
+      "Mads Østergaard"
+     ],
+     "sets": [
+      [
+       15,
+       11
+      ],
+      [
+       7,
+       15
+      ],
+      [
+       10,
+       15
+      ]
+     ],
+     "won": false,
+     "walkover": ""
+    },
+    {
      "date": "2026-11-22",
      "team": "MOT 4+4 Elite/Mester",
      "teamName": "Hørsholm 2",
@@ -3478,23 +3567,23 @@
      "walkover": ""
     }
    ],
-   "played": 15,
+   "played": 18,
    "won": 4,
-   "lost": 11,
-   "winPct": 27,
-   "pointsFor": 365,
-   "pointsAgainst": 462,
-   "avgPoints": 24.3,
-   "avgDiff": -6.5,
-   "setsWon": 9,
-   "setsLost": 24,
+   "lost": 14,
+   "winPct": 22,
+   "pointsFor": 446,
+   "pointsAgainst": 569,
+   "avgPoints": 24.8,
+   "avgDiff": -6.8,
+   "setsWon": 11,
+   "setsLost": 30,
    "byDiscipline": {
     "MD": {
-     "played": 5,
+     "played": 6,
      "won": 1
     },
     "HD": {
-     "played": 10,
+     "played": 12,
      "won": 3
     }
    },
@@ -3868,6 +3957,91 @@
    "adult": true,
    "games": [
     {
+     "date": "2026-11-29",
+     "team": "MOT 4+4 Elite/Mester",
+     "teamName": "Hørsholm 2",
+     "opponentTeam": "Stenløse 1",
+     "matchID": "510463",
+     "discipline": "1. MD",
+     "partner": [
+      "Mathilde Peetz"
+     ],
+     "opponents": [
+      "Christina Thorn",
+      "Henrik Trzepacz"
+     ],
+     "sets": [
+      [
+       6,
+       15
+      ],
+      [
+       6,
+       15
+      ]
+     ],
+     "won": false,
+     "walkover": ""
+    },
+    {
+     "date": "2026-11-29",
+     "team": "MOT 4+4 Elite/Mester",
+     "teamName": "Hørsholm 2",
+     "opponentTeam": "Stenløse 1",
+     "matchID": "510463",
+     "discipline": "1. HD",
+     "partner": [
+      "Peter Østergaard"
+     ],
+     "opponents": [
+      "Henrik Trzepacz",
+      "Jan Nielsen"
+     ],
+     "sets": [
+      [
+       15,
+       8
+      ],
+      [
+       12,
+       15
+      ],
+      [
+       13,
+       15
+      ]
+     ],
+     "won": false,
+     "walkover": ""
+    },
+    {
+     "date": "2026-11-29",
+     "team": "MOT 4+4 Elite/Mester",
+     "teamName": "Hørsholm 2",
+     "opponentTeam": "Stenløse 1",
+     "matchID": "510463",
+     "discipline": "3. HD",
+     "partner": [
+      "Malthe Kiilerich"
+     ],
+     "opponents": [
+      "Morten Riis Laursen",
+      "Jan Nielsen"
+     ],
+     "sets": [
+      [
+       8,
+       15
+      ],
+      [
+       10,
+       15
+      ]
+     ],
+     "won": false,
+     "walkover": ""
+    },
+    {
      "date": "2026-11-15",
      "team": "MOT 4+4 Elite/Mester",
      "teamName": "Hørsholm 2",
@@ -4007,23 +4181,23 @@
      "walkover": ""
     }
    ],
-   "played": 5,
+   "played": 8,
    "won": 1,
-   "lost": 4,
-   "winPct": 20,
-   "pointsFor": 133,
-   "pointsAgainst": 157,
-   "avgPoints": 26.6,
-   "avgDiff": -4.8,
-   "setsWon": 3,
-   "setsLost": 8,
+   "lost": 7,
+   "winPct": 12,
+   "pointsFor": 203,
+   "pointsAgainst": 255,
+   "avgPoints": 25.4,
+   "avgDiff": -6.5,
+   "setsWon": 4,
+   "setsLost": 14,
    "byDiscipline": {
     "MD": {
-     "played": 1,
+     "played": 2,
      "won": 0
     },
     "HD": {
-     "played": 2,
+     "played": 4,
      "won": 0
     },
     "D": {
@@ -7384,6 +7558,87 @@
    "adult": true,
    "games": [
     {
+     "date": "2026-11-29",
+     "team": "MOT 4+4 Elite/Mester",
+     "teamName": "Hørsholm 2",
+     "opponentTeam": "Stenløse 1",
+     "matchID": "510463",
+     "discipline": "2. MD",
+     "partner": [
+      "Peter Østergaard"
+     ],
+     "opponents": [
+      "Bitten Chlemdorff",
+      "Morten Riis Laursen"
+     ],
+     "sets": [
+      [
+       19,
+       21
+      ],
+      [
+       12,
+       15
+      ]
+     ],
+     "won": false,
+     "walkover": ""
+    },
+    {
+     "date": "2026-11-29",
+     "team": "MOT 4+4 Elite/Mester",
+     "teamName": "Hørsholm 2",
+     "opponentTeam": "Stenløse 1",
+     "matchID": "510463",
+     "discipline": "2. DD",
+     "partner": [
+      "Mathilde Peetz"
+     ],
+     "opponents": [
+      "Christina Thorn",
+      "Trine Bjerre Jensen"
+     ],
+     "sets": [
+      [
+       12,
+       15
+      ],
+      [
+       8,
+       15
+      ]
+     ],
+     "won": false,
+     "walkover": ""
+    },
+    {
+     "date": "2026-11-29",
+     "team": "MOT 4+4 Elite/Mester",
+     "teamName": "Hørsholm 2",
+     "opponentTeam": "Stenløse 1",
+     "matchID": "510463",
+     "discipline": "4. DD",
+     "partner": [
+      "Ina Finlander"
+     ],
+     "opponents": [
+      "Bitten Chlemdorff",
+      "Christina Thorn"
+     ],
+     "sets": [
+      [
+       10,
+       15
+      ],
+      [
+       10,
+       15
+      ]
+     ],
+     "won": false,
+     "walkover": ""
+    },
+    {
      "date": "2026-11-15",
      "team": "MOT 4+4 Elite/Mester",
      "teamName": "Hørsholm 2",
@@ -7689,23 +7944,23 @@
      "walkover": ""
     }
    ],
-   "played": 11,
+   "played": 14,
    "won": 2,
-   "lost": 9,
-   "winPct": 18,
-   "pointsFor": 252,
-   "pointsAgainst": 334,
-   "avgPoints": 22.9,
-   "avgDiff": -7.5,
+   "lost": 12,
+   "winPct": 14,
+   "pointsFor": 323,
+   "pointsAgainst": 430,
+   "avgPoints": 23.1,
+   "avgDiff": -7.6,
    "setsWon": 5,
-   "setsLost": 19,
+   "setsLost": 25,
    "byDiscipline": {
     "MD": {
-     "played": 4,
+     "played": 5,
      "won": 2
     },
     "DD": {
-     "played": 7,
+     "played": 9,
      "won": 0
     }
    },
@@ -18092,6 +18347,91 @@
    "adult": true,
    "games": [
     {
+     "date": "2026-11-29",
+     "team": "MOT 4+4 Elite/Mester",
+     "teamName": "Hørsholm 2",
+     "opponentTeam": "Stenløse 1",
+     "matchID": "510463",
+     "discipline": "3. MD",
+     "partner": [
+      "Malthe Kiilerich"
+     ],
+     "opponents": [
+      "Trine Bjerre Jensen",
+      "Jan Nielsen"
+     ],
+     "sets": [
+      [
+       9,
+       15
+      ],
+      [
+       8,
+       15
+      ]
+     ],
+     "won": false,
+     "walkover": ""
+    },
+    {
+     "date": "2026-11-29",
+     "team": "MOT 4+4 Elite/Mester",
+     "teamName": "Hørsholm 2",
+     "opponentTeam": "Stenløse 1",
+     "matchID": "510463",
+     "discipline": "1. DD",
+     "partner": [
+      "Stine Lund Nielsen"
+     ],
+     "opponents": [
+      "Bitten Chlemdorff",
+      "Louise Tønning"
+     ],
+     "sets": [
+      [
+       10,
+       15
+      ],
+      [
+       15,
+       6
+      ],
+      [
+       15,
+       8
+      ]
+     ],
+     "won": true,
+     "walkover": ""
+    },
+    {
+     "date": "2026-11-29",
+     "team": "MOT 4+4 Elite/Mester",
+     "teamName": "Hørsholm 2",
+     "opponentTeam": "Stenløse 1",
+     "matchID": "510463",
+     "discipline": "4. DD",
+     "partner": [
+      "Brit Johannessen"
+     ],
+     "opponents": [
+      "Bitten Chlemdorff",
+      "Christina Thorn"
+     ],
+     "sets": [
+      [
+       10,
+       15
+      ],
+      [
+       10,
+       15
+      ]
+     ],
+     "won": false,
+     "walkover": ""
+    },
+    {
      "date": "2026-11-22",
      "team": "MOT 4+4 Elite/Mester",
      "teamName": "Hørsholm 2",
@@ -18494,24 +18834,24 @@
      "walkover": ""
     }
    ],
-   "played": 14,
-   "won": 2,
-   "lost": 12,
-   "winPct": 14,
-   "pointsFor": 372,
-   "pointsAgainst": 462,
-   "avgPoints": 26.6,
-   "avgDiff": -6.4,
-   "setsWon": 9,
-   "setsLost": 25,
+   "played": 17,
+   "won": 3,
+   "lost": 14,
+   "winPct": 18,
+   "pointsFor": 449,
+   "pointsAgainst": 551,
+   "avgPoints": 26.4,
+   "avgDiff": -6.0,
+   "setsWon": 11,
+   "setsLost": 30,
    "byDiscipline": {
     "MD": {
-     "played": 5,
+     "played": 6,
      "won": 0
     },
     "DD": {
-     "played": 9,
-     "won": 2
+     "played": 11,
+     "won": 3
     }
    },
    "clubMember": true,
@@ -24290,6 +24630,87 @@
    "adult": true,
    "games": [
     {
+     "date": "2026-11-29",
+     "team": "MOT 4+4 Elite/Mester",
+     "teamName": "Hørsholm 2",
+     "opponentTeam": "Stenløse 1",
+     "matchID": "510463",
+     "discipline": "3. MD",
+     "partner": [
+      "Ina Finlander"
+     ],
+     "opponents": [
+      "Trine Bjerre Jensen",
+      "Jan Nielsen"
+     ],
+     "sets": [
+      [
+       9,
+       15
+      ],
+      [
+       8,
+       15
+      ]
+     ],
+     "won": false,
+     "walkover": ""
+    },
+    {
+     "date": "2026-11-29",
+     "team": "MOT 4+4 Elite/Mester",
+     "teamName": "Hørsholm 2",
+     "opponentTeam": "Stenløse 1",
+     "matchID": "510463",
+     "discipline": "2. HD",
+     "partner": [
+      "Anders Franck Berger Christensen"
+     ],
+     "opponents": [
+      "Morten Riis Laursen",
+      "Mads Østergaard"
+     ],
+     "sets": [
+      [
+       6,
+       15
+      ],
+      [
+       10,
+       15
+      ]
+     ],
+     "won": false,
+     "walkover": ""
+    },
+    {
+     "date": "2026-11-29",
+     "team": "MOT 4+4 Elite/Mester",
+     "teamName": "Hørsholm 2",
+     "opponentTeam": "Stenløse 1",
+     "matchID": "510463",
+     "discipline": "3. HD",
+     "partner": [
+      "Anders Johannessen"
+     ],
+     "opponents": [
+      "Morten Riis Laursen",
+      "Jan Nielsen"
+     ],
+     "sets": [
+      [
+       8,
+       15
+      ],
+      [
+       10,
+       15
+      ]
+     ],
+     "won": false,
+     "walkover": ""
+    },
+    {
      "date": "2026-11-22",
      "team": "MOT 4+4 Elite/Mester",
      "teamName": "Hørsholm 2",
@@ -24595,23 +25016,23 @@
      "walkover": ""
     }
    ],
-   "played": 11,
+   "played": 14,
    "won": 1,
-   "lost": 10,
-   "winPct": 9,
-   "pointsFor": 237,
-   "pointsAgainst": 344,
-   "avgPoints": 21.5,
-   "avgDiff": -9.7,
+   "lost": 13,
+   "winPct": 7,
+   "pointsFor": 288,
+   "pointsAgainst": 434,
+   "avgPoints": 20.6,
+   "avgDiff": -10.4,
    "setsWon": 4,
-   "setsLost": 20,
+   "setsLost": 26,
    "byDiscipline": {
     "MD": {
-     "played": 3,
+     "played": 4,
      "won": 0
     },
     "HD": {
-     "played": 8,
+     "played": 10,
      "won": 1
     }
    },
@@ -28008,6 +28429,87 @@
    "adult": true,
    "games": [
     {
+     "date": "2026-11-29",
+     "team": "MOT 4+4 Elite/Mester",
+     "teamName": "Hørsholm 2",
+     "opponentTeam": "Stenløse 1",
+     "matchID": "510463",
+     "discipline": "1. MD",
+     "partner": [
+      "Anders Johannessen"
+     ],
+     "opponents": [
+      "Christina Thorn",
+      "Henrik Trzepacz"
+     ],
+     "sets": [
+      [
+       6,
+       15
+      ],
+      [
+       6,
+       15
+      ]
+     ],
+     "won": false,
+     "walkover": ""
+    },
+    {
+     "date": "2026-11-29",
+     "team": "MOT 4+4 Elite/Mester",
+     "teamName": "Hørsholm 2",
+     "opponentTeam": "Stenløse 1",
+     "matchID": "510463",
+     "discipline": "2. DD",
+     "partner": [
+      "Brit Johannessen"
+     ],
+     "opponents": [
+      "Christina Thorn",
+      "Trine Bjerre Jensen"
+     ],
+     "sets": [
+      [
+       12,
+       15
+      ],
+      [
+       8,
+       15
+      ]
+     ],
+     "won": false,
+     "walkover": ""
+    },
+    {
+     "date": "2026-11-29",
+     "team": "MOT 4+4 Elite/Mester",
+     "teamName": "Hørsholm 2",
+     "opponentTeam": "Stenløse 1",
+     "matchID": "510463",
+     "discipline": "3. DD",
+     "partner": [
+      "Stine Lund Nielsen"
+     ],
+     "opponents": [
+      "Louise Tønning",
+      "Trine Bjerre Jensen"
+     ],
+     "sets": [
+      [
+       10,
+       15
+      ],
+      [
+       8,
+       15
+      ]
+     ],
+     "won": false,
+     "walkover": ""
+    },
+    {
      "date": "2026-11-22",
      "team": "MOT 4+4 Elite/Mester",
      "teamName": "Hørsholm 2",
@@ -28375,23 +28877,23 @@
      "walkover": ""
     }
    ],
-   "played": 13,
+   "played": 16,
    "won": 1,
-   "lost": 12,
-   "winPct": 8,
-   "pointsFor": 290,
-   "pointsAgainst": 442,
-   "avgPoints": 22.3,
-   "avgDiff": -11.7,
+   "lost": 15,
+   "winPct": 6,
+   "pointsFor": 340,
+   "pointsAgainst": 532,
+   "avgPoints": 21.2,
+   "avgDiff": -12.0,
    "setsWon": 5,
-   "setsLost": 25,
+   "setsLost": 31,
    "byDiscipline": {
     "MD": {
-     "played": 3,
+     "played": 4,
      "won": 0
     },
     "DD": {
-     "played": 8,
+     "played": 10,
      "won": 1
     },
     "D": {
@@ -34293,6 +34795,95 @@
    "adult": true,
    "games": [
     {
+     "date": "2026-11-29",
+     "team": "MOT 4+4 Elite/Mester",
+     "teamName": "Hørsholm 2",
+     "opponentTeam": "Stenløse 1",
+     "matchID": "510463",
+     "discipline": "2. MD",
+     "partner": [
+      "Brit Johannessen"
+     ],
+     "opponents": [
+      "Bitten Chlemdorff",
+      "Morten Riis Laursen"
+     ],
+     "sets": [
+      [
+       19,
+       21
+      ],
+      [
+       12,
+       15
+      ]
+     ],
+     "won": false,
+     "walkover": ""
+    },
+    {
+     "date": "2026-11-29",
+     "team": "MOT 4+4 Elite/Mester",
+     "teamName": "Hørsholm 2",
+     "opponentTeam": "Stenløse 1",
+     "matchID": "510463",
+     "discipline": "1. HD",
+     "partner": [
+      "Anders Johannessen"
+     ],
+     "opponents": [
+      "Henrik Trzepacz",
+      "Jan Nielsen"
+     ],
+     "sets": [
+      [
+       15,
+       8
+      ],
+      [
+       12,
+       15
+      ],
+      [
+       13,
+       15
+      ]
+     ],
+     "won": false,
+     "walkover": ""
+    },
+    {
+     "date": "2026-11-29",
+     "team": "MOT 4+4 Elite/Mester",
+     "teamName": "Hørsholm 2",
+     "opponentTeam": "Stenløse 1",
+     "matchID": "510463",
+     "discipline": "4. HD",
+     "partner": [
+      "Anders Franck Berger Christensen"
+     ],
+     "opponents": [
+      "Henrik Trzepacz",
+      "Mads Østergaard"
+     ],
+     "sets": [
+      [
+       15,
+       11
+      ],
+      [
+       7,
+       15
+      ],
+      [
+       10,
+       15
+      ]
+     ],
+     "won": false,
+     "walkover": ""
+    },
+    {
      "date": "2026-11-15",
      "team": "MOT 4+4 Elite/Mester",
      "teamName": "Hørsholm 2",
@@ -34625,23 +35216,23 @@
      "walkover": ""
     }
    ],
-   "played": 12,
+   "played": 15,
    "won": 3,
-   "lost": 9,
-   "winPct": 25,
-   "pointsFor": 327,
-   "pointsAgainst": 371,
-   "avgPoints": 27.2,
+   "lost": 12,
+   "winPct": 20,
+   "pointsFor": 430,
+   "pointsAgainst": 486,
+   "avgPoints": 28.7,
    "avgDiff": -3.7,
-   "setsWon": 7,
-   "setsLost": 19,
+   "setsWon": 9,
+   "setsLost": 25,
    "byDiscipline": {
     "MD": {
-     "played": 4,
+     "played": 5,
      "won": 2
     },
     "HD": {
-     "played": 8,
+     "played": 10,
      "won": 1
     }
    },
@@ -38022,6 +38613,95 @@
    "adult": true,
    "games": [
     {
+     "date": "2026-11-29",
+     "team": "MOT 4+4 Elite/Mester",
+     "teamName": "Hørsholm 2",
+     "opponentTeam": "Stenløse 1",
+     "matchID": "510463",
+     "discipline": "4. MD",
+     "partner": [
+      "Anders Franck Berger Christensen"
+     ],
+     "opponents": [
+      "Louise Tønning",
+      "Mads Østergaard"
+     ],
+     "sets": [
+      [
+       9,
+       15
+      ],
+      [
+       15,
+       6
+      ],
+      [
+       9,
+       15
+      ]
+     ],
+     "won": false,
+     "walkover": ""
+    },
+    {
+     "date": "2026-11-29",
+     "team": "MOT 4+4 Elite/Mester",
+     "teamName": "Hørsholm 2",
+     "opponentTeam": "Stenløse 1",
+     "matchID": "510463",
+     "discipline": "1. DD",
+     "partner": [
+      "Ina Finlander"
+     ],
+     "opponents": [
+      "Bitten Chlemdorff",
+      "Louise Tønning"
+     ],
+     "sets": [
+      [
+       10,
+       15
+      ],
+      [
+       15,
+       6
+      ],
+      [
+       15,
+       8
+      ]
+     ],
+     "won": true,
+     "walkover": ""
+    },
+    {
+     "date": "2026-11-29",
+     "team": "MOT 4+4 Elite/Mester",
+     "teamName": "Hørsholm 2",
+     "opponentTeam": "Stenløse 1",
+     "matchID": "510463",
+     "discipline": "3. DD",
+     "partner": [
+      "Mathilde Peetz"
+     ],
+     "opponents": [
+      "Louise Tønning",
+      "Trine Bjerre Jensen"
+     ],
+     "sets": [
+      [
+       10,
+       15
+      ],
+      [
+       8,
+       15
+      ]
+     ],
+     "won": false,
+     "walkover": ""
+    },
+    {
      "date": "2026-11-22",
      "team": "MOT 4+4 Elite/Mester",
      "teamName": "Hørsholm 2",
@@ -38273,24 +38953,24 @@
      "walkover": ""
     }
    ],
-   "played": 9,
-   "won": 3,
-   "lost": 6,
+   "played": 12,
+   "won": 4,
+   "lost": 8,
    "winPct": 33,
-   "pointsFor": 235,
-   "pointsAgainst": 266,
-   "avgPoints": 26.1,
-   "avgDiff": -3.4,
-   "setsWon": 7,
-   "setsLost": 13,
+   "pointsFor": 326,
+   "pointsAgainst": 361,
+   "avgPoints": 27.2,
+   "avgDiff": -2.9,
+   "setsWon": 10,
+   "setsLost": 18,
    "byDiscipline": {
     "MD": {
-     "played": 3,
+     "played": 4,
      "won": 1
     },
     "DD": {
-     "played": 6,
-     "won": 2
+     "played": 8,
+     "won": 3
     }
    },
    "clubMember": true,
