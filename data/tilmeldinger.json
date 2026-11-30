@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T17:00:18+00:00",
+ "updated": "2026-11-30T17:15:15+00:00",
  "status": [
   {
    "e": "m:507825",
@@ -2144,6 +2144,76 @@
    ],
    "note": "",
    "by": "Anders Vedsted Nørrelund"
+  },
+  {
+   "e": "m:513115",
+   "team": "4 Spillere A-række",
+   "status": "indtastet",
+   "t": 1796058772414,
+   "squad": [
+    {
+     "id": "7157",
+     "name": "Per Viuff Christensen"
+    },
+    {
+     "id": "9643",
+     "name": "Kim Eriksen"
+    },
+    {
+     "id": "11745",
+     "name": "Steffen Bille Rannes"
+    },
+    {
+     "id": "355614",
+     "name": "Kent bisgaard"
+    }
+   ],
+   "games": [
+    {
+     "k": "1. D",
+     "p": [
+      "11745",
+      "355614"
+     ]
+    },
+    {
+     "k": "2. D",
+     "p": [
+      "9643",
+      "7157"
+     ]
+    },
+    {
+     "k": "3. D",
+     "p": [
+      "11745",
+      "9643"
+     ]
+    },
+    {
+     "k": "4. D",
+     "p": [
+      "355614",
+      "7157"
+     ]
+    },
+    {
+     "k": "5. D",
+     "p": [
+      "11745",
+      "7157"
+     ]
+    },
+    {
+     "k": "6. D",
+     "p": [
+      "355614",
+      "9643"
+     ]
+    }
+   ],
+   "note": "",
+   "by": "Kim Eriksen"
   }
  ],
  "scriptHasLineups": true
