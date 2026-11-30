@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T06:54:56Z",
+ "updated": "2026-11-30T11:41:21Z",
  "club": "1151",
  "tournaments": [
   {
@@ -427,6 +427,46 @@
      ],
      "result": "12/15,15/8,15/13",
      "win": "a",
+     "cls": "U11 A"
+    },
+    {
+     "ev": "Damedouble",
+     "round": "Finale",
+     "no": "1731",
+     "time": "2026-11-30T18:15",
+     "when": "ma 30-11-2026 18:15",
+     "a": [
+      {
+       "id": "357018",
+       "name": "Bjørg Hartvig",
+       "club": "Humlebæk",
+       "us": false
+      },
+      {
+       "id": "357024",
+       "name": "Ella Baldvinsson Frewald",
+       "club": "Hørsholm",
+       "us": true
+      }
+     ],
+     "b": [
+      {
+       "id": "352501",
+       "name": "Isabella Klimt-Møllenbach",
+       "club": "Badminton Roskilde",
+       "us": false,
+       "seed": "1"
+      },
+      {
+       "id": "355961",
+       "name": "Peilin Artsilarat",
+       "club": "Humlebæk",
+       "us": false,
+       "seed": "1"
+      }
+     ],
+     "result": "Bane 5",
+     "win": "",
      "cls": "U11 A"
     },
     {
@@ -1853,20 +1893,6 @@
      "when": "",
      "a": [
       {
-       "id": "328467",
-       "name": "Mathilde Baldvinsson Frewald",
-       "club": "Hørsholm",
-       "us": true
-      },
-      {
-       "id": "328938",
-       "name": "Isabella Trachimowicz Christensen",
-       "club": "Værløse",
-       "us": false
-      }
-     ],
-     "b": [
-      {
        "id": "328447",
        "name": "Emilia Hansen",
        "club": "Solrød Strand",
@@ -1881,7 +1907,21 @@
        "seed": "1"
       }
      ],
-     "result": "15/9,13/15,15/12",
+     "b": [
+      {
+       "id": "328467",
+       "name": "Mathilde Baldvinsson Frewald",
+       "club": "Hørsholm",
+       "us": true
+      },
+      {
+       "id": "328938",
+       "name": "Isabella Trachimowicz Christensen",
+       "club": "Værløse",
+       "us": false
+      }
+     ],
+     "result": "9/15,15/13,15/12",
      "win": "a",
      "cls": "U17 E"
     },
