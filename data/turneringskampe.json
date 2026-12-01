@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T11:41:21Z",
+ "updated": "2026-12-01T07:50:32Z",
  "club": "1151",
  "tournaments": [
   {
@@ -10,7 +10,6 @@
    "deadline": "2026-11-12",
    "links": [
     "deltagere",
-    "invitation",
     "program",
     "resultater"
    ],
@@ -4757,7 +4756,7 @@
      "cls": "U11 D"
     }
    ],
-   "regAt": "2026-11-29T21:55:05Z"
+   "regAt": "2026-12-01T07:50:32Z"
   },
   {
    "id": "117606",
@@ -4810,9 +4809,90 @@
       }
      ],
      "cls": "U09 D"
+    },
+    {
+     "ev": "Damesingle",
+     "players": [
+      {
+       "id": "367101",
+       "name": "Aadhya Karyampudi",
+       "club": "Hørsholm",
+       "us": true
+      }
+     ],
+     "cls": "U09 D"
     }
    ],
-   "regAt": "2026-11-29T21:55:05Z"
+   "regAt": "2026-12-01T07:50:32Z"
+  },
+  {
+   "id": "119380",
+   "name": "Nivå-Kokkedal",
+   "start": "2026-12-19",
+   "end": "2026-12-20",
+   "deadline": "2026-12-03",
+   "links": [
+    "invitation",
+    "program",
+    "resultater",
+    "tilmelding"
+   ],
+   "classes": [
+    [
+     "119380",
+     "U15 A"
+    ],
+    [
+     "119121",
+     "U15 B"
+    ],
+    [
+     "119122",
+     "U15 C"
+    ],
+    [
+     "119123",
+     "U15 D"
+    ]
+   ],
+   "url": "https://www.badmintonplayer.dk/DBF/Turnering/VisResultater/#119380,-8",
+   "regUrl": "https://www.badmintonplayer.dk/DBF/Turnering/DeltagerListe/119380",
+   "program": false,
+   "players": [],
+   "matches": [],
+   "regs": [
+    {
+     "ev": "Herresingle",
+     "players": [
+      {
+       "id": "352483",
+       "name": "Birk Lund Dujardin",
+       "club": "Hørsholm",
+       "us": true
+      }
+     ],
+     "cls": "U15 A"
+    },
+    {
+     "ev": "Herredouble",
+     "players": [
+      {
+       "id": "352483",
+       "name": "Birk Lund Dujardin",
+       "club": "Hørsholm",
+       "us": true
+      },
+      {
+       "id": "325718",
+       "name": "Alexander Venø Sørensen",
+       "club": "Humlebæk",
+       "us": false
+      }
+     ],
+     "cls": "U15 A"
+    }
+   ],
+   "regAt": "2026-12-01T07:50:32Z"
   }
  ]
 }
