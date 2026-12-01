@@ -356,17 +356,29 @@
   ],
   "119514": [
    {
+    "d": "2026-12-01",
+    "t": "Invitationen er lagt ud"
+   },
+   {
     "d": "2026-10-30",
     "t": "Ny turnering i kalenderen"
    }
   ],
   "119515": [
    {
+    "d": "2026-12-01",
+    "t": "Invitationen er lagt ud"
+   },
+   {
     "d": "2026-10-30",
     "t": "Ny turnering i kalenderen"
    }
   ],
   "119524": [
+   {
+    "d": "2026-12-01",
+    "t": "Invitationen er lagt ud"
+   },
    {
     "d": "2026-10-30",
     "t": "Navnet er ændret til VICTOR LMU, Højbjerg - E-rækker"
@@ -382,17 +394,29 @@
   ],
   "119518": [
    {
+    "d": "2026-12-01",
+    "t": "Invitationen er lagt ud"
+   },
+   {
     "d": "2026-10-30",
     "t": "Ny turnering i kalenderen"
    }
   ],
   "119513": [
    {
+    "d": "2026-12-01",
+    "t": "Invitationen er lagt ud"
+   },
+   {
     "d": "2026-10-30",
     "t": "Ny turnering i kalenderen"
    }
   ],
   "119516": [
+   {
+    "d": "2026-12-01",
+    "t": "Invitationen er lagt ud"
+   },
    {
     "d": "2026-11-30",
     "t": "Nye rækker: U10 C, U10 D, U12 C, U12 D, U14 C, U14 D, U16 C, U16 D, U18 C, U18 D"
@@ -1517,6 +1541,18 @@
     "d": "2026-11-30",
     "t": "Invitationen er lagt ud"
    }
+  ],
+  "119105": [
+   {
+    "d": "2026-12-01",
+    "t": "Invitationen er lagt ud"
+   }
+  ],
+  "120229": [
+   {
+    "d": "2026-12-01",
+    "t": "Datoen er ændret til lør 30. jan (var lør 30. jan–søn 31. jan)"
+   }
   ]
  },
  "alias": {
@@ -1530,5 +1566,5 @@
   "x456c6b3ee4": "118959",
   "123656": "x3d9185f66b"
  },
- "updated": "2026-12-01T19:45:31+00:00"
+ "updated": "2026-12-01T20:23:41+00:00"
 }

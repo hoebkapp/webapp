@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-01T19:45:24+00:00",
+  "updated": "2026-12-01T20:23:34+00:00",
   "season": "2026",
   "clubID": "1151",
   "source": "badmintonplayer.dk",
@@ -22051,24 +22051,24 @@
         },
         {
           "pos": "4",
-          "team": "Greve 2",
-          "teamID": "124298",
-          "isUs": false,
-          "played": "1",
-          "won": "0",
-          "score": "2-4",
-          "sets": "6-10",
-          "points": "0"
-        },
-        {
-          "pos": "5",
           "team": "Dianalund BK",
           "teamID": "124300",
           "isUs": false,
+          "played": "3",
+          "won": "1",
+          "score": "6-12",
+          "sets": "12-27",
+          "points": "2"
+        },
+        {
+          "pos": "5",
+          "team": "Greve 2",
+          "teamID": "124298",
+          "isUs": false,
           "played": "2",
           "won": "0",
-          "score": "0-12",
-          "sets": "0-24",
+          "score": "2-10",
+          "sets": "9-22",
           "points": "0"
         }
       ],
