@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-02T20:45:16+00:00",
+  "updated": "2026-12-02T21:15:17+00:00",
   "season": "2026",
   "clubID": "1151",
   "source": "badmintonplayer.dk",
@@ -21202,6 +21202,17 @@
         },
         {
           "pos": "2",
+          "team": "Ganløse 1",
+          "teamID": "122644",
+          "isUs": false,
+          "played": "5",
+          "won": "2",
+          "score": "16-14",
+          "sets": "36-31",
+          "points": "7"
+        },
+        {
+          "pos": "3",
           "team": "Slangerup 3",
           "teamID": "122645",
           "isUs": false,
@@ -21210,17 +21221,6 @@
           "score": "15-15",
           "sets": "33-34",
           "points": "7"
-        },
-        {
-          "pos": "3",
-          "team": "Ganløse 1",
-          "teamID": "122644",
-          "isUs": false,
-          "played": "4",
-          "won": "2",
-          "score": "14-10",
-          "sets": "31-23",
-          "points": "6"
         },
         {
           "pos": "4",
@@ -21268,6 +21268,17 @@
         },
         {
           "pos": "8",
+          "team": "Birkerød BK13 1",
+          "teamID": "122639",
+          "isUs": false,
+          "played": "3",
+          "won": "1",
+          "score": "8-10",
+          "sets": "18-22",
+          "points": "3"
+        },
+        {
+          "pos": "9",
           "team": "Lynge Uggeløse 1",
           "teamID": "122642",
           "isUs": false,
@@ -21276,17 +21287,6 @@
           "score": "6-12",
           "sets": "14-28",
           "points": "2"
-        },
-        {
-          "pos": "9",
-          "team": "Birkerød BK13 1",
-          "teamID": "122639",
-          "isUs": false,
-          "played": "2",
-          "won": "0",
-          "score": "4-8",
-          "sets": "10-17",
-          "points": "1"
         }
       ],
       "leagueGroupID": "18960",
