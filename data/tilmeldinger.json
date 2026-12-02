@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T00:15:14+00:00",
+ "updated": "2026-12-02T00:19:37+00:00",
  "status": [
   {
    "e": "m:507825",
@@ -2214,6 +2214,76 @@
    ],
    "note": "",
    "by": "Kim Eriksen"
+  },
+  {
+   "e": "m:510413",
+   "team": "MOT 4 spillere Mester",
+   "status": "udkast",
+   "t": 1796170649483,
+   "squad": [
+    {
+     "id": "9643",
+     "name": "Kim Eriksen"
+    },
+    {
+     "id": "251767",
+     "name": "Christian Skytt"
+    },
+    {
+     "id": "355614",
+     "name": "Kent bisgaard"
+    },
+    {
+     "id": "360548",
+     "name": "MUHAMMAD MOHSIN Ali KHAN"
+    }
+   ],
+   "games": [
+    {
+     "k": "1. D",
+     "p": [
+      "360548",
+      "355614"
+     ]
+    },
+    {
+     "k": "2. D",
+     "p": [
+      "251767",
+      "9643"
+     ]
+    },
+    {
+     "k": "3. D",
+     "p": [
+      "251767",
+      "355614"
+     ]
+    },
+    {
+     "k": "4. D",
+     "p": [
+      "360548",
+      "9643"
+     ]
+    },
+    {
+     "k": "5. D",
+     "p": [
+      "355614",
+      "9643"
+     ]
+    },
+    {
+     "k": "6. D",
+     "p": [
+      "360548",
+      "251767"
+     ]
+    }
+   ],
+   "note": "",
+   "by": "MUHAMMAD MOHSIN Ali KHAN"
   }
  ],
  "scriptHasLineups": true
