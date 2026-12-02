@@ -1563,6 +1563,12 @@
     "d": "2026-12-02",
     "t": "Programmet er klar (lodtrækning og spilletider)"
    }
+  ],
+  "115439": [
+   {
+    "d": "2026-12-02",
+    "t": "Invitationen er lagt ud"
+   }
   ]
  },
  "alias": {
@@ -1576,5 +1582,5 @@
   "x456c6b3ee4": "118959",
   "123656": "x3d9185f66b"
  },
- "updated": "2026-12-02T19:45:25+00:00"
+ "updated": "2026-12-02T20:20:42+00:00"
 }
