@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-02T08:15:18+00:00",
+  "updated": "2026-12-02T08:45:20+00:00",
   "season": "2026",
   "clubID": "1151",
   "source": "badmintonplayer.dk",
@@ -21187,7 +21187,7 @@
       "name": "Hørsholm 1",
       "pulje": "MOT 4 spillere Mester Pulje 1",
       "label": "MOT 4 spillere Mester",
-      "position": "6",
+      "position": "7",
       "standing": [
         {
           "pos": "1",
@@ -21246,6 +21246,17 @@
         },
         {
           "pos": "6",
+          "team": "Team Nordkysten 1",
+          "teamID": "122853",
+          "isUs": false,
+          "played": "5",
+          "won": "1",
+          "score": "12-18",
+          "sets": "29-40",
+          "points": "5"
+        },
+        {
+          "pos": "7",
           "team": "Hørsholm 1",
           "teamID": "122641",
           "isUs": true,
@@ -21256,25 +21267,14 @@
           "points": "4"
         },
         {
-          "pos": "7",
+          "pos": "8",
           "team": "Lynge Uggeløse 1",
           "teamID": "122642",
           "isUs": false,
-          "played": "2",
+          "played": "3",
           "won": "1",
-          "score": "5-7",
-          "sets": "11-18",
-          "points": "2"
-        },
-        {
-          "pos": "8",
-          "team": "Team Nordkysten 1",
-          "teamID": "122853",
-          "isUs": false,
-          "played": "4",
-          "won": "0",
-          "score": "7-17",
-          "sets": "19-37",
+          "score": "6-12",
+          "sets": "14-28",
           "points": "2"
         },
         {
