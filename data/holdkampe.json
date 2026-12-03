@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03T19:58:26+00:00",
+  "updated": "2026-12-03T20:21:06+00:00",
   "season": "2026",
   "clubID": "1151",
   "source": "badmintonplayer.dk",
@@ -22014,7 +22014,7 @@
       "name": "Hørsholm",
       "pulje": "4 Spillere A-række Pulje 1",
       "label": "4 Spillere A-række",
-      "position": "2",
+      "position": "3",
       "standing": [
         {
           "pos": "1",
@@ -22029,6 +22029,17 @@
         },
         {
           "pos": "2",
+          "team": "Dianalund BK",
+          "teamID": "124300",
+          "isUs": false,
+          "played": "4",
+          "won": "2",
+          "score": "11-13",
+          "sets": "22-29",
+          "points": "4"
+        },
+        {
+          "pos": "3",
           "team": "Hørsholm",
           "teamID": "124301",
           "isUs": true,
@@ -22039,26 +22050,15 @@
           "points": "3"
         },
         {
-          "pos": "3",
+          "pos": "4",
           "team": "Nordbyens Badmintonklub",
           "teamID": "124302",
           "isUs": false,
-          "played": "2",
-          "won": "1",
-          "score": "8-4",
-          "sets": "17-10",
-          "points": "3"
-        },
-        {
-          "pos": "4",
-          "team": "Dianalund BK",
-          "teamID": "124300",
-          "isUs": false,
           "played": "3",
           "won": "1",
-          "score": "6-12",
-          "sets": "12-27",
-          "points": "2"
+          "score": "9-9",
+          "sets": "19-20",
+          "points": "3"
         },
         {
           "pos": "5",
