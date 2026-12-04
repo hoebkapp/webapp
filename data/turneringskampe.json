@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T07:52:29Z",
+ "updated": "2026-12-04T06:38:54Z",
  "club": "1151",
  "tournaments": [
   {
@@ -2044,12 +2044,118 @@
    "regAt": ""
   },
   {
+   "id": "122061",
+   "name": "VICTOR Efterskolemesterskaber - specielle tilmeldingsbetingelser",
+   "start": "2026-12-10",
+   "end": "2026-12-10",
+   "deadline": "2026-11-26",
+   "links": [
+    "deltagere",
+    "invitation"
+   ],
+   "classes": [
+    [
+     "122061",
+     "E-M*-række"
+    ],
+    [
+     "122056",
+     "U17/U19 A"
+    ],
+    [
+     "122057",
+     "U17/U19 B"
+    ],
+    [
+     "122058",
+     "U17/U19 C"
+    ],
+    [
+     "122059",
+     "U17/U19 D"
+    ],
+    [
+     "122060",
+     "U17/U19 X"
+    ]
+   ],
+   "url": "",
+   "regUrl": "https://www.badmintonplayer.dk/DBF/Turnering/DeltagerListe/122061",
+   "program": false,
+   "players": [],
+   "matches": [],
+   "regs": [
+    {
+     "ev": "Herresingle",
+     "players": [
+      {
+       "id": "338817",
+       "name": "Adam Trampe",
+       "club": "Hørsholm",
+       "us": true
+      }
+     ],
+     "cls": "U17/U19 D"
+    },
+    {
+     "ev": "Herredouble",
+     "players": [
+      {
+       "id": "368799",
+       "name": "Julius Havn",
+       "club": "Grønsund",
+       "us": false
+      },
+      {
+       "id": "346996",
+       "name": "Rasmus Toft Madsen",
+       "club": "Hørsholm",
+       "us": true
+      }
+     ],
+     "cls": "U17/U19 D"
+    },
+    {
+     "ev": "Herredouble",
+     "players": [
+      {
+       "id": "338817",
+       "name": "Adam Trampe",
+       "club": "Hørsholm",
+       "us": true
+      },
+      {
+       "id": "328442",
+       "name": "Frederik Agertoug",
+       "club": "Birkerød BK13",
+       "us": false
+      }
+     ],
+     "cls": "U17/U19 D"
+    },
+    {
+     "ev": "Herresingle",
+     "players": [
+      {
+       "id": "346996",
+       "name": "Rasmus Toft Madsen",
+       "club": "Hørsholm",
+       "us": true
+      }
+     ],
+     "cls": "U17/U19 X"
+    }
+   ],
+   "regAt": "2026-12-04T06:38:54Z"
+  },
+  {
    "id": "115718",
    "name": "Hørsholm",
    "start": "2026-12-12",
    "end": "2026-12-13",
    "deadline": "2026-11-26",
    "links": [
+    "deltagere",
     "invitation",
     "program",
     "resultater"
@@ -2207,7 +2313,68 @@
      "cls": "U11 D"
     }
    ],
-   "regAt": "2026-12-03T07:52:29Z"
+   "regAt": "2026-12-04T06:38:54Z"
+  },
+  {
+   "id": "116278",
+   "name": "Helsinge",
+   "start": "2026-12-12",
+   "end": "2026-12-13",
+   "deadline": "2026-11-26",
+   "links": [
+    "deltagere",
+    "invitation"
+   ],
+   "classes": [
+    [
+     "116278",
+     "U15 A"
+    ],
+    [
+     "116279",
+     "U15 B"
+    ],
+    [
+     "116280",
+     "U15 C"
+    ],
+    [
+     "116281",
+     "U15 D"
+    ]
+   ],
+   "url": "",
+   "regUrl": "https://www.badmintonplayer.dk/DBF/Turnering/DeltagerListe/116278",
+   "program": false,
+   "players": [],
+   "matches": [],
+   "regs": [
+    {
+     "ev": "Herresingle",
+     "players": [
+      {
+       "id": "352483",
+       "name": "Birk Lund Dujardin",
+       "club": "Hørsholm",
+       "us": true
+      }
+     ],
+     "cls": "U15 A"
+    },
+    {
+     "ev": "Herresingle",
+     "players": [
+      {
+       "id": "362142",
+       "name": "Maximilian Vessel Nielsen",
+       "club": "Hørsholm",
+       "us": true
+      }
+     ],
+     "cls": "U15 C"
+    }
+   ],
+   "regAt": "2026-12-04T06:38:54Z"
   },
   {
    "id": "117606",
@@ -2218,8 +2385,7 @@
    "links": [
     "invitation",
     "program",
-    "resultater",
-    "tilmelding"
+    "resultater"
    ],
    "classes": [
     [
@@ -2274,7 +2440,7 @@
      "cls": "U09 D"
     }
    ],
-   "regAt": "2026-12-03T07:52:29Z"
+   "regAt": "2026-12-04T06:38:54Z"
   },
   {
    "id": "119380",
@@ -2285,8 +2451,7 @@
    "links": [
     "invitation",
     "program",
-    "resultater",
-    "tilmelding"
+    "resultater"
    ],
    "classes": [
     [
@@ -2373,7 +2538,7 @@
      "cls": "U15 A"
     }
    ],
-   "regAt": "2026-12-03T07:52:29Z"
+   "regAt": "2026-12-04T06:38:54Z"
   }
  ]
 }
