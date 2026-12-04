@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T05:20:58+00:00",
+ "updated": "2026-12-04T05:21:59+00:00",
  "season": "2026",
  "app": "https://app.hoebk.dk/",
  "teams": 15,
@@ -38,17 +38,6 @@
    "url": "https://badmintonplayer.dk/DBF/HoldTurnering/Stilling/#5,2026,18858,1,1,,507831,1151,"
   },
   {
-   "team": "U15 B",
-   "club": "Hørsholm 2",
-   "date": "2026-12-06",
-   "time": "10:00",
-   "opponent": "Hillerød 1",
-   "home": false,
-   "listedHome": false,
-   "venue": "Frederikssundhallen",
-   "url": "https://badmintonplayer.dk/DBF/HoldTurnering/Stilling/#5,2026,19102,5,10,,514341,1151,"
-  },
-  {
    "team": "MOT 4 spillere Mester",
    "club": "Hørsholm 1",
    "date": "2026-12-06",
@@ -58,6 +47,17 @@
    "listedHome": false,
    "venue": "Skinderskovhallen 7-8",
    "url": "https://badmintonplayer.dk/DBF/HoldTurnering/Stilling/#5,2026,18960,16,19,,510396,1151,"
+  },
+  {
+   "team": "U15 B",
+   "club": "Hørsholm 2",
+   "date": "2026-12-06",
+   "time": "10:00",
+   "opponent": "Hillerød 1",
+   "home": false,
+   "listedHome": false,
+   "venue": "Frederikssundhallen",
+   "url": "https://badmintonplayer.dk/DBF/HoldTurnering/Stilling/#5,2026,19102,5,10,,514341,1151,"
   },
   {
    "team": "U15 B",
@@ -94,6 +94,20 @@
   }
  ],
  "results": [
+  {
+   "team": "MOT 4 spillere Mester",
+   "club": "Hørsholm 1",
+   "date": "2026-12-02",
+   "time": "19:15",
+   "opponent": "Grantoften 1",
+   "home": false,
+   "listedHome": false,
+   "venue": "Grantoftehallen",
+   "url": "https://badmintonplayer.dk/DBF/HoldTurnering/Stilling/#5,2026,18960,16,19,,510413,1151,",
+   "result": "1-5",
+   "outcome": "V",
+   "walkover": ""
+  },
   {
    "team": "MOT 4+4 Elite/Mester",
    "club": "Hørsholm 2",
@@ -189,20 +203,6 @@
    "venue": "Hareskovhallen",
    "url": "https://badmintonplayer.dk/DBF/HoldTurnering/Stilling/#5,2026,18971,16,19,,510450,1151,",
    "result": "10-2",
-   "outcome": "T",
-   "walkover": ""
-  },
-  {
-   "team": "U13 A",
-   "club": "Hørsholm 1",
-   "date": "2026-11-15",
-   "time": "10:00",
-   "opponent": "KBK Kbh. 1",
-   "home": false,
-   "listedHome": true,
-   "venue": "Værløsehallerne 5-7",
-   "url": "https://badmintonplayer.dk/DBF/HoldTurnering/Stilling/#5,2026,18975,4,8,,510584,1151,",
-   "result": "3-5",
    "outcome": "T",
    "walkover": ""
   }

@@ -1,9 +1,1051 @@
 {
-  "updated": "2026-12-03T21:56:39+00:00",
+  "updated": "2026-12-04T05:21:59+00:00",
   "season": "2026",
   "clubID": "1151",
   "source": "badmintonplayer.dk",
   "teams": [
+    {
+      "name": "Hørsholm 1",
+      "pulje": "MOT 4 spillere Mester Pulje 1",
+      "label": "MOT 4 spillere Mester",
+      "position": "2",
+      "standing": [
+        {
+          "pos": "1",
+          "team": "Lynge Uggeløse 2",
+          "teamID": "122643",
+          "isUs": false,
+          "played": "4",
+          "won": "4",
+          "score": "18-6",
+          "sets": "37-15",
+          "points": "10"
+        },
+        {
+          "pos": "2",
+          "team": "Hørsholm 1",
+          "teamID": "122641",
+          "isUs": true,
+          "played": "3",
+          "won": "2",
+          "score": "13-5",
+          "sets": "29-11",
+          "points": "7"
+        },
+        {
+          "pos": "3",
+          "team": "Ganløse 1",
+          "teamID": "122644",
+          "isUs": false,
+          "played": "5",
+          "won": "2",
+          "score": "16-14",
+          "sets": "36-31",
+          "points": "7"
+        },
+        {
+          "pos": "4",
+          "team": "Slangerup 3",
+          "teamID": "122645",
+          "isUs": false,
+          "played": "5",
+          "won": "2",
+          "score": "15-15",
+          "sets": "33-34",
+          "points": "7"
+        },
+        {
+          "pos": "5",
+          "team": "Herlev/Hjorten 2",
+          "teamID": "122640",
+          "isUs": false,
+          "played": "3",
+          "won": "1",
+          "score": "10-8",
+          "sets": "24-19",
+          "points": "5"
+        },
+        {
+          "pos": "6",
+          "team": "Team Nordkysten 1",
+          "teamID": "122853",
+          "isUs": false,
+          "played": "5",
+          "won": "1",
+          "score": "12-18",
+          "sets": "29-40",
+          "points": "5"
+        },
+        {
+          "pos": "7",
+          "team": "Grantoften 1",
+          "teamID": "122646",
+          "isUs": false,
+          "played": "5",
+          "won": "1",
+          "score": "10-20",
+          "sets": "23-43",
+          "points": "5"
+        },
+        {
+          "pos": "8",
+          "team": "Birkerød BK13 1",
+          "teamID": "122639",
+          "isUs": false,
+          "played": "3",
+          "won": "1",
+          "score": "8-10",
+          "sets": "18-22",
+          "points": "3"
+        },
+        {
+          "pos": "9",
+          "team": "Lynge Uggeløse 1",
+          "teamID": "122642",
+          "isUs": false,
+          "played": "3",
+          "won": "1",
+          "score": "6-12",
+          "sets": "14-28",
+          "points": "2"
+        }
+      ],
+      "leagueGroupID": "18960",
+      "ageGroupID": "16",
+      "leagueGroupTeamID": "122641",
+      "bpArgs": {
+        "seasonID": "2026",
+        "leagueGroupID": "18960",
+        "ageGroupID": "16",
+        "regionID": "19",
+        "leagueGroupTeamID": "122641",
+        "clubID": "1151",
+        "playerID": ""
+      },
+      "url": "https://badmintonplayer.dk/DBF/HoldTurnering/Stilling/#3,2026,18960,16,19,122641,,1151,",
+      "standingUrl": "https://badmintonplayer.dk/DBF/HoldTurnering/Stilling/#2,2026,18960,16,19,,,1151,",
+      "matches": [
+        {
+          "date": "2026-10-04",
+          "time": "10:00",
+          "home": "Hørsholm 1",
+          "away": "Lynge Uggeløse 2",
+          "isHome": true,
+          "opponent": "Lynge Uggeløse 2",
+          "organiser": "",
+          "venue": "Hørsholm Badminton Hal 1-2",
+          "result": "2-4",
+          "points": "1-2",
+          "outcome": "T",
+          "walkover": "",
+          "played": true,
+          "matchID": "510401",
+          "url": "https://badmintonplayer.dk/DBF/HoldTurnering/Stilling/#5,2026,18960,16,19,,510401,1151,",
+          "games": [
+            {
+              "discipline": "1. D",
+              "home": [
+                {
+                  "id": "251767",
+                  "name": "Christian Skytt"
+                },
+                {
+                  "id": "360548",
+                  "name": "MUHAMMAD MOHSIN Ali KHAN"
+                }
+              ],
+              "away": [
+                {
+                  "id": "9109",
+                  "name": "Jesper Theill"
+                },
+                {
+                  "id": "6991",
+                  "name": "Henrik B Pedersen"
+                }
+              ],
+              "sets": [
+                [
+                  12,
+                  15
+                ],
+                [
+                  10,
+                  15
+                ]
+              ],
+              "winner": "away",
+              "walkover": ""
+            },
+            {
+              "discipline": "2. D",
+              "home": [
+                {
+                  "id": "245961",
+                  "name": "Jesper Østergaard"
+                },
+                {
+                  "id": "9643",
+                  "name": "Kim Eriksen"
+                }
+              ],
+              "away": [
+                {
+                  "id": "10474",
+                  "name": "Mads Thostrup"
+                },
+                {
+                  "id": "10715",
+                  "name": "Camilla Vauvert"
+                }
+              ],
+              "sets": [
+                [
+                  15,
+                  13
+                ],
+                [
+                  15,
+                  17
+                ],
+                [
+                  12,
+                  15
+                ]
+              ],
+              "winner": "away",
+              "walkover": ""
+            },
+            {
+              "discipline": "3. D",
+              "home": [
+                {
+                  "id": "245961",
+                  "name": "Jesper Østergaard"
+                },
+                {
+                  "id": "251767",
+                  "name": "Christian Skytt"
+                }
+              ],
+              "away": [
+                {
+                  "id": "9109",
+                  "name": "Jesper Theill"
+                },
+                {
+                  "id": "10474",
+                  "name": "Mads Thostrup"
+                }
+              ],
+              "sets": [
+                [
+                  11,
+                  15
+                ],
+                [
+                  3,
+                  15
+                ]
+              ],
+              "winner": "away",
+              "walkover": ""
+            },
+            {
+              "discipline": "4. D",
+              "home": [
+                {
+                  "id": "9643",
+                  "name": "Kim Eriksen"
+                },
+                {
+                  "id": "360548",
+                  "name": "MUHAMMAD MOHSIN Ali KHAN"
+                }
+              ],
+              "away": [
+                {
+                  "id": "6991",
+                  "name": "Henrik B Pedersen"
+                },
+                {
+                  "id": "10715",
+                  "name": "Camilla Vauvert"
+                }
+              ],
+              "sets": [
+                [
+                  15,
+                  9
+                ],
+                [
+                  15,
+                  9
+                ]
+              ],
+              "winner": "home",
+              "walkover": ""
+            },
+            {
+              "discipline": "5. D",
+              "home": [
+                {
+                  "id": "251767",
+                  "name": "Christian Skytt"
+                },
+                {
+                  "id": "9643",
+                  "name": "Kim Eriksen"
+                }
+              ],
+              "away": [
+                {
+                  "id": "9109",
+                  "name": "Jesper Theill"
+                },
+                {
+                  "id": "10715",
+                  "name": "Camilla Vauvert"
+                }
+              ],
+              "sets": [
+                [
+                  16,
+                  14
+                ],
+                [
+                  15,
+                  9
+                ]
+              ],
+              "winner": "home",
+              "walkover": ""
+            },
+            {
+              "discipline": "6. D",
+              "home": [
+                {
+                  "id": "360548",
+                  "name": "MUHAMMAD MOHSIN Ali KHAN"
+                },
+                {
+                  "id": "245961",
+                  "name": "Jesper Østergaard"
+                }
+              ],
+              "away": [
+                {
+                  "id": "10474",
+                  "name": "Mads Thostrup"
+                },
+                {
+                  "id": "6991",
+                  "name": "Henrik B Pedersen"
+                }
+              ],
+              "sets": [
+                [
+                  15,
+                  10
+                ],
+                [
+                  14,
+                  16
+                ],
+                [
+                  12,
+                  15
+                ]
+              ],
+              "winner": "away",
+              "walkover": ""
+            }
+          ],
+          "travel": {
+            "min": 0,
+            "km": 0,
+            "precision": "hal",
+            "lat": 55.8783,
+            "lon": 12.5167,
+            "query": "Hørsholm Badminton Hal, Hørsholm"
+          }
+        },
+        {
+          "date": "2026-11-08",
+          "time": "10:00",
+          "home": "Hørsholm 1",
+          "away": "Slangerup 3",
+          "isHome": true,
+          "opponent": "Slangerup 3",
+          "organiser": "",
+          "venue": "Hørsholm Badminton Hal 5-6",
+          "result": "6-0",
+          "points": "3-0",
+          "outcome": "V",
+          "walkover": "",
+          "played": true,
+          "matchID": "510410",
+          "url": "https://badmintonplayer.dk/DBF/HoldTurnering/Stilling/#5,2026,18960,16,19,,510410,1151,",
+          "games": [
+            {
+              "discipline": "1. D",
+              "home": [
+                {
+                  "id": "355614",
+                  "name": "Kent bisgaard"
+                },
+                {
+                  "id": "158737",
+                  "name": "Michael Schutt Nielsen"
+                }
+              ],
+              "away": [
+                {
+                  "id": "357321",
+                  "name": "Jacob Qvistgaard"
+                },
+                {
+                  "id": "362873",
+                  "name": "Jesper Piel-Steenberg"
+                }
+              ],
+              "sets": [
+                [
+                  15,
+                  9
+                ],
+                [
+                  15,
+                  8
+                ]
+              ],
+              "winner": "home",
+              "walkover": ""
+            },
+            {
+              "discipline": "2. D",
+              "home": [
+                {
+                  "id": "251767",
+                  "name": "Christian Skytt"
+                },
+                {
+                  "id": "9643",
+                  "name": "Kim Eriksen"
+                }
+              ],
+              "away": [
+                {
+                  "id": "311969",
+                  "name": "Thomas Rosengård Poulsen"
+                },
+                {
+                  "id": "86529",
+                  "name": "Lucas Johansen"
+                }
+              ],
+              "sets": [
+                [
+                  10,
+                  15
+                ],
+                [
+                  15,
+                  9
+                ],
+                [
+                  15,
+                  8
+                ]
+              ],
+              "winner": "home",
+              "walkover": ""
+            },
+            {
+              "discipline": "3. D",
+              "home": [
+                {
+                  "id": "251767",
+                  "name": "Christian Skytt"
+                },
+                {
+                  "id": "355614",
+                  "name": "Kent bisgaard"
+                }
+              ],
+              "away": [
+                {
+                  "id": "357321",
+                  "name": "Jacob Qvistgaard"
+                },
+                {
+                  "id": "86529",
+                  "name": "Lucas Johansen"
+                }
+              ],
+              "sets": [
+                [
+                  15,
+                  9
+                ],
+                [
+                  15,
+                  10
+                ]
+              ],
+              "winner": "home",
+              "walkover": ""
+            },
+            {
+              "discipline": "4. D",
+              "home": [
+                {
+                  "id": "9643",
+                  "name": "Kim Eriksen"
+                },
+                {
+                  "id": "158737",
+                  "name": "Michael Schutt Nielsen"
+                }
+              ],
+              "away": [
+                {
+                  "id": "362873",
+                  "name": "Jesper Piel-Steenberg"
+                },
+                {
+                  "id": "311969",
+                  "name": "Thomas Rosengård Poulsen"
+                }
+              ],
+              "sets": [
+                [
+                  15,
+                  10
+                ],
+                [
+                  15,
+                  6
+                ]
+              ],
+              "winner": "home",
+              "walkover": ""
+            },
+            {
+              "discipline": "5. D",
+              "home": [
+                {
+                  "id": "251767",
+                  "name": "Christian Skytt"
+                },
+                {
+                  "id": "158737",
+                  "name": "Michael Schutt Nielsen"
+                }
+              ],
+              "away": [
+                {
+                  "id": "362873",
+                  "name": "Jesper Piel-Steenberg"
+                },
+                {
+                  "id": "86529",
+                  "name": "Lucas Johansen"
+                }
+              ],
+              "sets": [
+                [
+                  15,
+                  11
+                ],
+                [
+                  15,
+                  11
+                ]
+              ],
+              "winner": "home",
+              "walkover": ""
+            },
+            {
+              "discipline": "6. D",
+              "home": [
+                {
+                  "id": "9643",
+                  "name": "Kim Eriksen"
+                },
+                {
+                  "id": "355614",
+                  "name": "Kent bisgaard"
+                }
+              ],
+              "away": [
+                {
+                  "id": "311969",
+                  "name": "Thomas Rosengård Poulsen"
+                },
+                {
+                  "id": "357321",
+                  "name": "Jacob Qvistgaard"
+                }
+              ],
+              "sets": [
+                [
+                  15,
+                  13
+                ],
+                [
+                  15,
+                  12
+                ]
+              ],
+              "winner": "home",
+              "walkover": ""
+            }
+          ],
+          "travel": {
+            "min": 0,
+            "km": 0,
+            "precision": "hal",
+            "lat": 55.8783,
+            "lon": 12.5167,
+            "query": "Hørsholm Badminton Hal, Hørsholm"
+          }
+        },
+        {
+          "date": "2026-12-02",
+          "time": "19:15",
+          "home": "Grantoften 1",
+          "away": "Hørsholm 1",
+          "isHome": false,
+          "opponent": "Grantoften 1",
+          "organiser": "",
+          "venue": "Grantoftehallen",
+          "result": "1-5",
+          "points": "0-3",
+          "outcome": "V",
+          "walkover": "",
+          "played": true,
+          "matchID": "510413",
+          "url": "https://badmintonplayer.dk/DBF/HoldTurnering/Stilling/#5,2026,18960,16,19,,510413,1151,",
+          "games": [
+            {
+              "discipline": "1. D",
+              "home": [
+                {
+                  "id": "337278",
+                  "name": "Patrick Sørensen"
+                },
+                {
+                  "id": "206630",
+                  "name": "Søren Edwin Hansen"
+                }
+              ],
+              "away": [
+                {
+                  "id": "360548",
+                  "name": "MUHAMMAD MOHSIN Ali KHAN"
+                },
+                {
+                  "id": "355614",
+                  "name": "Kent bisgaard"
+                }
+              ],
+              "sets": [
+                [
+                  12,
+                  15
+                ],
+                [
+                  13,
+                  15
+                ]
+              ],
+              "winner": "away",
+              "walkover": ""
+            },
+            {
+              "discipline": "2. D",
+              "home": [
+                {
+                  "id": "157082",
+                  "name": "Jan Krøger Jensen"
+                },
+                {
+                  "id": "85584",
+                  "name": "Nicoline Hardt"
+                }
+              ],
+              "away": [
+                {
+                  "id": "251767",
+                  "name": "Christian Skytt"
+                },
+                {
+                  "id": "9643",
+                  "name": "Kim Eriksen"
+                }
+              ],
+              "sets": [
+                [
+                  13,
+                  15
+                ],
+                [
+                  9,
+                  15
+                ]
+              ],
+              "winner": "away",
+              "walkover": ""
+            },
+            {
+              "discipline": "3. D",
+              "home": [
+                {
+                  "id": "337278",
+                  "name": "Patrick Sørensen"
+                },
+                {
+                  "id": "157082",
+                  "name": "Jan Krøger Jensen"
+                }
+              ],
+              "away": [
+                {
+                  "id": "355614",
+                  "name": "Kent bisgaard"
+                },
+                {
+                  "id": "251767",
+                  "name": "Christian Skytt"
+                }
+              ],
+              "sets": [
+                [
+                  15,
+                  11
+                ],
+                [
+                  13,
+                  15
+                ],
+                [
+                  16,
+                  14
+                ]
+              ],
+              "winner": "home",
+              "walkover": ""
+            },
+            {
+              "discipline": "4. D",
+              "home": [
+                {
+                  "id": "206630",
+                  "name": "Søren Edwin Hansen"
+                },
+                {
+                  "id": "345712",
+                  "name": "Flemming Sonnesen"
+                }
+              ],
+              "away": [
+                {
+                  "id": "360548",
+                  "name": "MUHAMMAD MOHSIN Ali KHAN"
+                },
+                {
+                  "id": "9643",
+                  "name": "Kim Eriksen"
+                }
+              ],
+              "sets": [
+                [
+                  8,
+                  15
+                ],
+                [
+                  11,
+                  15
+                ]
+              ],
+              "winner": "away",
+              "walkover": ""
+            },
+            {
+              "discipline": "5. D",
+              "home": [
+                {
+                  "id": "337278",
+                  "name": "Patrick Sørensen"
+                },
+                {
+                  "id": "345712",
+                  "name": "Flemming Sonnesen"
+                }
+              ],
+              "away": [
+                {
+                  "id": "355614",
+                  "name": "Kent bisgaard"
+                },
+                {
+                  "id": "9643",
+                  "name": "Kim Eriksen"
+                }
+              ],
+              "sets": [
+                [
+                  11,
+                  15
+                ],
+                [
+                  7,
+                  15
+                ]
+              ],
+              "winner": "away",
+              "walkover": ""
+            },
+            {
+              "discipline": "6. D",
+              "home": [
+                {
+                  "id": "206630",
+                  "name": "Søren Edwin Hansen"
+                },
+                {
+                  "id": "85584",
+                  "name": "Nicoline Hardt"
+                }
+              ],
+              "away": [
+                {
+                  "id": "360548",
+                  "name": "MUHAMMAD MOHSIN Ali KHAN"
+                },
+                {
+                  "id": "251767",
+                  "name": "Christian Skytt"
+                }
+              ],
+              "sets": [
+                [
+                  8,
+                  15
+                ],
+                [
+                  11,
+                  15
+                ]
+              ],
+              "winner": "away",
+              "walkover": ""
+            }
+          ],
+          "travel": {
+            "min": 31,
+            "km": 31,
+            "precision": "by",
+            "lat": 55.7267,
+            "lon": 12.3435,
+            "query": "Grantoftehallen, Grantoften"
+          }
+        },
+        {
+          "date": "2026-12-06",
+          "time": "10:00",
+          "home": "Herlev/Hjorten 2",
+          "away": "Hørsholm 1",
+          "isHome": false,
+          "opponent": "Herlev/Hjorten 2",
+          "organiser": "",
+          "venue": "Skinderskovhallen 7-8",
+          "result": null,
+          "points": null,
+          "outcome": null,
+          "walkover": "",
+          "played": false,
+          "matchID": "510396",
+          "url": "https://badmintonplayer.dk/DBF/HoldTurnering/Stilling/#5,2026,18960,16,19,,510396,1151,",
+          "games": [],
+          "travel": {
+            "min": 24,
+            "km": 24,
+            "precision": "hal",
+            "lat": 55.746,
+            "lon": 12.4121,
+            "query": "Skinderskovhallen, Herlev"
+          }
+        },
+        {
+          "date": "2027-01-31",
+          "time": "10:00",
+          "home": "Hørsholm 1",
+          "away": "Team Nordkysten 1",
+          "isHome": true,
+          "opponent": "Team Nordkysten 1",
+          "organiser": "",
+          "venue": "Hørsholm Badminton Hal 5-6",
+          "result": null,
+          "points": null,
+          "outcome": null,
+          "walkover": "",
+          "played": false,
+          "matchID": "510419",
+          "url": "https://badmintonplayer.dk/DBF/HoldTurnering/Stilling/#5,2026,18960,16,19,,510419,1151,",
+          "games": [],
+          "travel": {
+            "min": 0,
+            "km": 0,
+            "precision": "hal",
+            "lat": 55.8783,
+            "lon": 12.5167,
+            "query": "Hørsholm Badminton Hal, Hørsholm"
+          }
+        },
+        {
+          "date": "2027-02-07",
+          "time": "13:00",
+          "home": "Ganløse 1",
+          "away": "Hørsholm 1",
+          "isHome": false,
+          "opponent": "Ganløse 1",
+          "organiser": "",
+          "venue": "Ganløse Hallen 1-2",
+          "result": null,
+          "points": null,
+          "outcome": null,
+          "walkover": "",
+          "played": false,
+          "matchID": "510421",
+          "url": "https://badmintonplayer.dk/DBF/HoldTurnering/Stilling/#5,2026,18960,16,19,,510421,1151,",
+          "games": [],
+          "travel": {
+            "min": 31,
+            "km": 24,
+            "precision": "hal",
+            "lat": 55.7902,
+            "lon": 12.2615,
+            "query": "Ganløse Hallen, Ganløse"
+          }
+        },
+        {
+          "date": "2027-02-28",
+          "time": "10:00",
+          "home": "Birkerød BK13 1",
+          "away": "Hørsholm 1",
+          "isHome": false,
+          "opponent": "Birkerød BK13 1",
+          "organiser": "",
+          "venue": "BBK-Hallen 1-2",
+          "result": null,
+          "points": null,
+          "outcome": null,
+          "walkover": "",
+          "played": false,
+          "matchID": "510425",
+          "url": "https://badmintonplayer.dk/DBF/HoldTurnering/Stilling/#5,2026,18960,16,19,,510425,1151,",
+          "games": [],
+          "travel": {
+            "min": 14,
+            "km": 9,
+            "precision": "by",
+            "lat": 55.8403,
+            "lon": 12.4288,
+            "query": "BBK-Hallen, Birkerød BK13"
+          }
+        },
+        {
+          "date": "2027-03-14",
+          "time": "10:00",
+          "home": "Hørsholm 1",
+          "away": "Lynge Uggeløse 1",
+          "isHome": true,
+          "opponent": "Lynge Uggeløse 1",
+          "organiser": "",
+          "venue": "Hørsholm Badminton Hal 1-2",
+          "result": null,
+          "points": null,
+          "outcome": null,
+          "walkover": "",
+          "played": false,
+          "matchID": "510429",
+          "url": "https://badmintonplayer.dk/DBF/HoldTurnering/Stilling/#5,2026,18960,16,19,,510429,1151,",
+          "games": [],
+          "travel": {
+            "min": 0,
+            "km": 0,
+            "precision": "hal",
+            "lat": 55.8783,
+            "lon": 12.5167,
+            "query": "Hørsholm Badminton Hal, Hørsholm"
+          }
+        }
+      ],
+      "players": [
+        {
+          "id": "251767",
+          "name": "Christian Skytt",
+          "games": 9,
+          "won": 6,
+          "disciplines": [
+            "D"
+          ],
+          "url": "https://badmintonplayer.dk/DBF/Spiller/VisSpiller/#251767"
+        },
+        {
+          "id": "9643",
+          "name": "Kim Eriksen",
+          "games": 9,
+          "won": 8,
+          "disciplines": [
+            "D"
+          ],
+          "url": "https://badmintonplayer.dk/DBF/Spiller/VisSpiller/#9643"
+        },
+        {
+          "id": "355614",
+          "name": "Kent bisgaard",
+          "games": 6,
+          "won": 5,
+          "disciplines": [
+            "D"
+          ],
+          "url": "https://badmintonplayer.dk/DBF/Spiller/VisSpiller/#355614"
+        },
+        {
+          "id": "360548",
+          "name": "MUHAMMAD MOHSIN Ali KHAN",
+          "games": 6,
+          "won": 4,
+          "disciplines": [
+            "D"
+          ],
+          "url": "https://badmintonplayer.dk/DBF/Spiller/VisSpiller/#360548"
+        },
+        {
+          "id": "245961",
+          "name": "Jesper Østergaard",
+          "games": 3,
+          "won": 0,
+          "disciplines": [
+            "D"
+          ],
+          "url": "https://badmintonplayer.dk/DBF/Spiller/VisSpiller/#245961"
+        },
+        {
+          "id": "158737",
+          "name": "Michael Schutt Nielsen",
+          "games": 3,
+          "won": 3,
+          "disciplines": [
+            "D"
+          ],
+          "url": "https://badmintonplayer.dk/DBF/Spiller/VisSpiller/#158737"
+        }
+      ]
+    },
     {
       "name": "Hørsholm 2",
       "pulje": "MOT 4+4 Elite/Mester Pulje 1",
@@ -14793,6 +15835,17 @@
         },
         {
           "pos": "5",
+          "team": "KBK Kbh. 4 (O)",
+          "teamID": "122007",
+          "isUs": false,
+          "played": "6",
+          "won": "3",
+          "score": "37-41",
+          "sets": "89-96",
+          "points": "46"
+        },
+        {
+          "pos": "6",
           "team": "Nivå-Kokkedal",
           "teamID": "122006",
           "isUs": false,
@@ -14803,26 +15856,15 @@
           "points": "40"
         },
         {
-          "pos": "6",
-          "team": "KBK Kbh. 4 (O)",
-          "teamID": "122007",
-          "isUs": false,
-          "played": "5",
-          "won": "2",
-          "score": "29-36",
-          "sets": "70-83",
-          "points": "35"
-        },
-        {
           "pos": "7",
           "team": "SAIF Kbh. (N)",
           "teamID": "122003",
           "isUs": false,
-          "played": "5",
+          "played": "6",
           "won": "1",
-          "score": "15-50",
-          "sets": "40-108",
-          "points": "18"
+          "score": "20-58",
+          "sets": "53-127",
+          "points": "23"
         },
         {
           "pos": "8",
@@ -21180,833 +22222,6 @@
             "HD"
           ],
           "url": "https://badmintonplayer.dk/DBF/Spiller/VisSpiller/#318476"
-        }
-      ]
-    },
-    {
-      "name": "Hørsholm 1",
-      "pulje": "MOT 4 spillere Mester Pulje 1",
-      "label": "MOT 4 spillere Mester",
-      "position": "7",
-      "standing": [
-        {
-          "pos": "1",
-          "team": "Lynge Uggeløse 2",
-          "teamID": "122643",
-          "isUs": false,
-          "played": "4",
-          "won": "4",
-          "score": "18-6",
-          "sets": "37-15",
-          "points": "10"
-        },
-        {
-          "pos": "2",
-          "team": "Ganløse 1",
-          "teamID": "122644",
-          "isUs": false,
-          "played": "5",
-          "won": "2",
-          "score": "16-14",
-          "sets": "36-31",
-          "points": "7"
-        },
-        {
-          "pos": "3",
-          "team": "Slangerup 3",
-          "teamID": "122645",
-          "isUs": false,
-          "played": "5",
-          "won": "2",
-          "score": "15-15",
-          "sets": "33-34",
-          "points": "7"
-        },
-        {
-          "pos": "4",
-          "team": "Herlev/Hjorten 2",
-          "teamID": "122640",
-          "isUs": false,
-          "played": "3",
-          "won": "1",
-          "score": "10-8",
-          "sets": "24-19",
-          "points": "5"
-        },
-        {
-          "pos": "5",
-          "team": "Grantoften 1",
-          "teamID": "122646",
-          "isUs": false,
-          "played": "4",
-          "won": "1",
-          "score": "9-15",
-          "sets": "21-32",
-          "points": "5"
-        },
-        {
-          "pos": "6",
-          "team": "Team Nordkysten 1",
-          "teamID": "122853",
-          "isUs": false,
-          "played": "5",
-          "won": "1",
-          "score": "12-18",
-          "sets": "29-40",
-          "points": "5"
-        },
-        {
-          "pos": "7",
-          "team": "Hørsholm 1",
-          "teamID": "122641",
-          "isUs": true,
-          "played": "2",
-          "won": "1",
-          "score": "8-4",
-          "sets": "18-9",
-          "points": "4"
-        },
-        {
-          "pos": "8",
-          "team": "Birkerød BK13 1",
-          "teamID": "122639",
-          "isUs": false,
-          "played": "3",
-          "won": "1",
-          "score": "8-10",
-          "sets": "18-22",
-          "points": "3"
-        },
-        {
-          "pos": "9",
-          "team": "Lynge Uggeløse 1",
-          "teamID": "122642",
-          "isUs": false,
-          "played": "3",
-          "won": "1",
-          "score": "6-12",
-          "sets": "14-28",
-          "points": "2"
-        }
-      ],
-      "leagueGroupID": "18960",
-      "ageGroupID": "16",
-      "leagueGroupTeamID": "122641",
-      "bpArgs": {
-        "seasonID": "2026",
-        "leagueGroupID": "18960",
-        "ageGroupID": "16",
-        "regionID": "19",
-        "leagueGroupTeamID": "122641",
-        "clubID": "1151",
-        "playerID": ""
-      },
-      "url": "https://badmintonplayer.dk/DBF/HoldTurnering/Stilling/#3,2026,18960,16,19,122641,,1151,",
-      "standingUrl": "https://badmintonplayer.dk/DBF/HoldTurnering/Stilling/#2,2026,18960,16,19,,,1151,",
-      "matches": [
-        {
-          "date": "2026-10-04",
-          "time": "10:00",
-          "home": "Hørsholm 1",
-          "away": "Lynge Uggeløse 2",
-          "isHome": true,
-          "opponent": "Lynge Uggeløse 2",
-          "organiser": "",
-          "venue": "Hørsholm Badminton Hal 1-2",
-          "result": "2-4",
-          "points": "1-2",
-          "outcome": "T",
-          "walkover": "",
-          "played": true,
-          "matchID": "510401",
-          "url": "https://badmintonplayer.dk/DBF/HoldTurnering/Stilling/#5,2026,18960,16,19,,510401,1151,",
-          "games": [
-            {
-              "discipline": "1. D",
-              "home": [
-                {
-                  "id": "251767",
-                  "name": "Christian Skytt"
-                },
-                {
-                  "id": "360548",
-                  "name": "MUHAMMAD MOHSIN Ali KHAN"
-                }
-              ],
-              "away": [
-                {
-                  "id": "9109",
-                  "name": "Jesper Theill"
-                },
-                {
-                  "id": "6991",
-                  "name": "Henrik B Pedersen"
-                }
-              ],
-              "sets": [
-                [
-                  12,
-                  15
-                ],
-                [
-                  10,
-                  15
-                ]
-              ],
-              "winner": "away",
-              "walkover": ""
-            },
-            {
-              "discipline": "2. D",
-              "home": [
-                {
-                  "id": "245961",
-                  "name": "Jesper Østergaard"
-                },
-                {
-                  "id": "9643",
-                  "name": "Kim Eriksen"
-                }
-              ],
-              "away": [
-                {
-                  "id": "10474",
-                  "name": "Mads Thostrup"
-                },
-                {
-                  "id": "10715",
-                  "name": "Camilla Vauvert"
-                }
-              ],
-              "sets": [
-                [
-                  15,
-                  13
-                ],
-                [
-                  15,
-                  17
-                ],
-                [
-                  12,
-                  15
-                ]
-              ],
-              "winner": "away",
-              "walkover": ""
-            },
-            {
-              "discipline": "3. D",
-              "home": [
-                {
-                  "id": "245961",
-                  "name": "Jesper Østergaard"
-                },
-                {
-                  "id": "251767",
-                  "name": "Christian Skytt"
-                }
-              ],
-              "away": [
-                {
-                  "id": "9109",
-                  "name": "Jesper Theill"
-                },
-                {
-                  "id": "10474",
-                  "name": "Mads Thostrup"
-                }
-              ],
-              "sets": [
-                [
-                  11,
-                  15
-                ],
-                [
-                  3,
-                  15
-                ]
-              ],
-              "winner": "away",
-              "walkover": ""
-            },
-            {
-              "discipline": "4. D",
-              "home": [
-                {
-                  "id": "9643",
-                  "name": "Kim Eriksen"
-                },
-                {
-                  "id": "360548",
-                  "name": "MUHAMMAD MOHSIN Ali KHAN"
-                }
-              ],
-              "away": [
-                {
-                  "id": "6991",
-                  "name": "Henrik B Pedersen"
-                },
-                {
-                  "id": "10715",
-                  "name": "Camilla Vauvert"
-                }
-              ],
-              "sets": [
-                [
-                  15,
-                  9
-                ],
-                [
-                  15,
-                  9
-                ]
-              ],
-              "winner": "home",
-              "walkover": ""
-            },
-            {
-              "discipline": "5. D",
-              "home": [
-                {
-                  "id": "251767",
-                  "name": "Christian Skytt"
-                },
-                {
-                  "id": "9643",
-                  "name": "Kim Eriksen"
-                }
-              ],
-              "away": [
-                {
-                  "id": "9109",
-                  "name": "Jesper Theill"
-                },
-                {
-                  "id": "10715",
-                  "name": "Camilla Vauvert"
-                }
-              ],
-              "sets": [
-                [
-                  16,
-                  14
-                ],
-                [
-                  15,
-                  9
-                ]
-              ],
-              "winner": "home",
-              "walkover": ""
-            },
-            {
-              "discipline": "6. D",
-              "home": [
-                {
-                  "id": "360548",
-                  "name": "MUHAMMAD MOHSIN Ali KHAN"
-                },
-                {
-                  "id": "245961",
-                  "name": "Jesper Østergaard"
-                }
-              ],
-              "away": [
-                {
-                  "id": "10474",
-                  "name": "Mads Thostrup"
-                },
-                {
-                  "id": "6991",
-                  "name": "Henrik B Pedersen"
-                }
-              ],
-              "sets": [
-                [
-                  15,
-                  10
-                ],
-                [
-                  14,
-                  16
-                ],
-                [
-                  12,
-                  15
-                ]
-              ],
-              "winner": "away",
-              "walkover": ""
-            }
-          ],
-          "travel": {
-            "min": 0,
-            "km": 0,
-            "precision": "hal",
-            "lat": 55.8783,
-            "lon": 12.5167,
-            "query": "Hørsholm Badminton Hal, Hørsholm"
-          }
-        },
-        {
-          "date": "2026-11-08",
-          "time": "10:00",
-          "home": "Hørsholm 1",
-          "away": "Slangerup 3",
-          "isHome": true,
-          "opponent": "Slangerup 3",
-          "organiser": "",
-          "venue": "Hørsholm Badminton Hal 5-6",
-          "result": "6-0",
-          "points": "3-0",
-          "outcome": "V",
-          "walkover": "",
-          "played": true,
-          "matchID": "510410",
-          "url": "https://badmintonplayer.dk/DBF/HoldTurnering/Stilling/#5,2026,18960,16,19,,510410,1151,",
-          "games": [
-            {
-              "discipline": "1. D",
-              "home": [
-                {
-                  "id": "355614",
-                  "name": "Kent bisgaard"
-                },
-                {
-                  "id": "158737",
-                  "name": "Michael Schutt Nielsen"
-                }
-              ],
-              "away": [
-                {
-                  "id": "357321",
-                  "name": "Jacob Qvistgaard"
-                },
-                {
-                  "id": "362873",
-                  "name": "Jesper Piel-Steenberg"
-                }
-              ],
-              "sets": [
-                [
-                  15,
-                  9
-                ],
-                [
-                  15,
-                  8
-                ]
-              ],
-              "winner": "home",
-              "walkover": ""
-            },
-            {
-              "discipline": "2. D",
-              "home": [
-                {
-                  "id": "251767",
-                  "name": "Christian Skytt"
-                },
-                {
-                  "id": "9643",
-                  "name": "Kim Eriksen"
-                }
-              ],
-              "away": [
-                {
-                  "id": "311969",
-                  "name": "Thomas Rosengård Poulsen"
-                },
-                {
-                  "id": "86529",
-                  "name": "Lucas Johansen"
-                }
-              ],
-              "sets": [
-                [
-                  10,
-                  15
-                ],
-                [
-                  15,
-                  9
-                ],
-                [
-                  15,
-                  8
-                ]
-              ],
-              "winner": "home",
-              "walkover": ""
-            },
-            {
-              "discipline": "3. D",
-              "home": [
-                {
-                  "id": "251767",
-                  "name": "Christian Skytt"
-                },
-                {
-                  "id": "355614",
-                  "name": "Kent bisgaard"
-                }
-              ],
-              "away": [
-                {
-                  "id": "357321",
-                  "name": "Jacob Qvistgaard"
-                },
-                {
-                  "id": "86529",
-                  "name": "Lucas Johansen"
-                }
-              ],
-              "sets": [
-                [
-                  15,
-                  9
-                ],
-                [
-                  15,
-                  10
-                ]
-              ],
-              "winner": "home",
-              "walkover": ""
-            },
-            {
-              "discipline": "4. D",
-              "home": [
-                {
-                  "id": "9643",
-                  "name": "Kim Eriksen"
-                },
-                {
-                  "id": "158737",
-                  "name": "Michael Schutt Nielsen"
-                }
-              ],
-              "away": [
-                {
-                  "id": "362873",
-                  "name": "Jesper Piel-Steenberg"
-                },
-                {
-                  "id": "311969",
-                  "name": "Thomas Rosengård Poulsen"
-                }
-              ],
-              "sets": [
-                [
-                  15,
-                  10
-                ],
-                [
-                  15,
-                  6
-                ]
-              ],
-              "winner": "home",
-              "walkover": ""
-            },
-            {
-              "discipline": "5. D",
-              "home": [
-                {
-                  "id": "251767",
-                  "name": "Christian Skytt"
-                },
-                {
-                  "id": "158737",
-                  "name": "Michael Schutt Nielsen"
-                }
-              ],
-              "away": [
-                {
-                  "id": "362873",
-                  "name": "Jesper Piel-Steenberg"
-                },
-                {
-                  "id": "86529",
-                  "name": "Lucas Johansen"
-                }
-              ],
-              "sets": [
-                [
-                  15,
-                  11
-                ],
-                [
-                  15,
-                  11
-                ]
-              ],
-              "winner": "home",
-              "walkover": ""
-            },
-            {
-              "discipline": "6. D",
-              "home": [
-                {
-                  "id": "9643",
-                  "name": "Kim Eriksen"
-                },
-                {
-                  "id": "355614",
-                  "name": "Kent bisgaard"
-                }
-              ],
-              "away": [
-                {
-                  "id": "311969",
-                  "name": "Thomas Rosengård Poulsen"
-                },
-                {
-                  "id": "357321",
-                  "name": "Jacob Qvistgaard"
-                }
-              ],
-              "sets": [
-                [
-                  15,
-                  13
-                ],
-                [
-                  15,
-                  12
-                ]
-              ],
-              "winner": "home",
-              "walkover": ""
-            }
-          ],
-          "travel": {
-            "min": 0,
-            "km": 0,
-            "precision": "hal",
-            "lat": 55.8783,
-            "lon": 12.5167,
-            "query": "Hørsholm Badminton Hal, Hørsholm"
-          }
-        },
-        {
-          "date": "2026-12-02",
-          "time": "19:15",
-          "home": "Grantoften 1",
-          "away": "Hørsholm 1",
-          "isHome": false,
-          "opponent": "Grantoften 1",
-          "organiser": "",
-          "venue": "Grantoftehallen",
-          "result": null,
-          "points": null,
-          "outcome": null,
-          "walkover": "",
-          "played": false,
-          "matchID": "510413",
-          "url": "https://badmintonplayer.dk/DBF/HoldTurnering/Stilling/#5,2026,18960,16,19,,510413,1151,",
-          "games": [],
-          "travel": {
-            "min": 31,
-            "km": 31,
-            "precision": "by",
-            "lat": 55.7267,
-            "lon": 12.3435,
-            "query": "Grantoftehallen, Grantoften"
-          }
-        },
-        {
-          "date": "2026-12-06",
-          "time": "10:00",
-          "home": "Herlev/Hjorten 2",
-          "away": "Hørsholm 1",
-          "isHome": false,
-          "opponent": "Herlev/Hjorten 2",
-          "organiser": "",
-          "venue": "Skinderskovhallen 7-8",
-          "result": null,
-          "points": null,
-          "outcome": null,
-          "walkover": "",
-          "played": false,
-          "matchID": "510396",
-          "url": "https://badmintonplayer.dk/DBF/HoldTurnering/Stilling/#5,2026,18960,16,19,,510396,1151,",
-          "games": [],
-          "travel": {
-            "min": 24,
-            "km": 24,
-            "precision": "hal",
-            "lat": 55.746,
-            "lon": 12.4121,
-            "query": "Skinderskovhallen, Herlev"
-          }
-        },
-        {
-          "date": "2027-01-31",
-          "time": "10:00",
-          "home": "Hørsholm 1",
-          "away": "Team Nordkysten 1",
-          "isHome": true,
-          "opponent": "Team Nordkysten 1",
-          "organiser": "",
-          "venue": "Hørsholm Badminton Hal 5-6",
-          "result": null,
-          "points": null,
-          "outcome": null,
-          "walkover": "",
-          "played": false,
-          "matchID": "510419",
-          "url": "https://badmintonplayer.dk/DBF/HoldTurnering/Stilling/#5,2026,18960,16,19,,510419,1151,",
-          "games": [],
-          "travel": {
-            "min": 0,
-            "km": 0,
-            "precision": "hal",
-            "lat": 55.8783,
-            "lon": 12.5167,
-            "query": "Hørsholm Badminton Hal, Hørsholm"
-          }
-        },
-        {
-          "date": "2027-02-07",
-          "time": "13:00",
-          "home": "Ganløse 1",
-          "away": "Hørsholm 1",
-          "isHome": false,
-          "opponent": "Ganløse 1",
-          "organiser": "",
-          "venue": "Ganløse Hallen 1-2",
-          "result": null,
-          "points": null,
-          "outcome": null,
-          "walkover": "",
-          "played": false,
-          "matchID": "510421",
-          "url": "https://badmintonplayer.dk/DBF/HoldTurnering/Stilling/#5,2026,18960,16,19,,510421,1151,",
-          "games": [],
-          "travel": {
-            "min": 31,
-            "km": 24,
-            "precision": "hal",
-            "lat": 55.7902,
-            "lon": 12.2615,
-            "query": "Ganløse Hallen, Ganløse"
-          }
-        },
-        {
-          "date": "2027-02-28",
-          "time": "10:00",
-          "home": "Birkerød BK13 1",
-          "away": "Hørsholm 1",
-          "isHome": false,
-          "opponent": "Birkerød BK13 1",
-          "organiser": "",
-          "venue": "BBK-Hallen 1-2",
-          "result": null,
-          "points": null,
-          "outcome": null,
-          "walkover": "",
-          "played": false,
-          "matchID": "510425",
-          "url": "https://badmintonplayer.dk/DBF/HoldTurnering/Stilling/#5,2026,18960,16,19,,510425,1151,",
-          "games": [],
-          "travel": {
-            "min": 14,
-            "km": 9,
-            "precision": "by",
-            "lat": 55.8403,
-            "lon": 12.4288,
-            "query": "BBK-Hallen, Birkerød BK13"
-          }
-        },
-        {
-          "date": "2027-03-14",
-          "time": "10:00",
-          "home": "Hørsholm 1",
-          "away": "Lynge Uggeløse 1",
-          "isHome": true,
-          "opponent": "Lynge Uggeløse 1",
-          "organiser": "",
-          "venue": "Hørsholm Badminton Hal 1-2",
-          "result": null,
-          "points": null,
-          "outcome": null,
-          "walkover": "",
-          "played": false,
-          "matchID": "510429",
-          "url": "https://badmintonplayer.dk/DBF/HoldTurnering/Stilling/#5,2026,18960,16,19,,510429,1151,",
-          "games": [],
-          "travel": {
-            "min": 0,
-            "km": 0,
-            "precision": "hal",
-            "lat": 55.8783,
-            "lon": 12.5167,
-            "query": "Hørsholm Badminton Hal, Hørsholm"
-          }
-        }
-      ],
-      "players": [
-        {
-          "id": "251767",
-          "name": "Christian Skytt",
-          "games": 6,
-          "won": 4,
-          "disciplines": [
-            "D"
-          ],
-          "url": "https://badmintonplayer.dk/DBF/Spiller/VisSpiller/#251767"
-        },
-        {
-          "id": "9643",
-          "name": "Kim Eriksen",
-          "games": 6,
-          "won": 5,
-          "disciplines": [
-            "D"
-          ],
-          "url": "https://badmintonplayer.dk/DBF/Spiller/VisSpiller/#9643"
-        },
-        {
-          "id": "245961",
-          "name": "Jesper Østergaard",
-          "games": 3,
-          "won": 0,
-          "disciplines": [
-            "D"
-          ],
-          "url": "https://badmintonplayer.dk/DBF/Spiller/VisSpiller/#245961"
-        },
-        {
-          "id": "355614",
-          "name": "Kent bisgaard",
-          "games": 3,
-          "won": 3,
-          "disciplines": [
-            "D"
-          ],
-          "url": "https://badmintonplayer.dk/DBF/Spiller/VisSpiller/#355614"
-        },
-        {
-          "id": "360548",
-          "name": "MUHAMMAD MOHSIN Ali KHAN",
-          "games": 3,
-          "won": 1,
-          "disciplines": [
-            "D"
-          ],
-          "url": "https://badmintonplayer.dk/DBF/Spiller/VisSpiller/#360548"
-        },
-        {
-          "id": "158737",
-          "name": "Michael Schutt Nielsen",
-          "games": 3,
-          "won": 3,
-          "disciplines": [
-            "D"
-          ],
-          "url": "https://badmintonplayer.dk/DBF/Spiller/VisSpiller/#158737"
         }
       ]
     },
