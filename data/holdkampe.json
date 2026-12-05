@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05T18:15:25+00:00",
+  "updated": "2026-12-05T18:22:50+00:00",
   "season": "2026",
   "clubID": "1151",
   "source": "badmintonplayer.dk",
@@ -20493,22 +20493,22 @@
           "team": "Ledøje-Smørum 2",
           "teamID": "122524",
           "isUs": false,
-          "played": "5",
-          "won": "3",
-          "score": "44-21",
-          "sets": "95-50",
-          "points": "10"
+          "played": "6",
+          "won": "4",
+          "score": "51-27",
+          "sets": "108-64",
+          "points": "12"
         },
         {
           "pos": "4",
           "team": "Humlebæk 3",
           "teamID": "122520",
           "isUs": false,
-          "played": "5",
+          "played": "6",
           "won": "2",
-          "score": "28-37",
-          "sets": "55-81",
-          "points": "6"
+          "score": "34-44",
+          "sets": "69-94",
+          "points": "7"
         },
         {
           "pos": "5",
