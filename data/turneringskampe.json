@@ -1,2048 +1,7 @@
 {
- "updated": "2026-12-04T06:38:54Z",
+ "updated": "2026-12-05T06:33:25Z",
  "club": "1151",
  "tournaments": [
-  {
-   "id": "118947",
-   "name": "Kredsmesterskaber Sjælland i Værløse og Solrød",
-   "start": "2026-11-28",
-   "end": "2026-12-01",
-   "deadline": "2026-11-12",
-   "links": [
-    "deltagere",
-    "resultater"
-   ],
-   "classes": [
-    [
-     "118952",
-     "U09 C"
-    ],
-    [
-     "118942",
-     "U09 D"
-    ],
-    [
-     "118943",
-     "U11 A"
-    ],
-    [
-     "118979",
-     "U11 B"
-    ],
-    [
-     "118945",
-     "U13 M"
-    ],
-    [
-     "118944",
-     "U13 A"
-    ],
-    [
-     "118947",
-     "U15 E"
-    ],
-    [
-     "118946",
-     "U15 M"
-    ],
-    [
-     "118949",
-     "U17 E"
-    ],
-    [
-     "118948",
-     "U17 M"
-    ],
-    [
-     "118951",
-     "U19 E"
-    ],
-    [
-     "118950",
-     "U19 M"
-    ]
-   ],
-   "url": "https://www.badmintonplayer.dk/DBF/Turnering/VisResultater/#118947,",
-   "regUrl": "https://www.badmintonplayer.dk/DBF/Turnering/DeltagerListe/118947",
-   "program": true,
-   "players": [
-    {
-     "id": "348495",
-     "name": "Alexander Dahl Plougmann",
-     "cls": "U09 C"
-    },
-    {
-     "id": "357024",
-     "name": "Ella Baldvinsson Frewald",
-     "cls": "U11 A"
-    },
-    {
-     "id": "332881",
-     "name": "Agnes Schroller Broerson",
-     "cls": "U13 M"
-    },
-    {
-     "id": "357320",
-     "name": "Sebastian Feodor Nilsson",
-     "cls": "U13 M"
-    },
-    {
-     "id": "324936",
-     "name": "Aksel Schroller Broerson",
-     "cls": "U15 E"
-    },
-    {
-     "id": "324944",
-     "name": "August Drescher",
-     "cls": "U15 E"
-    },
-    {
-     "id": "320930",
-     "name": "Julius Tolsøe",
-     "cls": "U15 E"
-    },
-    {
-     "id": "334106",
-     "name": "Malthe Larsen",
-     "cls": "U15 E"
-    },
-    {
-     "id": "328467",
-     "name": "Mathilde Baldvinsson Frewald",
-     "cls": "U17 E"
-    }
-   ],
-   "matches": [
-    {
-     "ev": "Herresingle",
-     "round": "Finale",
-     "no": "1766",
-     "time": "",
-     "when": "",
-     "a": [
-      {
-       "id": "348495",
-       "name": "Alexander Dahl Plougmann",
-       "club": "Hørsholm",
-       "us": true
-      }
-     ],
-     "b": [
-      {
-       "id": "356698",
-       "name": "Hugo Ebbekær Samuelsen",
-       "club": "Badminton Roskilde",
-       "us": false
-      }
-     ],
-     "result": "15/7,12/15,15/7",
-     "win": "a",
-     "cls": "U09 C"
-    },
-    {
-     "ev": "Herresingle",
-     "round": "Semifinaler",
-     "no": "1767",
-     "time": "",
-     "when": "",
-     "a": [
-      {
-       "id": "348495",
-       "name": "Alexander Dahl Plougmann",
-       "club": "Hørsholm",
-       "us": true
-      }
-     ],
-     "b": [
-      {
-       "id": "360323",
-       "name": "Malthe Elm Sandal",
-       "club": "Holbæk",
-       "us": false
-      }
-     ],
-     "result": "15/9,15/1",
-     "win": "a",
-     "cls": "U09 C"
-    },
-    {
-     "ev": "Herresingle",
-     "round": "Pulje 1",
-     "no": "",
-     "time": "",
-     "when": "",
-     "a": [
-      {
-       "id": "348495",
-       "name": "Alexander Dahl Plougmann",
-       "club": "Hørsholm",
-       "us": true
-      }
-     ],
-     "b": [
-      {
-       "id": "356698",
-       "name": "Hugo Ebbekær Samuelsen",
-       "club": "Badminton Roskilde",
-       "us": false
-      }
-     ],
-     "result": "15/10,17/15,15/9",
-     "win": "a",
-     "cls": "U09 C"
-    },
-    {
-     "ev": "Herresingle",
-     "round": "Pulje 1",
-     "no": "",
-     "time": "",
-     "when": "",
-     "a": [
-      {
-       "id": "348495",
-       "name": "Alexander Dahl Plougmann",
-       "club": "Hørsholm",
-       "us": true
-      }
-     ],
-     "b": [
-      {
-       "id": "359888",
-       "name": "Mathias Bjerre Madsen",
-       "club": "Hillerød",
-       "us": false,
-       "seed": "1"
-      }
-     ],
-     "result": "15/4,16/14",
-     "win": "a",
-     "cls": "U09 C"
-    },
-    {
-     "ev": "Double (M/K)",
-     "round": "Pulje 1",
-     "no": "",
-     "time": "",
-     "when": "",
-     "a": [
-      {
-       "id": "348495",
-       "name": "Alexander Dahl Plougmann",
-       "club": "Hørsholm",
-       "us": true
-      },
-      {
-       "id": "360323",
-       "name": "Malthe Elm Sandal",
-       "club": "Holbæk",
-       "us": false
-      }
-     ],
-     "b": [
-      {
-       "id": "359888",
-       "name": "Mathias Bjerre Madsen",
-       "club": "Hillerød",
-       "us": false
-      },
-      {
-       "id": "363857",
-       "name": "Casper Dandanell Gelmer",
-       "club": "Farum",
-       "us": false
-      }
-     ],
-     "result": "15/5,15/8",
-     "win": "a",
-     "cls": "U09 C"
-    },
-    {
-     "ev": "Double (M/K)",
-     "round": "Pulje 1",
-     "no": "",
-     "time": "",
-     "when": "",
-     "a": [
-      {
-       "id": "348495",
-       "name": "Alexander Dahl Plougmann",
-       "club": "Hørsholm",
-       "us": true
-      },
-      {
-       "id": "360323",
-       "name": "Malthe Elm Sandal",
-       "club": "Holbæk",
-       "us": false
-      }
-     ],
-     "b": [
-      {
-       "id": "356698",
-       "name": "Hugo Ebbekær Samuelsen",
-       "club": "Badminton Roskilde",
-       "us": false,
-       "seed": "1"
-      },
-      {
-       "id": "365413",
-       "name": "Harald Giehm Madsen",
-       "club": "Solrød Strand",
-       "us": false,
-       "seed": "1"
-      }
-     ],
-     "result": "16/14,15/13",
-     "win": "a",
-     "cls": "U09 C"
-    },
-    {
-     "ev": "Damesingle",
-     "round": "Pulje 1",
-     "no": "",
-     "time": "",
-     "when": "",
-     "a": [
-      {
-       "id": "357024",
-       "name": "Ella Baldvinsson Frewald",
-       "club": "Hørsholm",
-       "us": true
-      }
-     ],
-     "b": [
-      {
-       "id": "346570",
-       "name": "Karla Barth Arnvig",
-       "club": "Græsted",
-       "us": false
-      }
-     ],
-     "result": "15/9,15/13",
-     "win": "a",
-     "cls": "U11 A"
-    },
-    {
-     "ev": "Damesingle",
-     "round": "Pulje 1",
-     "no": "",
-     "time": "",
-     "when": "",
-     "a": [
-      {
-       "id": "355961",
-       "name": "Peilin Artsilarat",
-       "club": "Humlebæk",
-       "us": false,
-       "seed": "1"
-      }
-     ],
-     "b": [
-      {
-       "id": "357024",
-       "name": "Ella Baldvinsson Frewald",
-       "club": "Hørsholm",
-       "us": true
-      }
-     ],
-     "result": "15/6,15/4",
-     "win": "a",
-     "cls": "U11 A"
-    },
-    {
-     "ev": "Damesingle",
-     "round": "Pulje 1",
-     "no": "",
-     "time": "",
-     "when": "",
-     "a": [
-      {
-       "id": "357024",
-       "name": "Ella Baldvinsson Frewald",
-       "club": "Hørsholm",
-       "us": true
-      }
-     ],
-     "b": [
-      {
-       "id": "346015",
-       "name": "Nanna Stange Kastrup",
-       "club": "Solrød Strand",
-       "us": false
-      }
-     ],
-     "result": "16/14,18/16",
-     "win": "a",
-     "cls": "U11 A"
-    },
-    {
-     "ev": "Damesingle",
-     "round": "Pulje 1",
-     "no": "",
-     "time": "",
-     "when": "",
-     "a": [
-      {
-       "id": "357024",
-       "name": "Ella Baldvinsson Frewald",
-       "club": "Hørsholm",
-       "us": true
-      }
-     ],
-     "b": [
-      {
-       "id": "346882",
-       "name": "Frederikke Riecke Skafte (Afbud)",
-       "club": "Badminton Roskilde",
-       "us": false
-      }
-     ],
-     "result": "W.O.",
-     "win": "a",
-     "cls": "U11 A"
-    },
-    {
-     "ev": "Damesingle",
-     "round": "Pulje 1",
-     "no": "",
-     "time": "",
-     "when": "",
-     "a": [
-      {
-       "id": "357024",
-       "name": "Ella Baldvinsson Frewald",
-       "club": "Hørsholm",
-       "us": true
-      }
-     ],
-     "b": [
-      {
-       "id": "360131",
-       "name": "Marie Karpf Hjortø",
-       "club": "Birkerød BK13",
-       "us": false
-      }
-     ],
-     "result": "12/15,15/8,15/13",
-     "win": "a",
-     "cls": "U11 A"
-    },
-    {
-     "ev": "Damedouble",
-     "round": "Finale",
-     "no": "1731",
-     "time": "",
-     "when": "",
-     "a": [
-      {
-       "id": "357024",
-       "name": "Ella Baldvinsson Frewald",
-       "club": "Hørsholm",
-       "us": true
-      },
-      {
-       "id": "357018",
-       "name": "Bjørg Hartvig",
-       "club": "Humlebæk",
-       "us": false
-      }
-     ],
-     "b": [
-      {
-       "id": "355961",
-       "name": "Peilin Artsilarat",
-       "club": "Humlebæk",
-       "us": false,
-       "seed": "1"
-      },
-      {
-       "id": "352501",
-       "name": "Isabella Klimt-Møllenbach",
-       "club": "Badminton Roskilde",
-       "us": false,
-       "seed": "1"
-      }
-     ],
-     "result": "15/12,8/15,15/13",
-     "win": "a",
-     "cls": "U11 A"
-    },
-    {
-     "ev": "Damedouble",
-     "round": "Pulje 1",
-     "no": "",
-     "time": "",
-     "when": "",
-     "a": [
-      {
-       "id": "357024",
-       "name": "Ella Baldvinsson Frewald",
-       "club": "Hørsholm",
-       "us": true
-      },
-      {
-       "id": "357018",
-       "name": "Bjørg Hartvig",
-       "club": "Humlebæk",
-       "us": false
-      }
-     ],
-     "b": [
-      {
-       "id": "360131",
-       "name": "Marie Karpf Hjortø",
-       "club": "Birkerød BK13",
-       "us": false
-      },
-      {
-       "id": "352734",
-       "name": "Celine Mathiasen",
-       "club": "Slangerup",
-       "us": false
-      }
-     ],
-     "result": "15/5,15/11",
-     "win": "a",
-     "cls": "U11 A"
-    },
-    {
-     "ev": "Damedouble",
-     "round": "Pulje 1",
-     "no": "",
-     "time": "",
-     "when": "",
-     "a": [
-      {
-       "id": "357024",
-       "name": "Ella Baldvinsson Frewald",
-       "club": "Hørsholm",
-       "us": true
-      },
-      {
-       "id": "357018",
-       "name": "Bjørg Hartvig",
-       "club": "Humlebæk",
-       "us": false
-      }
-     ],
-     "b": [
-      {
-       "id": "346570",
-       "name": "Karla Barth Arnvig",
-       "club": "Græsted",
-       "us": false
-      },
-      {
-       "id": "346015",
-       "name": "Nanna Stange Kastrup",
-       "club": "Solrød Strand",
-       "us": false
-      }
-     ],
-     "result": "15/9,15/9",
-     "win": "a",
-     "cls": "U11 A"
-    },
-    {
-     "ev": "Damedouble",
-     "round": "Pulje 1",
-     "no": "",
-     "time": "",
-     "when": "",
-     "a": [
-      {
-       "id": "357024",
-       "name": "Ella Baldvinsson Frewald",
-       "club": "Hørsholm",
-       "us": true
-      },
-      {
-       "id": "357018",
-       "name": "Bjørg Hartvig",
-       "club": "Humlebæk",
-       "us": false
-      }
-     ],
-     "b": [
-      {
-       "id": "355961",
-       "name": "Peilin Artsilarat",
-       "club": "Humlebæk",
-       "us": false,
-       "seed": "1"
-      },
-      {
-       "id": "352501",
-       "name": "Isabella Klimt-Møllenbach",
-       "club": "Badminton Roskilde",
-       "us": false,
-       "seed": "1"
-      }
-     ],
-     "result": "15/11,11/15,15/8",
-     "win": "a",
-     "cls": "U11 A"
-    },
-    {
-     "ev": "Damedouble",
-     "round": "Pulje 1",
-     "no": "",
-     "time": "",
-     "when": "",
-     "a": [
-      {
-       "id": "357024",
-       "name": "Ella Baldvinsson Frewald",
-       "club": "Hørsholm",
-       "us": true
-      },
-      {
-       "id": "357018",
-       "name": "Bjørg Hartvig",
-       "club": "Humlebæk",
-       "us": false
-      }
-     ],
-     "b": [
-      {
-       "id": "355215",
-       "name": "Ayaana Susan Paul",
-       "club": "Humlebæk",
-       "us": false
-      },
-      {
-       "id": "352769",
-       "name": "Silke Vadstrøm",
-       "club": "Solrød Strand",
-       "us": false
-      }
-     ],
-     "result": "15/12,18/16",
-     "win": "a",
-     "cls": "U11 A"
-    },
-    {
-     "ev": "Herresingle",
-     "round": "Pulje 2",
-     "no": "",
-     "time": "",
-     "when": "",
-     "a": [
-      {
-       "id": "357320",
-       "name": "Sebastian Feodor Nilsson",
-       "club": "Hørsholm",
-       "us": true
-      }
-     ],
-     "b": [
-      {
-       "id": "347200",
-       "name": "Oliver Harry Greenaway-Weiland",
-       "club": "Herlev/Hjorten",
-       "us": false
-      }
-     ],
-     "result": "15/11,15/13",
-     "win": "a",
-     "cls": "U13 M"
-    },
-    {
-     "ev": "Herresingle",
-     "round": "Pulje 2",
-     "no": "",
-     "time": "",
-     "when": "",
-     "a": [
-      {
-       "id": "347975",
-       "name": "Milas Bue Kabel",
-       "club": "Badminton Roskilde",
-       "us": false
-      }
-     ],
-     "b": [
-      {
-       "id": "357320",
-       "name": "Sebastian Feodor Nilsson",
-       "club": "Hørsholm",
-       "us": true
-      }
-     ],
-     "result": "15/10,15/9",
-     "win": "a",
-     "cls": "U13 M"
-    },
-    {
-     "ev": "Herresingle",
-     "round": "Pulje 2",
-     "no": "",
-     "time": "",
-     "when": "",
-     "a": [
-      {
-       "id": "334602",
-       "name": "Nikolas Skovsgaard",
-       "club": "Slangerup",
-       "us": false,
-       "seed": "2"
-      }
-     ],
-     "b": [
-      {
-       "id": "357320",
-       "name": "Sebastian Feodor Nilsson",
-       "club": "Hørsholm",
-       "us": true
-      }
-     ],
-     "result": "15/2,15/4",
-     "win": "a",
-     "cls": "U13 M"
-    },
-    {
-     "ev": "Herresingle",
-     "round": "Pulje 2",
-     "no": "",
-     "time": "",
-     "when": "",
-     "a": [
-      {
-       "id": "346108",
-       "name": "Saxo Panduro",
-       "club": "Køge",
-       "us": false
-      }
-     ],
-     "b": [
-      {
-       "id": "357320",
-       "name": "Sebastian Feodor Nilsson",
-       "club": "Hørsholm",
-       "us": true
-      }
-     ],
-     "result": "15/12,16/14",
-     "win": "a",
-     "cls": "U13 M"
-    },
-    {
-     "ev": "Damesingle",
-     "round": "Pulje 2",
-     "no": "",
-     "time": "2026-11-28T09:25",
-     "when": "lø 28-11-2026 09:25",
-     "a": [
-      {
-       "id": "352230",
-       "name": "Vera Fulop Jungsberg",
-       "club": "Birkerød BK13",
-       "us": false
-      }
-     ],
-     "b": [
-      {
-       "id": "332881",
-       "name": "Agnes Schroller Broerson (Afbud)",
-       "club": "Hørsholm",
-       "us": true
-      }
-     ],
-     "result": "Bane 04",
-     "win": "",
-     "cls": "U13 M"
-    },
-    {
-     "ev": "Damesingle",
-     "round": "Pulje 2",
-     "no": "",
-     "time": "",
-     "when": "",
-     "a": [
-      {
-       "id": "352233",
-       "name": "Martha Højrup Hartvig",
-       "club": "Farum",
-       "us": false
-      }
-     ],
-     "b": [
-      {
-       "id": "332881",
-       "name": "Agnes Schroller Broerson (Afbud)",
-       "club": "Hørsholm",
-       "us": true
-      }
-     ],
-     "result": "W.O.",
-     "win": "a",
-     "cls": "U13 M"
-    },
-    {
-     "ev": "Damesingle",
-     "round": "Pulje 2",
-     "no": "",
-     "time": "",
-     "when": "",
-     "a": [
-      {
-       "id": "336294",
-       "name": "Laura Olsen",
-       "club": "Tune",
-       "us": false,
-       "seed": "2"
-      }
-     ],
-     "b": [
-      {
-       "id": "332881",
-       "name": "Agnes Schroller Broerson (Afbud)",
-       "club": "Hørsholm",
-       "us": true
-      }
-     ],
-     "result": "W.O.",
-     "win": "a",
-     "cls": "U13 M"
-    },
-    {
-     "ev": "Damesingle",
-     "round": "Pulje 2",
-     "no": "",
-     "time": "",
-     "when": "",
-     "a": [
-      {
-       "id": "342036",
-       "name": "Siena Zenteno",
-       "club": "Solrød Strand",
-       "us": false
-      }
-     ],
-     "b": [
-      {
-       "id": "332881",
-       "name": "Agnes Schroller Broerson (Afbud)",
-       "club": "Hørsholm",
-       "us": true
-      }
-     ],
-     "result": "W.O.",
-     "win": "a",
-     "cls": "U13 M"
-    },
-    {
-     "ev": "Damedouble",
-     "round": "Pulje 1",
-     "no": "",
-     "time": "",
-     "when": "",
-     "a": [
-      {
-       "id": "328685",
-       "name": "Clara Roepstorff",
-       "club": "Solrød Strand",
-       "us": false,
-       "seed": "1"
-      },
-      {
-       "id": "328686",
-       "name": "Selma Roepstorff",
-       "club": "Solrød Strand",
-       "us": false,
-       "seed": "1"
-      }
-     ],
-     "b": [
-      {
-       "id": "355565",
-       "name": "Yuna kook",
-       "club": "Badminton Roskilde",
-       "us": false
-      },
-      {
-       "id": "332881",
-       "name": "Agnes Schroller Broerson",
-       "club": "Hørsholm",
-       "us": true
-      }
-     ],
-     "result": "15/5,15/4",
-     "win": "a",
-     "cls": "U13 M"
-    },
-    {
-     "ev": "Damedouble",
-     "round": "Pulje 1",
-     "no": "",
-     "time": "",
-     "when": "",
-     "a": [
-      {
-       "id": "337814",
-       "name": "Solveig Enghave Højlyng",
-       "club": "Humlebæk",
-       "us": false
-      },
-      {
-       "id": "335191",
-       "name": "Clara Reinhold Pedersen",
-       "club": "Solrød Strand",
-       "us": false
-      }
-     ],
-     "b": [
-      {
-       "id": "355565",
-       "name": "Yuna kook",
-       "club": "Badminton Roskilde",
-       "us": false
-      },
-      {
-       "id": "332881",
-       "name": "Agnes Schroller Broerson",
-       "club": "Hørsholm",
-       "us": true
-      }
-     ],
-     "result": "15/9,15/10",
-     "win": "a",
-     "cls": "U13 M"
-    },
-    {
-     "ev": "Damedouble",
-     "round": "Pulje 1",
-     "no": "",
-     "time": "",
-     "when": "",
-     "a": [
-      {
-       "id": "352233",
-       "name": "Martha Højrup Hartvig",
-       "club": "Farum",
-       "us": false
-      },
-      {
-       "id": "345744",
-       "name": "Alberte Otte",
-       "club": "Farum",
-       "us": false
-      }
-     ],
-     "b": [
-      {
-       "id": "355565",
-       "name": "Yuna kook",
-       "club": "Badminton Roskilde",
-       "us": false
-      },
-      {
-       "id": "332881",
-       "name": "Agnes Schroller Broerson",
-       "club": "Hørsholm",
-       "us": true
-      }
-     ],
-     "result": "15/5,15/9",
-     "win": "a",
-     "cls": "U13 M"
-    },
-    {
-     "ev": "Mixdouble",
-     "round": "Pulje 1",
-     "no": "",
-     "time": "",
-     "when": "",
-     "a": [
-      {
-       "id": "339640",
-       "name": "Elias Donner",
-       "club": "Holte",
-       "us": false
-      },
-      {
-       "id": "337814",
-       "name": "Solveig Enghave Højlyng",
-       "club": "Humlebæk",
-       "us": false
-      }
-     ],
-     "b": [
-      {
-       "id": "357320",
-       "name": "Sebastian Feodor Nilsson",
-       "club": "Hørsholm",
-       "us": true
-      },
-      {
-       "id": "332881",
-       "name": "Agnes Schroller Broerson",
-       "club": "Hørsholm",
-       "us": true
-      }
-     ],
-     "result": "15/7,15/11",
-     "win": "a",
-     "cls": "U13 M"
-    },
-    {
-     "ev": "Mixdouble",
-     "round": "Pulje 1",
-     "no": "",
-     "time": "",
-     "when": "",
-     "a": [
-      {
-       "id": "325320",
-       "name": "Tobias Aagard",
-       "club": "Solrød Strand",
-       "us": false,
-       "seed": "1"
-      },
-      {
-       "id": "328685",
-       "name": "Clara Roepstorff",
-       "club": "Solrød Strand",
-       "us": false,
-       "seed": "1"
-      }
-     ],
-     "b": [
-      {
-       "id": "357320",
-       "name": "Sebastian Feodor Nilsson",
-       "club": "Hørsholm",
-       "us": true
-      },
-      {
-       "id": "332881",
-       "name": "Agnes Schroller Broerson",
-       "club": "Hørsholm",
-       "us": true
-      }
-     ],
-     "result": "15/3,15/6",
-     "win": "a",
-     "cls": "U13 M"
-    },
-    {
-     "ev": "Herresingle",
-     "round": "Pulje 1",
-     "no": "",
-     "time": "",
-     "when": "",
-     "a": [
-      {
-       "id": "331177",
-       "name": "Lui Grøndahl Mønsted",
-       "club": "Holte",
-       "us": false
-      }
-     ],
-     "b": [
-      {
-       "id": "324944",
-       "name": "August Drescher",
-       "club": "Hørsholm",
-       "us": true
-      }
-     ],
-     "result": "12/15,17/15,15/10",
-     "win": "a",
-     "cls": "U15 E"
-    },
-    {
-     "ev": "Herresingle",
-     "round": "Pulje 1",
-     "no": "",
-     "time": "",
-     "when": "",
-     "a": [
-      {
-       "id": "334117",
-       "name": "Casper Holdt Andersen",
-       "club": "Solrød Strand",
-       "us": false
-      }
-     ],
-     "b": [
-      {
-       "id": "324944",
-       "name": "August Drescher",
-       "club": "Hørsholm",
-       "us": true
-      }
-     ],
-     "result": "15/6,15/8",
-     "win": "a",
-     "cls": "U15 E"
-    },
-    {
-     "ev": "Herresingle",
-     "round": "Pulje 1",
-     "no": "",
-     "time": "",
-     "when": "",
-     "a": [
-      {
-       "id": "324912",
-       "name": "August Muurholm",
-       "club": "Værløse",
-       "us": false,
-       "seed": "1"
-      }
-     ],
-     "b": [
-      {
-       "id": "324944",
-       "name": "August Drescher",
-       "club": "Hørsholm",
-       "us": true
-      }
-     ],
-     "result": "15/3,15/5",
-     "win": "a",
-     "cls": "U15 E"
-    },
-    {
-     "ev": "Herresingle",
-     "round": "Pulje 1",
-     "no": "",
-     "time": "",
-     "when": "",
-     "a": [
-      {
-       "id": "318094",
-       "name": "Alexander Roepstorff",
-       "club": "Solrød Strand",
-       "us": false
-      }
-     ],
-     "b": [
-      {
-       "id": "324944",
-       "name": "August Drescher",
-       "club": "Hørsholm",
-       "us": true
-      }
-     ],
-     "result": "15/8,17/19,15/4",
-     "win": "a",
-     "cls": "U15 E"
-    },
-    {
-     "ev": "Herresingle",
-     "round": "Pulje 2",
-     "no": "",
-     "time": "",
-     "when": "",
-     "a": [
-      {
-       "id": "357652",
-       "name": "Rithvik Bhat (udl.)",
-       "club": "Værløse",
-       "us": false
-      }
-     ],
-     "b": [
-      {
-       "id": "324936",
-       "name": "Aksel Schroller Broerson",
-       "club": "Hørsholm",
-       "us": true
-      }
-     ],
-     "result": "15/5,15/6",
-     "win": "a",
-     "cls": "U15 E"
-    },
-    {
-     "ev": "Herresingle",
-     "round": "Pulje 2",
-     "no": "",
-     "time": "",
-     "when": "",
-     "a": [
-      {
-       "id": "321779",
-       "name": "Holger Giehm Madsen",
-       "club": "Solrød Strand",
-       "us": false,
-       "seed": "2"
-      }
-     ],
-     "b": [
-      {
-       "id": "324936",
-       "name": "Aksel Schroller Broerson",
-       "club": "Hørsholm",
-       "us": true
-      }
-     ],
-     "result": "15/7,15/3",
-     "win": "a",
-     "cls": "U15 E"
-    },
-    {
-     "ev": "Herresingle",
-     "round": "Pulje 2",
-     "no": "",
-     "time": "",
-     "when": "",
-     "a": [
-      {
-       "id": "336276",
-       "name": "Kasper Ma",
-       "club": "Værløse",
-       "us": false
-      }
-     ],
-     "b": [
-      {
-       "id": "324936",
-       "name": "Aksel Schroller Broerson",
-       "club": "Hørsholm",
-       "us": true
-      }
-     ],
-     "result": "13/15,15/11,15/12",
-     "win": "a",
-     "cls": "U15 E"
-    },
-    {
-     "ev": "Herresingle",
-     "round": "Pulje 2",
-     "no": "",
-     "time": "",
-     "when": "",
-     "a": [
-      {
-       "id": "316178",
-       "name": "Arn Lyduch Thornild",
-       "club": "Solrød Strand",
-       "us": false
-      }
-     ],
-     "b": [
-      {
-       "id": "324936",
-       "name": "Aksel Schroller Broerson",
-       "club": "Hørsholm",
-       "us": true
-      }
-     ],
-     "result": "15/13,15/4",
-     "win": "a",
-     "cls": "U15 E"
-    },
-    {
-     "ev": "Herresingle",
-     "round": "Pulje 4",
-     "no": "",
-     "time": "",
-     "when": "",
-     "a": [
-      {
-       "id": "324943",
-       "name": "Noah Mulvad",
-       "club": "Solrød Strand",
-       "us": false
-      }
-     ],
-     "b": [
-      {
-       "id": "334106",
-       "name": "Malthe Larsen",
-       "club": "Hørsholm",
-       "us": true
-      }
-     ],
-     "result": "15/9,15/6",
-     "win": "a",
-     "cls": "U15 E"
-    },
-    {
-     "ev": "Herresingle",
-     "round": "Pulje 4",
-     "no": "",
-     "time": "",
-     "when": "",
-     "a": [
-      {
-       "id": "335001",
-       "name": "Adam Ebbekær Samuelsen",
-       "club": "Badminton Roskilde",
-       "us": false
-      }
-     ],
-     "b": [
-      {
-       "id": "334106",
-       "name": "Malthe Larsen",
-       "club": "Hørsholm",
-       "us": true
-      }
-     ],
-     "result": "15/13,15/4",
-     "win": "a",
-     "cls": "U15 E"
-    },
-    {
-     "ev": "Herresingle",
-     "round": "Pulje 4",
-     "no": "",
-     "time": "",
-     "when": "",
-     "a": [
-      {
-       "id": "318110",
-       "name": "Max Roswall Dekkerhus",
-       "club": "Værløse",
-       "us": false,
-       "seed": "3/4"
-      }
-     ],
-     "b": [
-      {
-       "id": "334106",
-       "name": "Malthe Larsen",
-       "club": "Hørsholm",
-       "us": true
-      }
-     ],
-     "result": "15/9,15/13",
-     "win": "a",
-     "cls": "U15 E"
-    },
-    {
-     "ev": "Herresingle",
-     "round": "Pulje 4",
-     "no": "",
-     "time": "",
-     "when": "",
-     "a": [
-      {
-       "id": "314497",
-       "name": "Simon Nielsen",
-       "club": "Solrød Strand",
-       "us": false
-      }
-     ],
-     "b": [
-      {
-       "id": "334106",
-       "name": "Malthe Larsen",
-       "club": "Hørsholm",
-       "us": true
-      }
-     ],
-     "result": "13/15,15/2,15/8",
-     "win": "a",
-     "cls": "U15 E"
-    },
-    {
-     "ev": "Herredouble",
-     "round": "Pulje 1",
-     "no": "",
-     "time": "",
-     "when": "",
-     "a": [
-      {
-       "id": "324944",
-       "name": "August Drescher",
-       "club": "Hørsholm",
-       "us": true
-      },
-      {
-       "id": "320930",
-       "name": "Julius Tolsøe",
-       "club": "Hørsholm",
-       "us": true
-      }
-     ],
-     "b": [
-      {
-       "id": "328570",
-       "name": "Alexander Kirk Nielsen",
-       "club": "Badminton Roskilde",
-       "us": false
-      },
-      {
-       "id": "331761",
-       "name": "Emil Liam Madsen",
-       "club": "Solrød Strand",
-       "us": false
-      }
-     ],
-     "result": "15/11,15/10",
-     "win": "a",
-     "cls": "U15 E"
-    },
-    {
-     "ev": "Herredouble",
-     "round": "Pulje 1",
-     "no": "",
-     "time": "",
-     "when": "",
-     "a": [
-      {
-       "id": "334117",
-       "name": "Casper Holdt Andersen",
-       "club": "Solrød Strand",
-       "us": false
-      },
-      {
-       "id": "314497",
-       "name": "Simon Nielsen",
-       "club": "Solrød Strand",
-       "us": false
-      }
-     ],
-     "b": [
-      {
-       "id": "324944",
-       "name": "August Drescher",
-       "club": "Hørsholm",
-       "us": true
-      },
-      {
-       "id": "320930",
-       "name": "Julius Tolsøe",
-       "club": "Hørsholm",
-       "us": true
-      }
-     ],
-     "result": "16/14,15/13",
-     "win": "a",
-     "cls": "U15 E"
-    },
-    {
-     "ev": "Herredouble",
-     "round": "Pulje 1",
-     "no": "",
-     "time": "",
-     "when": "",
-     "a": [
-      {
-       "id": "328634",
-       "name": "Gustav Bech Rasmussen",
-       "club": "Værløse",
-       "us": false,
-       "seed": "1"
-      },
-      {
-       "id": "318110",
-       "name": "Max Roswall Dekkerhus",
-       "club": "Værløse",
-       "us": false,
-       "seed": "1"
-      }
-     ],
-     "b": [
-      {
-       "id": "324944",
-       "name": "August Drescher",
-       "club": "Hørsholm",
-       "us": true
-      },
-      {
-       "id": "320930",
-       "name": "Julius Tolsøe",
-       "club": "Hørsholm",
-       "us": true
-      }
-     ],
-     "result": "15/6,15/9",
-     "win": "a",
-     "cls": "U15 E"
-    },
-    {
-     "ev": "Herredouble",
-     "round": "Pulje 2",
-     "no": "",
-     "time": "",
-     "when": "",
-     "a": [
-      {
-       "id": "316178",
-       "name": "Arn Lyduch Thornild",
-       "club": "Solrød Strand",
-       "us": false
-      },
-      {
-       "id": "324912",
-       "name": "August Muurholm",
-       "club": "Værløse",
-       "us": false
-      }
-     ],
-     "b": [
-      {
-       "id": "334106",
-       "name": "Malthe Larsen",
-       "club": "Hørsholm",
-       "us": true
-      },
-      {
-       "id": "324936",
-       "name": "Aksel Schroller Broerson",
-       "club": "Hørsholm",
-       "us": true
-      }
-     ],
-     "result": "15/10,15/8",
-     "win": "a",
-     "cls": "U15 E"
-    },
-    {
-     "ev": "Herredouble",
-     "round": "Pulje 2",
-     "no": "",
-     "time": "",
-     "when": "",
-     "a": [
-      {
-       "id": "321779",
-       "name": "Holger Giehm Madsen",
-       "club": "Solrød Strand",
-       "us": false,
-       "seed": "2"
-      },
-      {
-       "id": "328359",
-       "name": "Tristan Norup Benedictus",
-       "club": "Solrød Strand",
-       "us": false,
-       "seed": "2"
-      }
-     ],
-     "b": [
-      {
-       "id": "334106",
-       "name": "Malthe Larsen",
-       "club": "Hørsholm",
-       "us": true
-      },
-      {
-       "id": "324936",
-       "name": "Aksel Schroller Broerson",
-       "club": "Hørsholm",
-       "us": true
-      }
-     ],
-     "result": "15/3,15/3",
-     "win": "a",
-     "cls": "U15 E"
-    },
-    {
-     "ev": "Herredouble",
-     "round": "Pulje 2",
-     "no": "",
-     "time": "",
-     "when": "",
-     "a": [
-      {
-       "id": "334106",
-       "name": "Malthe Larsen",
-       "club": "Hørsholm",
-       "us": true
-      },
-      {
-       "id": "324936",
-       "name": "Aksel Schroller Broerson",
-       "club": "Hørsholm",
-       "us": true
-      }
-     ],
-     "b": [
-      {
-       "id": "335963",
-       "name": "Noam Eide Viebæk (Afbud)",
-       "club": "Badminton Roskilde",
-       "us": false
-      },
-      {
-       "id": "336276",
-       "name": "Kasper Ma (Afbud)",
-       "club": "Værløse",
-       "us": false
-      }
-     ],
-     "result": "W.O.",
-     "win": "a",
-     "cls": "U15 E"
-    },
-    {
-     "ev": "Mixdouble",
-     "round": "Pulje 1",
-     "no": "",
-     "time": "",
-     "when": "",
-     "a": [
-      {
-       "id": "334117",
-       "name": "Casper Holdt Andersen",
-       "club": "Solrød Strand",
-       "us": false
-      },
-      {
-       "id": "332575",
-       "name": "Maja Filippa Palada Poulsen",
-       "club": "Køge",
-       "us": false
-      }
-     ],
-     "b": [
-      {
-       "id": "334106",
-       "name": "Malthe Larsen",
-       "club": "Hørsholm",
-       "us": true
-      },
-      {
-       "id": "335389",
-       "name": "Anna Svennevig",
-       "club": "Badminton Roskilde",
-       "us": false
-      }
-     ],
-     "result": "15/8,15/10",
-     "win": "a",
-     "cls": "U15 E"
-    },
-    {
-     "ev": "Mixdouble",
-     "round": "Pulje 1",
-     "no": "",
-     "time": "",
-     "when": "",
-     "a": [
-      {
-       "id": "318110",
-       "name": "Max Roswall Dekkerhus",
-       "club": "Værløse",
-       "us": false,
-       "seed": "1"
-      },
-      {
-       "id": "313098",
-       "name": "Thea Molander Kragh",
-       "club": "Værløse",
-       "us": false,
-       "seed": "1"
-      }
-     ],
-     "b": [
-      {
-       "id": "334106",
-       "name": "Malthe Larsen",
-       "club": "Hørsholm",
-       "us": true
-      },
-      {
-       "id": "335389",
-       "name": "Anna Svennevig",
-       "club": "Badminton Roskilde",
-       "us": false
-      }
-     ],
-     "result": "15/4,15/5",
-     "win": "a",
-     "cls": "U15 E"
-    },
-    {
-     "ev": "Mixdouble",
-     "round": "Pulje 2",
-     "no": "",
-     "time": "",
-     "when": "",
-     "a": [
-      {
-       "id": "357652",
-       "name": "Rithvik Bhat (udl.)",
-       "club": "Værløse",
-       "us": false
-      },
-      {
-       "id": "325344",
-       "name": "Iben Andersen",
-       "club": "Slagelse",
-       "us": false
-      }
-     ],
-     "b": [
-      {
-       "id": "324936",
-       "name": "Aksel Schroller Broerson",
-       "club": "Hørsholm",
-       "us": true
-      },
-      {
-       "id": "325664",
-       "name": "Emily Zou",
-       "club": "Lillerød",
-       "us": false
-      }
-     ],
-     "result": "15/5,8/15,15/10",
-     "win": "a",
-     "cls": "U15 E"
-    },
-    {
-     "ev": "Mixdouble",
-     "round": "Pulje 2",
-     "no": "",
-     "time": "",
-     "when": "",
-     "a": [
-      {
-       "id": "328359",
-       "name": "Tristan Norup Benedictus",
-       "club": "Solrød Strand",
-       "us": false,
-       "seed": "2"
-      },
-      {
-       "id": "305766",
-       "name": "Maja Toftgaard",
-       "club": "Værløse",
-       "us": false,
-       "seed": "2"
-      }
-     ],
-     "b": [
-      {
-       "id": "324936",
-       "name": "Aksel Schroller Broerson",
-       "club": "Hørsholm",
-       "us": true
-      },
-      {
-       "id": "325664",
-       "name": "Emily Zou",
-       "club": "Lillerød",
-       "us": false
-      }
-     ],
-     "result": "15/5,15/10",
-     "win": "a",
-     "cls": "U15 E"
-    },
-    {
-     "ev": "Damesingle",
-     "round": "Pulje 1",
-     "no": "",
-     "time": "",
-     "when": "",
-     "a": [
-      {
-       "id": "328467",
-       "name": "Mathilde Baldvinsson Frewald",
-       "club": "Hørsholm",
-       "us": true
-      }
-     ],
-     "b": [
-      {
-       "id": "334318",
-       "name": "Liva Schmidt Erikson",
-       "club": "Lillerød",
-       "us": false
-      }
-     ],
-     "result": "15/8,15/10",
-     "win": "a",
-     "cls": "U17 E"
-    },
-    {
-     "ev": "Damesingle",
-     "round": "Pulje 1",
-     "no": "",
-     "time": "",
-     "when": "",
-     "a": [
-      {
-       "id": "328467",
-       "name": "Mathilde Baldvinsson Frewald",
-       "club": "Hørsholm",
-       "us": true
-      }
-     ],
-     "b": [
-      {
-       "id": "318010",
-       "name": "Clara Alba Stener Enghøj (Afbud)",
-       "club": "Værløse",
-       "us": false
-      }
-     ],
-     "result": "W.O.",
-     "win": "a",
-     "cls": "U17 E"
-    },
-    {
-     "ev": "Damesingle",
-     "round": "Pulje 1",
-     "no": "",
-     "time": "",
-     "when": "",
-     "a": [
-      {
-       "id": "318172",
-       "name": "Caroline Munk Mortensen",
-       "club": "Solrød Strand",
-       "us": false,
-       "seed": "1"
-      }
-     ],
-     "b": [
-      {
-       "id": "328467",
-       "name": "Mathilde Baldvinsson Frewald",
-       "club": "Hørsholm",
-       "us": true
-      }
-     ],
-     "result": "15/12,15/10",
-     "win": "a",
-     "cls": "U17 E"
-    },
-    {
-     "ev": "Damedouble",
-     "round": "Pulje 1",
-     "no": "",
-     "time": "",
-     "when": "",
-     "a": [
-      {
-       "id": "328467",
-       "name": "Mathilde Baldvinsson Frewald",
-       "club": "Hørsholm",
-       "us": true
-      },
-      {
-       "id": "328938",
-       "name": "Isabella Trachimowicz Christensen",
-       "club": "Værløse",
-       "us": false
-      }
-     ],
-     "b": [
-      {
-       "id": "336837",
-       "name": "Alexandra Gersfelt-Larsen",
-       "club": "Værløse",
-       "us": false
-      },
-      {
-       "id": "313148",
-       "name": "Iben Kamper",
-       "club": "Køge",
-       "us": false
-      }
-     ],
-     "result": "15/13,15/8",
-     "win": "a",
-     "cls": "U17 E"
-    },
-    {
-     "ev": "Damedouble",
-     "round": "Pulje 1",
-     "no": "",
-     "time": "",
-     "when": "",
-     "a": [
-      {
-       "id": "328467",
-       "name": "Mathilde Baldvinsson Frewald",
-       "club": "Hørsholm",
-       "us": true
-      },
-      {
-       "id": "328938",
-       "name": "Isabella Trachimowicz Christensen",
-       "club": "Værløse",
-       "us": false
-      }
-     ],
-     "b": [
-      {
-       "id": "329157",
-       "name": "Kristine Bille-Ahmt",
-       "club": "Solrød Strand",
-       "us": false
-      },
-      {
-       "id": "305985",
-       "name": "Henriette Hovmand",
-       "club": "Jernløse",
-       "us": false
-      }
-     ],
-     "result": "15/10,16/14",
-     "win": "a",
-     "cls": "U17 E"
-    },
-    {
-     "ev": "Damedouble",
-     "round": "Pulje 1",
-     "no": "",
-     "time": "",
-     "when": "",
-     "a": [
-      {
-       "id": "328447",
-       "name": "Emilia Hansen",
-       "club": "Solrød Strand",
-       "us": false,
-       "seed": "1"
-      },
-      {
-       "id": "305587",
-       "name": "Eva Vangsgaard Lund",
-       "club": "Solrød Strand",
-       "us": false,
-       "seed": "1"
-      }
-     ],
-     "b": [
-      {
-       "id": "328467",
-       "name": "Mathilde Baldvinsson Frewald",
-       "club": "Hørsholm",
-       "us": true
-      },
-      {
-       "id": "328938",
-       "name": "Isabella Trachimowicz Christensen",
-       "club": "Værløse",
-       "us": false
-      }
-     ],
-     "result": "9/15,15/13,15/12",
-     "win": "a",
-     "cls": "U17 E"
-    },
-    {
-     "ev": "Mixdouble",
-     "round": "Semifinaler",
-     "no": "674",
-     "time": "",
-     "when": "",
-     "a": [
-      {
-       "id": "310567",
-       "name": "Rasmus Winther",
-       "club": "Solrød Strand",
-       "us": false,
-       "seed": "2"
-      },
-      {
-       "id": "305587",
-       "name": "Eva Vangsgaard Lund",
-       "club": "Solrød Strand",
-       "us": false,
-       "seed": "2"
-      }
-     ],
-     "b": [
-      {
-       "id": "289426",
-       "name": "Frederik Palling",
-       "club": "Humlebæk",
-       "us": false
-      },
-      {
-       "id": "328467",
-       "name": "Mathilde Baldvinsson Frewald",
-       "club": "Hørsholm",
-       "us": true
-      }
-     ],
-     "result": "15/12,16/14",
-     "win": "a",
-     "cls": "U17 E"
-    },
-    {
-     "ev": "Mixdouble",
-     "round": "Pulje 3",
-     "no": "",
-     "time": "",
-     "when": "",
-     "a": [
-      {
-       "id": "289426",
-       "name": "Frederik Palling",
-       "club": "Humlebæk",
-       "us": false
-      },
-      {
-       "id": "328467",
-       "name": "Mathilde Baldvinsson Frewald",
-       "club": "Hørsholm",
-       "us": true
-      }
-     ],
-     "b": [
-      {
-       "id": "305134",
-       "name": "Louis Ruepp Henningsen",
-       "club": "Solrød Strand",
-       "us": false
-      },
-      {
-       "id": "318172",
-       "name": "Caroline Munk Mortensen",
-       "club": "Solrød Strand",
-       "us": false
-      }
-     ],
-     "result": "11/15,15/13,15/13",
-     "win": "a",
-     "cls": "U17 E"
-    },
-    {
-     "ev": "Mixdouble",
-     "round": "Pulje 3",
-     "no": "",
-     "time": "",
-     "when": "",
-     "a": [
-      {
-       "id": "289426",
-       "name": "Frederik Palling",
-       "club": "Humlebæk",
-       "us": false
-      },
-      {
-       "id": "328467",
-       "name": "Mathilde Baldvinsson Frewald",
-       "club": "Hørsholm",
-       "us": true
-      }
-     ],
-     "b": [
-      {
-       "id": "329169",
-       "name": "Dexter Molbæk Brahe",
-       "club": "Humlebæk",
-       "us": false
-      },
-      {
-       "id": "303750",
-       "name": "Karoline Kruse",
-       "club": "Værløse",
-       "us": false
-      }
-     ],
-     "result": "15/5,15/13",
-     "win": "a",
-     "cls": "U17 E"
-    }
-   ],
-   "regs": [],
-   "regAt": ""
-  },
   {
    "id": "122061",
    "name": "VICTOR Efterskolemesterskaber - specielle tilmeldingsbetingelser",
@@ -2146,7 +105,7 @@
      "cls": "U17/U19 X"
     }
    ],
-   "regAt": "2026-12-04T06:38:54Z"
+   "regAt": "2026-12-05T06:33:25Z"
   },
   {
    "id": "115718",
@@ -2313,7 +272,7 @@
      "cls": "U11 D"
     }
    ],
-   "regAt": "2026-12-04T06:38:54Z"
+   "regAt": "2026-12-05T06:33:25Z"
   },
   {
    "id": "116278",
@@ -2323,7 +282,9 @@
    "deadline": "2026-11-26",
    "links": [
     "deltagere",
-    "invitation"
+    "invitation",
+    "program",
+    "resultater"
    ],
    "classes": [
     [
@@ -2343,11 +304,208 @@
      "U15 D"
     ]
    ],
-   "url": "",
+   "url": "https://www.badmintonplayer.dk/DBF/Turnering/VisResultater/#116278,-8",
    "regUrl": "https://www.badmintonplayer.dk/DBF/Turnering/DeltagerListe/116278",
-   "program": false,
-   "players": [],
-   "matches": [],
+   "program": true,
+   "players": [
+    {
+     "id": "352483",
+     "name": "Birk Lund Dujardin",
+     "cls": "U15 A"
+    },
+    {
+     "id": "362142",
+     "name": "Maximilian Vessel Nielsen",
+     "cls": "U15 C"
+    }
+   ],
+   "matches": [
+    {
+     "ev": "Herresingle",
+     "round": "Pulje 1",
+     "no": "",
+     "time": "2026-12-12T12:45",
+     "when": "lø 12-12-2026 12:45",
+     "a": [
+      {
+       "id": "352483",
+       "name": "Birk Lund Dujardin",
+       "club": "Hørsholm",
+       "us": true,
+       "seed": "1"
+      }
+     ],
+     "b": [
+      {
+       "id": "357388",
+       "name": "Adam Helbæk Lohmann",
+       "club": "Lyngby",
+       "us": false
+      }
+     ],
+     "result": "",
+     "win": "",
+     "cls": "U15 A"
+    },
+    {
+     "ev": "Herresingle",
+     "round": "Pulje 1",
+     "no": "",
+     "time": "2026-12-12T14:00",
+     "when": "lø 12-12-2026 14:00",
+     "a": [
+      {
+       "id": "352483",
+       "name": "Birk Lund Dujardin",
+       "club": "Hørsholm",
+       "us": true,
+       "seed": "1"
+      }
+     ],
+     "b": [
+      {
+       "id": "343260",
+       "name": "Niels Albert Weigaard Kyed",
+       "club": "Frederiksberg",
+       "us": false
+      }
+     ],
+     "result": "",
+     "win": "",
+     "cls": "U15 A"
+    },
+    {
+     "ev": "Herresingle",
+     "round": "Pulje 1",
+     "no": "",
+     "time": "2026-12-12T15:15",
+     "when": "lø 12-12-2026 15:15",
+     "a": [
+      {
+       "id": "352483",
+       "name": "Birk Lund Dujardin",
+       "club": "Hørsholm",
+       "us": true,
+       "seed": "1"
+      }
+     ],
+     "b": [
+      {
+       "id": "356712",
+       "name": "Erik Heinfelt Sørensen",
+       "club": "Hillerød",
+       "us": false
+      }
+     ],
+     "result": "",
+     "win": "",
+     "cls": "U15 A"
+    },
+    {
+     "ev": "Herresingle",
+     "round": "Pulje 3",
+     "no": "",
+     "time": "2026-12-13T09:25",
+     "when": "sø 13-12-2026 09:25",
+     "a": [
+      {
+       "id": "362142",
+       "name": "Maximilian Vessel Nielsen",
+       "club": "Hørsholm",
+       "us": true
+      }
+     ],
+     "b": [
+      {
+       "id": "355562",
+       "name": "Noah Skanderup Brandt",
+       "club": "Hillerød",
+       "us": false
+      }
+     ],
+     "result": "",
+     "win": "",
+     "cls": "U15 C"
+    },
+    {
+     "ev": "Herresingle",
+     "round": "Pulje 3",
+     "no": "",
+     "time": "2026-12-13T09:50",
+     "when": "sø 13-12-2026 09:50",
+     "a": [
+      {
+       "id": "356910",
+       "name": "Jonas Storgård Knudsen",
+       "club": "Helsinge",
+       "us": false
+      }
+     ],
+     "b": [
+      {
+       "id": "362142",
+       "name": "Maximilian Vessel Nielsen",
+       "club": "Hørsholm",
+       "us": true
+      }
+     ],
+     "result": "",
+     "win": "",
+     "cls": "U15 C"
+    },
+    {
+     "ev": "Herresingle",
+     "round": "Pulje 3",
+     "no": "",
+     "time": "2026-12-13T12:20",
+     "when": "sø 13-12-2026 12:20",
+     "a": [
+      {
+       "id": "362142",
+       "name": "Maximilian Vessel Nielsen",
+       "club": "Hørsholm",
+       "us": true
+      }
+     ],
+     "b": [
+      {
+       "id": "336355",
+       "name": "Alfred Windfeld Hoppe-Tolsøe",
+       "club": "Virum",
+       "us": false
+      }
+     ],
+     "result": "",
+     "win": "",
+     "cls": "U15 C"
+    },
+    {
+     "ev": "Herresingle",
+     "round": "Pulje 3",
+     "no": "",
+     "time": "2026-12-13T12:45",
+     "when": "sø 13-12-2026 12:45",
+     "a": [
+      {
+       "id": "362142",
+       "name": "Maximilian Vessel Nielsen",
+       "club": "Hørsholm",
+       "us": true
+      }
+     ],
+     "b": [
+      {
+       "id": "339921",
+       "name": "Ask Madsen Dagø",
+       "club": "Valby BC",
+       "us": false
+      }
+     ],
+     "result": "",
+     "win": "",
+     "cls": "U15 C"
+    }
+   ],
    "regs": [
     {
      "ev": "Herresingle",
@@ -2374,7 +532,7 @@
      "cls": "U15 C"
     }
    ],
-   "regAt": "2026-12-04T06:38:54Z"
+   "regAt": "2026-12-05T06:33:25Z"
   },
   {
    "id": "117606",
@@ -2440,7 +598,7 @@
      "cls": "U09 D"
     }
    ],
-   "regAt": "2026-12-04T06:38:54Z"
+   "regAt": "2026-12-05T06:33:25Z"
   },
   {
    "id": "119380",
@@ -2538,7 +696,7 @@
      "cls": "U15 A"
     }
    ],
-   "regAt": "2026-12-04T06:38:54Z"
+   "regAt": "2026-12-05T06:33:25Z"
   }
  ]
 }
