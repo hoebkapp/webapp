@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05T18:22:50+00:00",
+  "updated": "2026-12-05T18:45:25+00:00",
   "season": "2026",
   "clubID": "1151",
   "source": "badmintonplayer.dk",
@@ -20501,6 +20501,17 @@
         },
         {
           "pos": "4",
+          "team": "Ølstykke 2",
+          "teamID": "122518",
+          "isUs": false,
+          "played": "6",
+          "won": "2",
+          "score": "36-42",
+          "sets": "72-94",
+          "points": "8"
+        },
+        {
+          "pos": "5",
           "team": "Humlebæk 3",
           "teamID": "122520",
           "isUs": false,
@@ -20511,7 +20522,7 @@
           "points": "7"
         },
         {
-          "pos": "5",
+          "pos": "6",
           "team": "Frederikssund/Jyllinge",
           "teamID": "122523",
           "isUs": false,
@@ -20522,7 +20533,7 @@
           "points": "6"
         },
         {
-          "pos": "6",
+          "pos": "7",
           "team": "Farum 2",
           "teamID": "122519",
           "isUs": false,
@@ -20533,25 +20544,14 @@
           "points": "5"
         },
         {
-          "pos": "7",
-          "team": "Ølstykke 2",
-          "teamID": "122518",
-          "isUs": false,
-          "played": "5",
-          "won": "1",
-          "score": "28-37",
-          "sets": "53-83",
-          "points": "5"
-        },
-        {
           "pos": "8",
           "team": "Holte 3",
           "teamID": "122522",
           "isUs": false,
-          "played": "5",
+          "played": "6",
           "won": "0",
-          "score": "13-52",
-          "sets": "34-99",
+          "score": "18-60",
+          "sets": "45-118",
           "points": "0"
         }
       ],
