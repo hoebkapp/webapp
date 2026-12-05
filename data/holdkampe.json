@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05T17:45:29+00:00",
+  "updated": "2026-12-05T18:15:25+00:00",
   "season": "2026",
   "clubID": "1151",
   "source": "badmintonplayer.dk",
@@ -12995,7 +12995,7 @@
       "name": "Hørsholm 3",
       "pulje": "4 Spillere Pulje 1",
       "label": "4 Spillere",
-      "position": "5",
+      "position": "3",
       "standing": [
         {
           "pos": "1",
@@ -13021,17 +13021,28 @@
         },
         {
           "pos": "3",
-          "team": "Humlebæk 4",
-          "teamID": "122599",
-          "isUs": false,
-          "played": "3",
-          "won": "2",
-          "score": "16-8",
-          "sets": "33-19",
-          "points": "4"
+          "team": "Hørsholm 3",
+          "teamID": "124258",
+          "isUs": true,
+          "played": "5",
+          "won": "3",
+          "score": "18-22",
+          "sets": "39-51",
+          "points": "6"
         },
         {
           "pos": "4",
+          "team": "Humlebæk 4",
+          "teamID": "122599",
+          "isUs": false,
+          "played": "4",
+          "won": "2",
+          "score": "19-13",
+          "sets": "40-31",
+          "points": "4"
+        },
+        {
+          "pos": "5",
           "team": "Hillerød 7",
           "teamID": "122603",
           "isUs": false,
@@ -13039,17 +13050,6 @@
           "won": "2",
           "score": "18-14",
           "sets": "40-35",
-          "points": "4"
-        },
-        {
-          "pos": "5",
-          "team": "Hørsholm 3",
-          "teamID": "124258",
-          "isUs": true,
-          "played": "4",
-          "won": "2",
-          "score": "13-19",
-          "sets": "27-44",
           "points": "4"
         },
         {
@@ -14110,14 +14110,275 @@
           "opponent": "Humlebæk 4",
           "organiser": "",
           "venue": "Humlebækhallen",
-          "result": null,
-          "points": null,
-          "outcome": null,
+          "result": "3-5",
+          "points": "0-2",
+          "outcome": "V",
           "walkover": "",
-          "played": false,
+          "played": true,
           "matchID": "512945",
           "url": "https://badmintonplayer.dk/DBF/HoldTurnering/Stilling/#5,2026,18954,1,10,,512945,1151,",
-          "games": [],
+          "games": [
+            {
+              "discipline": "1. S",
+              "home": [
+                {
+                  "id": "328731",
+                  "name": "Tobias Lohse"
+                }
+              ],
+              "away": [
+                {
+                  "id": "92804",
+                  "name": "Jack Søgaard"
+                }
+              ],
+              "sets": [
+                [
+                  15,
+                  8
+                ],
+                [
+                  17,
+                  15
+                ]
+              ],
+              "winner": "home",
+              "walkover": ""
+            },
+            {
+              "discipline": "2. S",
+              "home": [
+                {
+                  "id": "308433",
+                  "name": "Oscar Beer Hansen"
+                }
+              ],
+              "away": [
+                {
+                  "id": "308293",
+                  "name": "Henrik Lund Frandsen"
+                }
+              ],
+              "sets": [
+                [
+                  13,
+                  15
+                ],
+                [
+                  13,
+                  15
+                ]
+              ],
+              "winner": "away",
+              "walkover": ""
+            },
+            {
+              "discipline": "2. D",
+              "home": [
+                {
+                  "id": "362612",
+                  "name": "Sherin"
+                },
+                {
+                  "id": "332523",
+                  "name": "Viktor Asser Kaldahl"
+                }
+              ],
+              "away": [
+                {
+                  "id": "310855",
+                  "name": "Emil Tvedergaard Blöndal"
+                },
+                {
+                  "id": "360548",
+                  "name": "MUHAMMAD MOHSIN Ali KHAN"
+                }
+              ],
+              "sets": [
+                [
+                  10,
+                  15
+                ],
+                [
+                  8,
+                  15
+                ]
+              ],
+              "winner": "away",
+              "walkover": ""
+            },
+            {
+              "discipline": "3. S",
+              "home": [
+                {
+                  "id": "332523",
+                  "name": "Viktor Asser Kaldahl"
+                }
+              ],
+              "away": [
+                {
+                  "id": "360548",
+                  "name": "MUHAMMAD MOHSIN Ali KHAN"
+                }
+              ],
+              "sets": [
+                [
+                  16,
+                  18
+                ],
+                [
+                  11,
+                  15
+                ]
+              ],
+              "winner": "away",
+              "walkover": ""
+            },
+            {
+              "discipline": "4. S",
+              "home": [
+                {
+                  "id": "362612",
+                  "name": "Sherin"
+                }
+              ],
+              "away": [
+                {
+                  "id": "310855",
+                  "name": "Emil Tvedergaard Blöndal"
+                }
+              ],
+              "sets": [
+                [
+                  11,
+                  15
+                ],
+                [
+                  15,
+                  10
+                ],
+                [
+                  8,
+                  15
+                ]
+              ],
+              "winner": "away",
+              "walkover": ""
+            },
+            {
+              "discipline": "1. D",
+              "home": [
+                {
+                  "id": "308433",
+                  "name": "Oscar Beer Hansen"
+                },
+                {
+                  "id": "328731",
+                  "name": "Tobias Lohse"
+                }
+              ],
+              "away": [
+                {
+                  "id": "92804",
+                  "name": "Jack Søgaard"
+                },
+                {
+                  "id": "308293",
+                  "name": "Henrik Lund Frandsen"
+                }
+              ],
+              "sets": [
+                [
+                  15,
+                  2
+                ],
+                [
+                  10,
+                  15
+                ],
+                [
+                  15,
+                  11
+                ]
+              ],
+              "winner": "home",
+              "walkover": ""
+            },
+            {
+              "discipline": "3. D",
+              "home": [
+                {
+                  "id": "308433",
+                  "name": "Oscar Beer Hansen"
+                },
+                {
+                  "id": "332523",
+                  "name": "Viktor Asser Kaldahl"
+                }
+              ],
+              "away": [
+                {
+                  "id": "92804",
+                  "name": "Jack Søgaard"
+                },
+                {
+                  "id": "360548",
+                  "name": "MUHAMMAD MOHSIN Ali KHAN"
+                }
+              ],
+              "sets": [
+                [
+                  7,
+                  15
+                ],
+                [
+                  7,
+                  15
+                ]
+              ],
+              "winner": "away",
+              "walkover": ""
+            },
+            {
+              "discipline": "4. D",
+              "home": [
+                {
+                  "id": "328731",
+                  "name": "Tobias Lohse"
+                },
+                {
+                  "id": "362612",
+                  "name": "Sherin"
+                }
+              ],
+              "away": [
+                {
+                  "id": "308293",
+                  "name": "Henrik Lund Frandsen"
+                },
+                {
+                  "id": "310855",
+                  "name": "Emil Tvedergaard Blöndal"
+                }
+              ],
+              "sets": [
+                [
+                  11,
+                  15
+                ],
+                [
+                  15,
+                  7
+                ],
+                [
+                  15,
+                  9
+                ]
+              ],
+              "winner": "home",
+              "walkover": ""
+            }
+          ],
           "travel": {
             "min": 18,
             "km": 12,
@@ -14158,8 +14419,8 @@
         {
           "id": "308293",
           "name": "Henrik Lund Frandsen",
-          "games": 7,
-          "won": 3,
+          "games": 10,
+          "won": 4,
           "disciplines": [
             "S",
             "D"
@@ -14169,8 +14430,8 @@
         {
           "id": "360548",
           "name": "MUHAMMAD MOHSIN Ali KHAN",
-          "games": 5,
-          "won": 5,
+          "games": 8,
+          "won": 8,
           "disciplines": [
             "D",
             "S"
@@ -14180,13 +14441,24 @@
         {
           "id": "310855",
           "name": "Emil Tvedergaard Blöndal",
-          "games": 4,
-          "won": 1,
+          "games": 7,
+          "won": 3,
           "disciplines": [
             "S",
             "D"
           ],
           "url": "https://badmintonplayer.dk/DBF/Spiller/VisSpiller/#310855"
+        },
+        {
+          "id": "92804",
+          "name": "Jack Søgaard",
+          "games": 3,
+          "won": 1,
+          "disciplines": [
+            "S",
+            "D"
+          ],
+          "url": "https://badmintonplayer.dk/DBF/Spiller/VisSpiller/#92804"
         },
         {
           "id": "367264",

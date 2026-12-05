@@ -1,20 +1,9 @@
 {
- "updated": "2026-12-05T17:15:28+00:00",
+ "updated": "2026-12-05T18:15:25+00:00",
  "season": "2026",
  "app": "https://app.hoebk.dk/",
  "teams": 15,
  "upcoming": [
-  {
-   "team": "4 Spillere",
-   "club": "Hørsholm 3",
-   "date": "2026-12-05",
-   "time": "12:00",
-   "opponent": "Humlebæk 4",
-   "home": false,
-   "listedHome": false,
-   "venue": "Humlebækhallen",
-   "url": "https://badmintonplayer.dk/DBF/HoldTurnering/Stilling/#5,2026,18954,1,10,,512945,1151,"
-  },
   {
    "team": "Serie 2",
    "club": "Hørsholm 2",
@@ -91,6 +80,17 @@
    "listedHome": true,
    "venue": "Hørsholm Badminton Hal 1-4",
    "url": "https://badmintonplayer.dk/DBF/HoldTurnering/Stilling/#5,2026,19106,5,8,,516382,1151,"
+  },
+  {
+   "team": "U11 C",
+   "club": "Hørsholm 1",
+   "date": "2027-01-16",
+   "time": "11:00",
+   "opponent": "Lillerød 1",
+   "home": false,
+   "listedHome": false,
+   "venue": "HBH Hallen 4-6",
+   "url": "https://badmintonplayer.dk/DBF/HoldTurnering/Stilling/#5,2026,19079,3,10,,513412,1151,"
   }
  ],
  "results": [
@@ -105,6 +105,20 @@
    "venue": "Hørsholm Badminton Hal 1-7",
    "url": "https://badmintonplayer.dk/DBF/HoldTurnering/Stilling/#5,2026,18858,1,1,,507831,1151,",
    "result": "11-2",
+   "outcome": "V",
+   "walkover": ""
+  },
+  {
+   "team": "4 Spillere",
+   "club": "Hørsholm 3",
+   "date": "2026-12-05",
+   "time": "12:00",
+   "opponent": "Humlebæk 4",
+   "home": false,
+   "listedHome": false,
+   "venue": "Humlebækhallen",
+   "url": "https://badmintonplayer.dk/DBF/HoldTurnering/Stilling/#5,2026,18954,1,10,,512945,1151,",
+   "result": "3-5",
    "outcome": "V",
    "walkover": ""
   },
@@ -190,20 +204,6 @@
    "url": "https://badmintonplayer.dk/DBF/HoldTurnering/Stilling/#5,2026,18975,4,8,,510586,1151,",
    "result": "2-6",
    "outcome": "V",
-   "walkover": ""
-  },
-  {
-   "team": "U13 D",
-   "club": "Hørsholm 4",
-   "date": "2026-11-15",
-   "time": "11:30",
-   "opponent": "Farum 4",
-   "home": false,
-   "listedHome": true,
-   "venue": "Stenvadhallen 6-9",
-   "url": "https://badmintonplayer.dk/DBF/HoldTurnering/Stilling/#5,2026,19110,4,10,,514612,1151,",
-   "result": "1-7",
-   "outcome": "T",
    "walkover": ""
   }
  ]
