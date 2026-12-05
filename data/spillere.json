@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T16:45:25+00:00",
+ "updated": "2026-12-05T17:15:28+00:00",
  "season": "2026",
  "clubRanking": [
   {
@@ -121,12 +121,12 @@
    "teams": [
     "Danmarksserien"
    ],
-   "played": 10,
-   "won": 10,
+   "played": 12,
+   "won": 12,
    "winPct": 100,
-   "pointsFor": 321,
-   "avgPoints": 32.1,
-   "avgDiff": 11.9
+   "pointsFor": 392,
+   "avgPoints": 32.7,
+   "avgDiff": 11.3
   },
   {
    "rank": 10,
@@ -228,6 +228,35 @@
   },
   {
    "rank": 17,
+   "id": "13008",
+   "name": "Anders Frewald",
+   "teams": [
+    "Danmarksserien"
+   ],
+   "played": 12,
+   "won": 11,
+   "winPct": 92,
+   "pointsFor": 368,
+   "avgPoints": 30.7,
+   "avgDiff": 12.5
+  },
+  {
+   "rank": 18,
+   "id": "328467",
+   "name": "Mathilde Baldvinsson Frewald",
+   "teams": [
+    "Danmarksserien",
+    "Serie 2"
+   ],
+   "played": 12,
+   "won": 11,
+   "winPct": 92,
+   "pointsFor": 359,
+   "avgPoints": 29.9,
+   "avgDiff": 11.0
+  },
+  {
+   "rank": 19,
    "id": "348191",
    "name": "Manfred Bjørn Kirk",
    "teams": [
@@ -241,7 +270,7 @@
    "avgDiff": 13.1
   },
   {
-   "rank": 18,
+   "rank": 20,
    "id": "362187",
    "name": "Max van Daalen",
    "teams": [
@@ -255,36 +284,21 @@
    "avgDiff": 9.1
   },
   {
-   "rank": 19,
-   "id": "13008",
-   "name": "Anders Frewald",
+   "rank": 21,
+   "id": "12881",
+   "name": "Katrine Schou Andersen",
    "teams": [
     "Danmarksserien"
    ],
    "played": 10,
    "won": 9,
    "winPct": 90,
-   "pointsFor": 295,
-   "avgPoints": 29.5,
-   "avgDiff": 12.3
+   "pointsFor": 307,
+   "avgPoints": 34.1,
+   "avgDiff": 9.2
   },
   {
-   "rank": 20,
-   "id": "328467",
-   "name": "Mathilde Baldvinsson Frewald",
-   "teams": [
-    "Danmarksserien",
-    "Serie 2"
-   ],
-   "played": 10,
-   "won": 9,
-   "winPct": 90,
-   "pointsFor": 293,
-   "avgPoints": 29.3,
-   "avgDiff": 12.2
-  },
-  {
-   "rank": 21,
+   "rank": 22,
    "id": "12992",
    "name": "Henriette Stang Hellen",
    "teams": [
@@ -299,7 +313,7 @@
    "avgDiff": 6.1
   },
   {
-   "rank": 22,
+   "rank": 23,
    "id": "38545",
    "name": "Shankar Ralhan",
    "teams": [
@@ -311,20 +325,6 @@
    "pointsFor": 248,
    "avgPoints": 31.0,
    "avgDiff": 8.4
-  },
-  {
-   "rank": 23,
-   "id": "12881",
-   "name": "Katrine Schou Andersen",
-   "teams": [
-    "Danmarksserien"
-   ],
-   "played": 8,
-   "won": 7,
-   "winPct": 88,
-   "pointsFor": 233,
-   "avgPoints": 33.3,
-   "avgDiff": 10.7
   },
   {
    "rank": 24,
@@ -484,6 +484,20 @@
   },
   {
    "rank": 35,
+   "id": "11839",
+   "name": "Morten Plougmann",
+   "teams": [
+    "Danmarksserien"
+   ],
+   "played": 12,
+   "won": 9,
+   "winPct": 75,
+   "pointsFor": 377,
+   "avgPoints": 31.4,
+   "avgDiff": 7.0
+  },
+  {
+   "rank": 36,
    "id": "332881",
    "name": "Agnes Schroller Broerson",
    "teams": [
@@ -497,7 +511,7 @@
    "avgDiff": 4.8
   },
   {
-   "rank": 36,
+   "rank": 37,
    "id": "365721",
    "name": "Sylvester Engen Peetz",
    "teams": [
@@ -511,49 +525,7 @@
    "avgDiff": 4.2
   },
   {
-   "rank": 37,
-   "id": "11839",
-   "name": "Morten Plougmann",
-   "teams": [
-    "Danmarksserien"
-   ],
-   "played": 10,
-   "won": 7,
-   "winPct": 70,
-   "pointsFor": 307,
-   "avgPoints": 30.7,
-   "avgDiff": 5.4
-  },
-  {
    "rank": 38,
-   "id": "13374",
-   "name": "Signe Baldvinsson",
-   "teams": [
-    "Danmarksserien"
-   ],
-   "played": 10,
-   "won": 7,
-   "winPct": 70,
-   "pointsFor": 255,
-   "avgPoints": 28.3,
-   "avgDiff": 5.0
-  },
-  {
-   "rank": 39,
-   "id": "13123",
-   "name": "Camilla Strøm",
-   "teams": [
-    "Danmarksserien"
-   ],
-   "played": 10,
-   "won": 7,
-   "winPct": 70,
-   "pointsFor": 227,
-   "avgPoints": 28.4,
-   "avgDiff": 3.2
-  },
-  {
-   "rank": 40,
    "id": "348034",
    "name": "Dorte Glintborg",
    "teams": [
@@ -567,7 +539,7 @@
    "avgDiff": 6.8
   },
   {
-   "rank": 41,
+   "rank": 39,
    "id": "337294",
    "name": "Julie Bille Rannes",
    "teams": [
@@ -581,7 +553,7 @@
    "avgDiff": 7.6
   },
   {
-   "rank": 42,
+   "rank": 40,
    "id": "352440",
    "name": "Ethan Jing",
    "teams": [
@@ -595,7 +567,7 @@
    "avgDiff": 5.3
   },
   {
-   "rank": 43,
+   "rank": 41,
    "id": "355614",
    "name": "Kent bisgaard",
    "teams": [
@@ -610,7 +582,7 @@
    "avgDiff": 4.3
   },
   {
-   "rank": 44,
+   "rank": 42,
    "id": "250193",
    "name": "Hans Christian Blomberg",
    "teams": [
@@ -624,7 +596,7 @@
    "avgDiff": 5.5
   },
   {
-   "rank": 45,
+   "rank": 43,
    "id": "251767",
    "name": "Christian Skytt",
    "teams": [
@@ -638,7 +610,7 @@
    "avgDiff": 2.9
   },
   {
-   "rank": 46,
+   "rank": 44,
    "id": "367929",
    "name": "liam yuliang zhang",
    "teams": [
@@ -652,7 +624,7 @@
    "avgDiff": 5.2
   },
   {
-   "rank": 47,
+   "rank": 45,
    "id": "348495",
    "name": "Alexander Dahl Plougmann",
    "teams": [
@@ -666,7 +638,21 @@
    "avgDiff": 4.2
   },
   {
-   "rank": 48,
+   "rank": 46,
+   "id": "236648",
+   "name": "Rasmus Thorsted Mortensen",
+   "teams": [
+    "Danmarksserien"
+   ],
+   "played": 12,
+   "won": 8,
+   "winPct": 67,
+   "pointsFor": 395,
+   "avgPoints": 32.9,
+   "avgDiff": 5.0
+  },
+  {
+   "rank": 47,
    "id": "358565",
    "name": "Vincent Ziyu Ding",
    "teams": [
@@ -678,6 +664,20 @@
    "pointsFor": 194,
    "avgPoints": 32.3,
    "avgDiff": 0.5
+  },
+  {
+   "rank": 48,
+   "id": "13123",
+   "name": "Camilla Strøm",
+   "teams": [
+    "Danmarksserien"
+   ],
+   "played": 12,
+   "won": 8,
+   "winPct": 67,
+   "pointsFor": 283,
+   "avgPoints": 28.3,
+   "avgDiff": 1.7
   },
   {
    "rank": 49,
@@ -753,20 +753,6 @@
   },
   {
    "rank": 54,
-   "id": "236648",
-   "name": "Rasmus Thorsted Mortensen",
-   "teams": [
-    "Danmarksserien"
-   ],
-   "played": 10,
-   "won": 6,
-   "winPct": 60,
-   "pointsFor": 327,
-   "avgPoints": 32.7,
-   "avgDiff": 4.1
-  },
-  {
-   "rank": 55,
    "id": "9877",
    "name": "Thomas Steffensen",
    "teams": [
@@ -780,7 +766,7 @@
    "avgDiff": 3.4
   },
   {
-   "rank": 56,
+   "rank": 55,
    "id": "350815",
    "name": "Cornelius Engen Peetz",
    "teams": [
@@ -795,7 +781,7 @@
    "avgDiff": -2.2
   },
   {
-   "rank": 57,
+   "rank": 56,
    "id": "362142",
    "name": "Maximilian Vessel Nielsen",
    "teams": [
@@ -810,7 +796,35 @@
    "avgDiff": 4.7
   },
   {
+   "rank": 57,
+   "id": "12813",
+   "name": "Anders Vedsted Nørrelund",
+   "teams": [
+    "Danmarksserien"
+   ],
+   "played": 12,
+   "won": 7,
+   "winPct": 58,
+   "pointsFor": 343,
+   "avgPoints": 28.6,
+   "avgDiff": 1.8
+  },
+  {
    "rank": 58,
+   "id": "13374",
+   "name": "Signe Baldvinsson",
+   "teams": [
+    "Danmarksserien"
+   ],
+   "played": 12,
+   "won": 7,
+   "winPct": 58,
+   "pointsFor": 299,
+   "avgPoints": 27.2,
+   "avgDiff": 1.9
+  },
+  {
+   "rank": 59,
    "id": "309153",
    "name": "Mark saejueng",
    "teams": [
@@ -824,7 +838,7 @@
    "avgDiff": 1.9
   },
   {
-   "rank": 59,
+   "rank": 60,
    "id": "339514",
    "name": "Sutthita Høybye",
    "teams": [
@@ -839,7 +853,7 @@
    "avgDiff": -0.3
   },
   {
-   "rank": 60,
+   "rank": 61,
    "id": "336079",
    "name": "Stefanie Flamand",
    "teams": [
@@ -853,7 +867,7 @@
    "avgDiff": 9.2
   },
   {
-   "rank": 61,
+   "rank": 62,
    "id": "275709",
    "name": "Sebastian Søbjerg Lynfort",
    "teams": [
@@ -865,20 +879,6 @@
    "pointsFor": 211,
    "avgPoints": 26.4,
    "avgDiff": 0.2
-  },
-  {
-   "rank": 62,
-   "id": "12813",
-   "name": "Anders Vedsted Nørrelund",
-   "teams": [
-    "Danmarksserien"
-   ],
-   "played": 10,
-   "won": 5,
-   "winPct": 50,
-   "pointsFor": 283,
-   "avgPoints": 28.3,
-   "avgDiff": 0.3
   },
   {
    "rank": 63,
@@ -1180,6 +1180,20 @@
   },
   {
    "rank": 84,
+   "id": "24376",
+   "name": "Christian Skovgaard",
+   "teams": [
+    "Danmarksserien"
+   ],
+   "played": 4,
+   "won": 1,
+   "winPct": 25,
+   "pointsFor": 103,
+   "avgPoints": 25.8,
+   "avgDiff": -3.8
+  },
+  {
+   "rank": 85,
    "id": "310855",
    "name": "Emil Tvedergaard Blöndal",
    "teams": [
@@ -1193,7 +1207,7 @@
    "avgDiff": -4.2
   },
   {
-   "rank": 85,
+   "rank": 86,
    "id": "357481",
    "name": "Nikolaj Feodor Nilsson",
    "teams": [
@@ -1207,7 +1221,7 @@
    "avgDiff": -2.4
   },
   {
-   "rank": 86,
+   "rank": 87,
    "id": "339512",
    "name": "Anders Franck Berger Christensen",
    "teams": [
@@ -1222,7 +1236,7 @@
    "avgDiff": -6.8
   },
   {
-   "rank": 87,
+   "rank": 88,
    "id": "341039",
    "name": "Ole Friis",
    "teams": [
@@ -1236,7 +1250,7 @@
    "avgDiff": -6.8
   },
   {
-   "rank": 88,
+   "rank": 89,
    "id": "365636",
    "name": "Bertram Stenbæk Bro",
    "teams": [
@@ -1250,7 +1264,7 @@
    "avgDiff": -10.0
   },
   {
-   "rank": 89,
+   "rank": 90,
    "id": "330871",
    "name": "Peter Østergaard",
    "teams": [
@@ -1264,7 +1278,7 @@
    "avgDiff": -3.7
   },
   {
-   "rank": 90,
+   "rank": 91,
    "id": "337891",
    "name": "Ina Finlander",
    "teams": [
@@ -1279,7 +1293,7 @@
    "avgDiff": -6.0
   },
   {
-   "rank": 91,
+   "rank": 92,
    "id": "268924",
    "name": "Marianne Seydel Jørgensen",
    "teams": [
@@ -1293,7 +1307,7 @@
    "avgDiff": -5.3
   },
   {
-   "rank": 92,
+   "rank": 93,
    "id": "330795",
    "name": "Brit Johannessen",
    "teams": [
@@ -1307,7 +1321,7 @@
    "avgDiff": -7.6
   },
   {
-   "rank": 93,
+   "rank": 94,
    "id": "330569",
    "name": "Anders Johannessen",
    "teams": [
@@ -1322,7 +1336,7 @@
    "avgDiff": -6.5
   },
   {
-   "rank": 94,
+   "rank": 95,
    "id": "345764",
    "name": "Emilie Drescher",
    "teams": [
@@ -1336,7 +1350,7 @@
    "avgDiff": -12.6
   },
   {
-   "rank": 95,
+   "rank": 96,
    "id": "344356",
    "name": "Malthe Kiilerich",
    "teams": [
@@ -1351,7 +1365,7 @@
    "avgDiff": -10.4
   },
   {
-   "rank": 96,
+   "rank": 97,
    "id": "277780",
    "name": "Mathilde Peetz",
    "teams": [
@@ -1366,7 +1380,7 @@
    "avgDiff": -12.0
   },
   {
-   "rank": 97,
+   "rank": 98,
    "id": "362351",
    "name": "Clara Høgh Staufeldt",
    "teams": [
@@ -1380,7 +1394,7 @@
    "avgDiff": -10.3
   },
   {
-   "rank": 98,
+   "rank": 99,
    "id": "362167",
    "name": "William Løvenholdt Petersen",
    "teams": [
@@ -1394,7 +1408,7 @@
    "avgDiff": -5.7
   },
   {
-   "rank": 99,
+   "rank": 100,
    "id": "245961",
    "name": "Jesper Østergaard",
    "teams": [
@@ -1408,7 +1422,7 @@
    "avgDiff": -6.3
   },
   {
-   "rank": 100,
+   "rank": 101,
    "id": "362348",
    "name": "Zahra Gita Deb",
    "teams": [
@@ -1422,7 +1436,7 @@
    "avgDiff": -11.3
   },
   {
-   "rank": 101,
+   "rank": 102,
    "id": "362602",
    "name": "Marvin Nørmark",
    "teams": [
@@ -1436,7 +1450,7 @@
    "avgDiff": -10.4
   },
   {
-   "rank": 102,
+   "rank": 103,
    "id": "352441",
    "name": "Nolan Jing",
    "teams": [
@@ -1448,20 +1462,6 @@
    "pointsFor": 177,
    "avgPoints": 17.7,
    "avgDiff": -13.5
-  },
-  {
-   "rank": 103,
-   "id": "24376",
-   "name": "Christian Skovgaard",
-   "teams": [
-    "Danmarksserien"
-   ],
-   "played": 2,
-   "won": 0,
-   "winPct": 0,
-   "pointsFor": 42,
-   "avgPoints": 21.0,
-   "avgDiff": -9.0
   },
   {
    "rank": 104,
@@ -3626,6 +3626,61 @@
    "adult": true,
    "games": [
     {
+     "date": "2026-12-05",
+     "team": "Danmarksserien",
+     "teamName": "Hørsholm",
+     "opponentTeam": "Herlev/Hjorten 2",
+     "matchID": "507831",
+     "discipline": "3. HS",
+     "partner": [],
+     "opponents": [
+      "Mark Hansen"
+     ],
+     "sets": [
+      [
+       15,
+       10
+      ],
+      [
+       13,
+       15
+      ],
+      [
+       15,
+       4
+      ]
+     ],
+     "won": true,
+     "walkover": ""
+    },
+    {
+     "date": "2026-12-05",
+     "team": "Danmarksserien",
+     "teamName": "Hørsholm",
+     "opponentTeam": "Herlev/Hjorten 2",
+     "matchID": "507831",
+     "discipline": "1. HD",
+     "partner": [
+      "Henrik Schroller Broerson"
+     ],
+     "opponents": [
+      "Fillip Svejgaard",
+      "Jonas Bangsgaard"
+     ],
+     "sets": [
+      [
+       15,
+       9
+      ],
+      [
+       15,
+       8
+      ]
+     ],
+     "won": true,
+     "walkover": ""
+    },
+    {
      "date": "2026-11-14",
      "team": "Danmarksserien",
      "teamName": "Hørsholm",
@@ -3893,24 +3948,24 @@
      "walkover": ""
     }
    ],
-   "played": 10,
-   "won": 9,
+   "played": 12,
+   "won": 11,
    "lost": 1,
-   "winPct": 90,
-   "pointsFor": 295,
-   "pointsAgainst": 172,
-   "avgPoints": 29.5,
-   "avgDiff": 12.3,
-   "setsWon": 18,
-   "setsLost": 2,
+   "winPct": 92,
+   "pointsFor": 368,
+   "pointsAgainst": 218,
+   "avgPoints": 30.7,
+   "avgDiff": 12.5,
+   "setsWon": 22,
+   "setsLost": 3,
    "byDiscipline": {
     "HS": {
-     "played": 1,
-     "won": 0
+     "played": 2,
+     "won": 1
     },
     "HD": {
-     "played": 5,
-     "won": 5
+     "played": 6,
+     "won": 6
     },
     "MD": {
      "played": 4,
@@ -4422,6 +4477,57 @@
    "adult": true,
    "games": [
     {
+     "date": "2026-12-05",
+     "team": "Danmarksserien",
+     "teamName": "Hørsholm",
+     "opponentTeam": "Herlev/Hjorten 2",
+     "matchID": "507831",
+     "discipline": "2. HS",
+     "partner": [],
+     "opponents": [
+      "Sebastian Cederlund"
+     ],
+     "sets": [
+      [
+       15,
+       12
+      ],
+      [
+       15,
+       9
+      ]
+     ],
+     "won": true,
+     "walkover": ""
+    },
+    {
+     "date": "2026-12-05",
+     "team": "Danmarksserien",
+     "teamName": "Hørsholm",
+     "opponentTeam": "Herlev/Hjorten 2",
+     "matchID": "507831",
+     "discipline": "2. HD",
+     "partner": [
+      "Christian Skovgaard"
+     ],
+     "opponents": [
+      "Mark Hansen",
+      "Joachim Hedegaard"
+     ],
+     "sets": [
+      [
+       15,
+       7
+      ],
+      [
+       15,
+       13
+      ]
+     ],
+     "won": true,
+     "walkover": ""
+    },
+    {
      "date": "2026-11-14",
      "team": "Danmarksserien",
      "teamName": "Hørsholm",
@@ -4689,24 +4795,24 @@
      "walkover": ""
     }
    ],
-   "played": 10,
-   "won": 5,
+   "played": 12,
+   "won": 7,
    "lost": 5,
-   "winPct": 50,
-   "pointsFor": 283,
-   "pointsAgainst": 280,
-   "avgPoints": 28.3,
-   "avgDiff": 0.3,
-   "setsWon": 12,
+   "winPct": 58,
+   "pointsFor": 343,
+   "pointsAgainst": 321,
+   "avgPoints": 28.6,
+   "avgDiff": 1.8,
+   "setsWon": 16,
    "setsLost": 11,
    "byDiscipline": {
     "HS": {
-     "played": 5,
-     "won": 2
+     "played": 6,
+     "won": 3
     },
     "HD": {
-     "played": 5,
-     "won": 3
+     "played": 6,
+     "won": 4
     }
    },
    "clubMember": true,
@@ -8500,6 +8606,61 @@
    "adult": true,
    "games": [
     {
+     "date": "2026-12-05",
+     "team": "Danmarksserien",
+     "teamName": "Hørsholm",
+     "opponentTeam": "Herlev/Hjorten 2",
+     "matchID": "507831",
+     "discipline": "2. DS",
+     "partner": [],
+     "opponents": [
+      "Michala Weng Petersen"
+     ],
+     "sets": [
+      [
+       13,
+       15
+      ],
+      [
+       15,
+       11
+      ],
+      [
+       15,
+       9
+      ]
+     ],
+     "won": true,
+     "walkover": ""
+    },
+    {
+     "date": "2026-12-05",
+     "team": "Danmarksserien",
+     "teamName": "Hørsholm",
+     "opponentTeam": "Herlev/Hjorten 2",
+     "matchID": "507831",
+     "discipline": "1. DD",
+     "partner": [
+      "Signe Baldvinsson"
+     ],
+     "opponents": [
+      "Frederikke Jespersgaard",
+      "Kristine Nørgaard Pedersen"
+     ],
+     "sets": [
+      [
+       1,
+       15
+      ],
+      [
+       12,
+       15
+      ]
+     ],
+     "won": false,
+     "walkover": ""
+    },
+    {
      "date": "2026-11-14",
      "team": "Danmarksserien",
      "teamName": "Hørsholm",
@@ -8743,23 +8904,23 @@
      "walkover": ""
     }
    ],
-   "played": 10,
-   "won": 7,
-   "lost": 3,
-   "winPct": 70,
-   "pointsFor": 227,
-   "pointsAgainst": 201,
-   "avgPoints": 28.4,
-   "avgDiff": 3.2,
-   "setsWon": 10,
-   "setsLost": 8,
+   "played": 12,
+   "won": 8,
+   "lost": 4,
+   "winPct": 67,
+   "pointsFor": 283,
+   "pointsAgainst": 266,
+   "avgPoints": 28.3,
+   "avgDiff": 1.7,
+   "setsWon": 12,
+   "setsLost": 11,
    "byDiscipline": {
     "DS": {
-     "played": 5,
-     "won": 4
+     "played": 6,
+     "won": 5
     },
     "DD": {
-     "played": 5,
+     "played": 6,
      "won": 3
     }
    },
@@ -10649,6 +10810,64 @@
    "adult": true,
    "games": [
     {
+     "date": "2026-12-05",
+     "team": "Danmarksserien",
+     "teamName": "Hørsholm",
+     "opponentTeam": "Herlev/Hjorten 2",
+     "matchID": "507831",
+     "discipline": "1. MD",
+     "partner": [
+      "Signe Baldvinsson"
+     ],
+     "opponents": [
+      "Jonas Bangsgaard",
+      "Katrine Amdi Jensen"
+     ],
+     "sets": [
+      [
+       8,
+       15
+      ],
+      [
+       15,
+       8
+      ],
+      [
+       8,
+       15
+      ]
+     ],
+     "won": false,
+     "walkover": ""
+    },
+    {
+     "date": "2026-12-05",
+     "team": "Danmarksserien",
+     "teamName": "Hørsholm",
+     "opponentTeam": "Herlev/Hjorten 2",
+     "matchID": "507831",
+     "discipline": "2. HD",
+     "partner": [
+      "Anders Vedsted Nørrelund"
+     ],
+     "opponents": [
+      "Mark Hansen",
+      "Joachim Hedegaard"
+     ],
+     "sets": [
+      [
+       15,
+       7
+      ],
+      [
+       15,
+       13
+      ]
+     ],
+     "won": true,
+     "walkover": ""
+    },
+    {
      "date": "2026-11-14",
      "team": "Danmarksserien",
      "teamName": "Hørsholm",
@@ -10703,24 +10922,24 @@
      "walkover": ""
     }
    ],
-   "played": 2,
-   "won": 0,
-   "lost": 2,
-   "winPct": 0,
-   "pointsFor": 42,
-   "pointsAgainst": 60,
-   "avgPoints": 21.0,
-   "avgDiff": -9.0,
-   "setsWon": 0,
-   "setsLost": 4,
+   "played": 4,
+   "won": 1,
+   "lost": 3,
+   "winPct": 25,
+   "pointsFor": 103,
+   "pointsAgainst": 118,
+   "avgPoints": 25.8,
+   "avgDiff": -3.8,
+   "setsWon": 3,
+   "setsLost": 6,
    "byDiscipline": {
     "MD": {
-     "played": 1,
+     "played": 2,
      "won": 0
     },
     "HD": {
-     "played": 1,
-     "won": 0
+     "played": 2,
+     "won": 1
     }
    },
    "clubMember": true,
@@ -17937,6 +18156,61 @@
    "adult": true,
    "games": [
     {
+     "date": "2026-12-05",
+     "team": "Danmarksserien",
+     "teamName": "Hørsholm",
+     "opponentTeam": "Herlev/Hjorten 2",
+     "matchID": "507831",
+     "discipline": "1. HS",
+     "partner": [],
+     "opponents": [
+      "Fillip Svejgaard"
+     ],
+     "sets": [
+      [
+       15,
+       13
+      ],
+      [
+       11,
+       15
+      ],
+      [
+       15,
+       9
+      ]
+     ],
+     "won": true,
+     "walkover": ""
+    },
+    {
+     "date": "2026-12-05",
+     "team": "Danmarksserien",
+     "teamName": "Hørsholm",
+     "opponentTeam": "Herlev/Hjorten 2",
+     "matchID": "507831",
+     "discipline": "1. HD",
+     "partner": [
+      "Anders Frewald"
+     ],
+     "opponents": [
+      "Fillip Svejgaard",
+      "Jonas Bangsgaard"
+     ],
+     "sets": [
+      [
+       15,
+       9
+      ],
+      [
+       15,
+       8
+      ]
+     ],
+     "won": true,
+     "walkover": ""
+    },
+    {
      "date": "2026-11-14",
      "team": "Danmarksserien",
      "teamName": "Hørsholm",
@@ -18200,24 +18474,24 @@
      "walkover": ""
     }
    ],
-   "played": 10,
-   "won": 10,
+   "played": 12,
+   "won": 12,
    "lost": 0,
    "winPct": 100,
-   "pointsFor": 321,
-   "pointsAgainst": 202,
-   "avgPoints": 32.1,
-   "avgDiff": 11.9,
-   "setsWon": 20,
-   "setsLost": 2,
+   "pointsFor": 392,
+   "pointsAgainst": 256,
+   "avgPoints": 32.7,
+   "avgDiff": 11.3,
+   "setsWon": 24,
+   "setsLost": 3,
    "byDiscipline": {
     "HS": {
-     "played": 5,
-     "won": 5
+     "played": 6,
+     "won": 6
     },
     "HD": {
-     "played": 5,
-     "won": 5
+     "played": 6,
+     "won": 6
     }
    },
    "clubMember": true,
@@ -21869,6 +22143,68 @@
    "adult": true,
    "games": [
     {
+     "date": "2026-12-05",
+     "team": "Danmarksserien",
+     "teamName": "Hørsholm",
+     "opponentTeam": "Herlev/Hjorten 2",
+     "matchID": "507831",
+     "discipline": "2. MD",
+     "partner": [
+      "Rasmus Thorsted Mortensen"
+     ],
+     "opponents": [
+      "Daniel Bjerre Hecht",
+      "Kristine Nørgaard Pedersen"
+     ],
+     "sets": [
+      [
+       15,
+       12
+      ],
+      [
+       8,
+       15
+      ],
+      [
+       15,
+       7
+      ]
+     ],
+     "won": true,
+     "walkover": ""
+    },
+    {
+     "date": "2026-12-05",
+     "team": "Danmarksserien",
+     "teamName": "Hørsholm",
+     "opponentTeam": "Herlev/Hjorten 2",
+     "matchID": "507831",
+     "discipline": "2. DD",
+     "partner": [
+      "Mathilde Baldvinsson Frewald"
+     ],
+     "opponents": [
+      "Michala Weng Petersen",
+      "Katrine Amdi Jensen"
+     ],
+     "sets": [
+      [
+       15,
+       8
+      ],
+      [
+       6,
+       15
+      ],
+      [
+       15,
+       9
+      ]
+     ],
+     "won": true,
+     "walkover": ""
+    },
+    {
      "date": "2026-10-24",
      "team": "Danmarksserien",
      "teamName": "Hørsholm",
@@ -22081,24 +22417,24 @@
      "walkover": "(2)"
     }
    ],
-   "played": 8,
-   "won": 7,
+   "played": 10,
+   "won": 9,
    "lost": 1,
-   "winPct": 88,
-   "pointsFor": 233,
-   "pointsAgainst": 158,
-   "avgPoints": 33.3,
-   "avgDiff": 10.7,
-   "setsWon": 13,
-   "setsLost": 3,
+   "winPct": 90,
+   "pointsFor": 307,
+   "pointsAgainst": 224,
+   "avgPoints": 34.1,
+   "avgDiff": 9.2,
+   "setsWon": 17,
+   "setsLost": 5,
    "byDiscipline": {
     "MD": {
-     "played": 4,
-     "won": 3
+     "played": 5,
+     "won": 4
     },
     "DD": {
-     "played": 4,
-     "won": 4
+     "played": 5,
+     "won": 5
     }
    },
    "clubMember": true,
@@ -28083,6 +28419,61 @@
    "adult": true,
    "games": [
     {
+     "date": "2026-12-05",
+     "team": "Danmarksserien",
+     "teamName": "Hørsholm",
+     "opponentTeam": "Herlev/Hjorten 2",
+     "matchID": "507831",
+     "discipline": "1. DS",
+     "partner": [],
+     "opponents": [
+      "Frederikke Jespersgaard"
+     ],
+     "sets": [
+      [
+       15,
+       12
+      ],
+      [
+       15,
+       12
+      ]
+     ],
+     "won": true,
+     "walkover": ""
+    },
+    {
+     "date": "2026-12-05",
+     "team": "Danmarksserien",
+     "teamName": "Hørsholm",
+     "opponentTeam": "Herlev/Hjorten 2",
+     "matchID": "507831",
+     "discipline": "2. DD",
+     "partner": [
+      "Katrine Schou Andersen"
+     ],
+     "opponents": [
+      "Michala Weng Petersen",
+      "Katrine Amdi Jensen"
+     ],
+     "sets": [
+      [
+       15,
+       8
+      ],
+      [
+       6,
+       15
+      ],
+      [
+       15,
+       9
+      ]
+     ],
+     "won": true,
+     "walkover": ""
+    },
+    {
      "date": "2026-11-14",
      "team": "Danmarksserien",
      "teamName": "Hørsholm",
@@ -28338,24 +28729,24 @@
      "walkover": ""
     }
    ],
-   "played": 10,
-   "won": 9,
+   "played": 12,
+   "won": 11,
    "lost": 1,
-   "winPct": 90,
-   "pointsFor": 293,
-   "pointsAgainst": 171,
-   "avgPoints": 29.3,
-   "avgDiff": 12.2,
-   "setsWon": 18,
-   "setsLost": 2,
+   "winPct": 92,
+   "pointsFor": 359,
+   "pointsAgainst": 227,
+   "avgPoints": 29.9,
+   "avgDiff": 11.0,
+   "setsWon": 22,
+   "setsLost": 3,
    "byDiscipline": {
     "DS": {
-     "played": 5,
-     "won": 5
+     "played": 6,
+     "won": 6
     },
     "DD": {
-     "played": 5,
-     "won": 4
+     "played": 6,
+     "won": 5
     }
    },
    "clubMember": true,
@@ -31833,6 +32224,61 @@
    "adult": true,
    "games": [
     {
+     "date": "2026-12-05",
+     "team": "Danmarksserien",
+     "teamName": "Hørsholm",
+     "opponentTeam": "Herlev/Hjorten 2",
+     "matchID": "507831",
+     "discipline": "4. HS",
+     "partner": [],
+     "opponents": [
+      "Joachim Hedegaard"
+     ],
+     "sets": [
+      [
+       15,
+       6
+      ],
+      [
+       10,
+       15
+      ],
+      [
+       15,
+       4
+      ]
+     ],
+     "won": true,
+     "walkover": ""
+    },
+    {
+     "date": "2026-12-05",
+     "team": "Danmarksserien",
+     "teamName": "Hørsholm",
+     "opponentTeam": "Herlev/Hjorten 2",
+     "matchID": "507831",
+     "discipline": "3. HD",
+     "partner": [
+      "Rasmus Thorsted Mortensen"
+     ],
+     "opponents": [
+      "Sebastian Cederlund",
+      "Daniel Bjerre Hecht"
+     ],
+     "sets": [
+      [
+       15,
+       8
+      ],
+      [
+       15,
+       7
+      ]
+     ],
+     "won": true,
+     "walkover": ""
+    },
+    {
      "date": "2026-11-14",
      "team": "Danmarksserien",
      "teamName": "Hørsholm",
@@ -32100,24 +32546,24 @@
      "walkover": ""
     }
    ],
-   "played": 10,
-   "won": 7,
+   "played": 12,
+   "won": 9,
    "lost": 3,
-   "winPct": 70,
-   "pointsFor": 307,
-   "pointsAgainst": 253,
-   "avgPoints": 30.7,
-   "avgDiff": 5.4,
-   "setsWon": 16,
-   "setsLost": 7,
+   "winPct": 75,
+   "pointsFor": 377,
+   "pointsAgainst": 293,
+   "avgPoints": 31.4,
+   "avgDiff": 7.0,
+   "setsWon": 20,
+   "setsLost": 8,
    "byDiscipline": {
     "HS": {
-     "played": 5,
-     "won": 4
+     "played": 6,
+     "won": 5
     },
     "HD": {
-     "played": 5,
-     "won": 3
+     "played": 6,
+     "won": 4
     }
    },
    "clubMember": true,
@@ -35912,6 +36358,64 @@
    "adult": true,
    "games": [
     {
+     "date": "2026-12-05",
+     "team": "Danmarksserien",
+     "teamName": "Hørsholm",
+     "opponentTeam": "Herlev/Hjorten 2",
+     "matchID": "507831",
+     "discipline": "2. MD",
+     "partner": [
+      "Katrine Schou Andersen"
+     ],
+     "opponents": [
+      "Daniel Bjerre Hecht",
+      "Kristine Nørgaard Pedersen"
+     ],
+     "sets": [
+      [
+       15,
+       12
+      ],
+      [
+       8,
+       15
+      ],
+      [
+       15,
+       7
+      ]
+     ],
+     "won": true,
+     "walkover": ""
+    },
+    {
+     "date": "2026-12-05",
+     "team": "Danmarksserien",
+     "teamName": "Hørsholm",
+     "opponentTeam": "Herlev/Hjorten 2",
+     "matchID": "507831",
+     "discipline": "3. HD",
+     "partner": [
+      "Morten Plougmann"
+     ],
+     "opponents": [
+      "Sebastian Cederlund",
+      "Daniel Bjerre Hecht"
+     ],
+     "sets": [
+      [
+       15,
+       8
+      ],
+      [
+       15,
+       7
+      ]
+     ],
+     "won": true,
+     "walkover": ""
+    },
+    {
      "date": "2026-11-14",
      "team": "Danmarksserien",
      "teamName": "Hørsholm",
@@ -36198,24 +36702,24 @@
      "walkover": ""
     }
    ],
-   "played": 10,
-   "won": 6,
+   "played": 12,
+   "won": 8,
    "lost": 4,
-   "winPct": 60,
-   "pointsFor": 327,
-   "pointsAgainst": 286,
-   "avgPoints": 32.7,
-   "avgDiff": 4.1,
-   "setsWon": 14,
-   "setsLost": 10,
+   "winPct": 67,
+   "pointsFor": 395,
+   "pointsAgainst": 335,
+   "avgPoints": 32.9,
+   "avgDiff": 5.0,
+   "setsWon": 18,
+   "setsLost": 11,
    "byDiscipline": {
     "MD": {
-     "played": 5,
-     "won": 3
+     "played": 6,
+     "won": 4
     },
     "HD": {
-     "played": 5,
-     "won": 3
+     "played": 6,
+     "won": 4
     }
    },
    "clubMember": true,
@@ -37852,6 +38356,64 @@
    "adult": true,
    "games": [
     {
+     "date": "2026-12-05",
+     "team": "Danmarksserien",
+     "teamName": "Hørsholm",
+     "opponentTeam": "Herlev/Hjorten 2",
+     "matchID": "507831",
+     "discipline": "1. MD",
+     "partner": [
+      "Christian Skovgaard"
+     ],
+     "opponents": [
+      "Jonas Bangsgaard",
+      "Katrine Amdi Jensen"
+     ],
+     "sets": [
+      [
+       8,
+       15
+      ],
+      [
+       15,
+       8
+      ],
+      [
+       8,
+       15
+      ]
+     ],
+     "won": false,
+     "walkover": ""
+    },
+    {
+     "date": "2026-12-05",
+     "team": "Danmarksserien",
+     "teamName": "Hørsholm",
+     "opponentTeam": "Herlev/Hjorten 2",
+     "matchID": "507831",
+     "discipline": "1. DD",
+     "partner": [
+      "Camilla Strøm"
+     ],
+     "opponents": [
+      "Frederikke Jespersgaard",
+      "Kristine Nørgaard Pedersen"
+     ],
+     "sets": [
+      [
+       1,
+       15
+      ],
+      [
+       12,
+       15
+      ]
+     ],
+     "won": false,
+     "walkover": ""
+    },
+    {
      "date": "2026-11-14",
      "team": "Danmarksserien",
      "teamName": "Hørsholm",
@@ -38117,23 +38679,23 @@
      "walkover": ""
     }
    ],
-   "played": 10,
+   "played": 12,
    "won": 7,
-   "lost": 3,
-   "winPct": 70,
-   "pointsFor": 255,
-   "pointsAgainst": 210,
-   "avgPoints": 28.3,
-   "avgDiff": 5.0,
-   "setsWon": 12,
-   "setsLost": 7,
+   "lost": 5,
+   "winPct": 58,
+   "pointsFor": 299,
+   "pointsAgainst": 278,
+   "avgPoints": 27.2,
+   "avgDiff": 1.9,
+   "setsWon": 13,
+   "setsLost": 11,
    "byDiscipline": {
     "MD": {
-     "played": 5,
+     "played": 6,
      "won": 4
     },
     "DD": {
-     "played": 5,
+     "played": 6,
      "won": 3
     }
    },

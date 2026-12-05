@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T05:21:59+00:00",
+ "updated": "2026-12-05T17:15:28+00:00",
  "season": "2026",
  "app": "https://app.hoebk.dk/",
  "teams": 15,
@@ -25,17 +25,6 @@
    "listedHome": true,
    "venue": "Hørsholm Badminton Hal",
    "url": "https://badmintonplayer.dk/DBF/HoldTurnering/Stilling/#5,2026,18931,1,10,,509698,1151,"
-  },
-  {
-   "team": "Danmarksserien",
-   "club": "Hørsholm",
-   "date": "2026-12-05",
-   "time": "15:30",
-   "opponent": "Herlev/Hjorten 2",
-   "home": true,
-   "listedHome": true,
-   "venue": "Hørsholm Badminton Hal 1-7",
-   "url": "https://badmintonplayer.dk/DBF/HoldTurnering/Stilling/#5,2026,18858,1,1,,507831,1151,"
   },
   {
    "team": "MOT 4 spillere Mester",
@@ -91,9 +80,34 @@
    "listedHome": true,
    "venue": "Hørsholm Badminton Hal 1-2",
    "url": "https://badmintonplayer.dk/DBF/HoldTurnering/Stilling/#5,2026,19068,9,10,,513115,1151,"
+  },
+  {
+   "team": "U15 A",
+   "club": "Hørsholm 1",
+   "date": "2027-01-16",
+   "time": "09:00",
+   "opponent": "Værløse 2",
+   "home": true,
+   "listedHome": true,
+   "venue": "Hørsholm Badminton Hal 1-4",
+   "url": "https://badmintonplayer.dk/DBF/HoldTurnering/Stilling/#5,2026,19106,5,8,,516382,1151,"
   }
  ],
  "results": [
+  {
+   "team": "Danmarksserien",
+   "club": "Hørsholm",
+   "date": "2026-12-05",
+   "time": "15:30",
+   "opponent": "Herlev/Hjorten 2",
+   "home": true,
+   "listedHome": true,
+   "venue": "Hørsholm Badminton Hal 1-7",
+   "url": "https://badmintonplayer.dk/DBF/HoldTurnering/Stilling/#5,2026,18858,1,1,,507831,1151,",
+   "result": "11-2",
+   "outcome": "V",
+   "walkover": ""
+  },
   {
    "team": "MOT 4 spillere Mester",
    "club": "Hørsholm 1",
@@ -189,20 +203,6 @@
    "venue": "Stenvadhallen 6-9",
    "url": "https://badmintonplayer.dk/DBF/HoldTurnering/Stilling/#5,2026,19110,4,10,,514612,1151,",
    "result": "1-7",
-   "outcome": "T",
-   "walkover": ""
-  },
-  {
-   "team": "MOT 4+4 Elite/Mester",
-   "club": "Hørsholm 2",
-   "date": "2026-11-15",
-   "time": "11:00",
-   "opponent": "Hareskov 2",
-   "home": false,
-   "listedHome": false,
-   "venue": "Hareskovhallen",
-   "url": "https://badmintonplayer.dk/DBF/HoldTurnering/Stilling/#5,2026,18971,16,19,,510450,1151,",
-   "result": "10-2",
    "outcome": "T",
    "walkover": ""
   }
