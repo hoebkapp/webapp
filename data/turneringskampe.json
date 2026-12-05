@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T06:33:25Z",
+ "updated": "2026-12-05T11:33:17Z",
  "club": "1151",
  "tournaments": [
   {
@@ -135,9 +135,708 @@
    ],
    "url": "https://www.badmintonplayer.dk/DBF/Turnering/VisResultater/#115718,-8",
    "regUrl": "https://www.badmintonplayer.dk/DBF/Turnering/DeltagerListe/115718",
-   "program": false,
-   "players": [],
-   "matches": [],
+   "program": true,
+   "players": [
+    {
+     "id": "348495",
+     "name": "Alexander Dahl Plougmann",
+     "cls": "U11 B"
+    },
+    {
+     "id": "357024",
+     "name": "Ella Baldvinsson Frewald",
+     "cls": "U11 B"
+    },
+    {
+     "id": "368845",
+     "name": "Augusta Thies Hansen",
+     "cls": "U11 C"
+    },
+    {
+     "id": "352440",
+     "name": "Ethan Jing",
+     "cls": "U11 C"
+    },
+    {
+     "id": "365654",
+     "name": "Max Han Chen",
+     "cls": "U11 C"
+    },
+    {
+     "id": "358845",
+     "name": "Thor Evan Seitzberg",
+     "cls": "U11 C"
+    },
+    {
+     "id": "365636",
+     "name": "Bertram Stenbæk Bro",
+     "cls": "U11 D"
+    },
+    {
+     "id": "366570",
+     "name": "Malthe Hommel",
+     "cls": "U11 D"
+    }
+   ],
+   "matches": [
+    {
+     "ev": "Herresingle",
+     "round": "Pulje 4",
+     "no": "",
+     "time": "2026-12-12T10:20",
+     "when": "lø 12-12-2026 10:20",
+     "a": [
+      {
+       "id": "348495",
+       "name": "Alexander Dahl Plougmann",
+       "club": "Hørsholm",
+       "us": true,
+       "seed": "3/4"
+      }
+     ],
+     "b": [
+      {
+       "id": "348385",
+       "name": "Vilbert Thybo",
+       "club": "Solrød Strand",
+       "us": false
+      }
+     ],
+     "result": "",
+     "win": "",
+     "cls": "U11 B"
+    },
+    {
+     "ev": "Herresingle",
+     "round": "Pulje 4",
+     "no": "",
+     "time": "2026-12-12T11:20",
+     "when": "lø 12-12-2026 11:20",
+     "a": [
+      {
+       "id": "348495",
+       "name": "Alexander Dahl Plougmann",
+       "club": "Hørsholm",
+       "us": true,
+       "seed": "3/4"
+      }
+     ],
+     "b": [
+      {
+       "id": "352138",
+       "name": "Tristan Richnagel Vesterhede",
+       "club": "Dragør",
+       "us": false
+      }
+     ],
+     "result": "",
+     "win": "",
+     "cls": "U11 B"
+    },
+    {
+     "ev": "Herresingle",
+     "round": "Pulje 4",
+     "no": "",
+     "time": "2026-12-12T12:20",
+     "when": "lø 12-12-2026 12:20",
+     "a": [
+      {
+       "id": "348495",
+       "name": "Alexander Dahl Plougmann",
+       "club": "Hørsholm",
+       "us": true,
+       "seed": "3/4"
+      }
+     ],
+     "b": [
+      {
+       "id": "352867",
+       "name": "Milo Reipurth",
+       "club": "Humlebæk",
+       "us": false
+      }
+     ],
+     "result": "",
+     "win": "",
+     "cls": "U11 B"
+    },
+    {
+     "ev": "Damesingle",
+     "round": "Pulje 2",
+     "no": "",
+     "time": "2026-12-12T10:20",
+     "when": "lø 12-12-2026 10:20",
+     "a": [
+      {
+       "id": "355310",
+       "name": "Viktoria Shankar",
+       "club": "Gentofte",
+       "us": false,
+       "seed": "2"
+      }
+     ],
+     "b": [
+      {
+       "id": "357024",
+       "name": "Ella Baldvinsson Frewald",
+       "club": "Hørsholm",
+       "us": true
+      }
+     ],
+     "result": "",
+     "win": "",
+     "cls": "U11 B"
+    },
+    {
+     "ev": "Damesingle",
+     "round": "Pulje 2",
+     "no": "",
+     "time": "2026-12-12T11:40",
+     "when": "lø 12-12-2026 11:40",
+     "a": [
+      {
+       "id": "357018",
+       "name": "Bjørg Hartvig",
+       "club": "Humlebæk",
+       "us": false
+      }
+     ],
+     "b": [
+      {
+       "id": "357024",
+       "name": "Ella Baldvinsson Frewald",
+       "club": "Hørsholm",
+       "us": true
+      }
+     ],
+     "result": "",
+     "win": "",
+     "cls": "U11 B"
+    },
+    {
+     "ev": "Damesingle",
+     "round": "Pulje 2",
+     "no": "",
+     "time": "2026-12-12T13:20",
+     "when": "lø 12-12-2026 13:20",
+     "a": [
+      {
+       "id": "346910",
+       "name": "Julie Kobberø",
+       "club": "Drive",
+       "us": false
+      }
+     ],
+     "b": [
+      {
+       "id": "357024",
+       "name": "Ella Baldvinsson Frewald",
+       "club": "Hørsholm",
+       "us": true
+      }
+     ],
+     "result": "",
+     "win": "",
+     "cls": "U11 B"
+    },
+    {
+     "ev": "Herredouble",
+     "round": "Pulje 1",
+     "no": "",
+     "time": "2026-12-12T12:40",
+     "when": "lø 12-12-2026 12:40",
+     "a": [
+      {
+       "id": "348495",
+       "name": "Alexander Dahl Plougmann",
+       "club": "Hørsholm",
+       "us": true,
+       "seed": "1"
+      },
+      {
+       "id": "357970",
+       "name": "Oliver Krogshede Møller Madsen",
+       "club": "FKIF Frederiksberg",
+       "us": false,
+       "seed": "1"
+      }
+     ],
+     "b": [
+      {
+       "id": "358869",
+       "name": "Charlie Olsen",
+       "club": "Dragør",
+       "us": false
+      },
+      {
+       "id": "359119",
+       "name": "Arthur Harries",
+       "club": "Dragør",
+       "us": false
+      }
+     ],
+     "result": "",
+     "win": "",
+     "cls": "U11 B"
+    },
+    {
+     "ev": "Damedouble",
+     "round": "Finale",
+     "no": "141",
+     "time": "2026-12-12T15:20",
+     "when": "lø 12-12-2026 15:20",
+     "a": [
+      {
+       "id": "357018",
+       "name": "Bjørg Hartvig",
+       "club": "Humlebæk",
+       "us": false
+      },
+      {
+       "id": "357024",
+       "name": "Ella Baldvinsson Frewald",
+       "club": "Hørsholm",
+       "us": true
+      }
+     ],
+     "b": [
+      {
+       "id": "346910",
+       "name": "Julie Kobberø",
+       "club": "Drive",
+       "us": false
+      },
+      {
+       "id": "355310",
+       "name": "Viktoria Shankar",
+       "club": "Gentofte",
+       "us": false
+      }
+     ],
+     "result": "",
+     "win": "",
+     "cls": "U11 B"
+    },
+    {
+     "ev": "Herresingle",
+     "round": "Pulje 2",
+     "no": "",
+     "time": "2026-12-12T10:20",
+     "when": "lø 12-12-2026 10:20",
+     "a": [
+      {
+       "id": "352440",
+       "name": "Ethan Jing",
+       "club": "Hørsholm",
+       "us": true
+      }
+     ],
+     "b": [
+      {
+       "id": "360302",
+       "name": "Magne Laage Storm",
+       "club": "Fredensborg",
+       "us": false
+      }
+     ],
+     "result": "",
+     "win": "",
+     "cls": "U11 C"
+    },
+    {
+     "ev": "Herresingle",
+     "round": "Pulje 2",
+     "no": "",
+     "time": "2026-12-12T11:20",
+     "when": "lø 12-12-2026 11:20",
+     "a": [
+      {
+       "id": "357080",
+       "name": "Alex Markovas",
+       "club": "Humlebæk",
+       "us": false,
+       "seed": "2"
+      }
+     ],
+     "b": [
+      {
+       "id": "352440",
+       "name": "Ethan Jing",
+       "club": "Hørsholm",
+       "us": true
+      }
+     ],
+     "result": "",
+     "win": "",
+     "cls": "U11 C"
+    },
+    {
+     "ev": "Herresingle",
+     "round": "Pulje 3",
+     "no": "",
+     "time": "2026-12-12T11:20",
+     "when": "lø 12-12-2026 11:20",
+     "a": [
+      {
+       "id": "358845",
+       "name": "Thor Evan Seitzberg",
+       "club": "Hørsholm",
+       "us": true
+      }
+     ],
+     "b": [
+      {
+       "id": "356024",
+       "name": "Norr Togo Bjarrum",
+       "club": "Charlottenlund",
+       "us": false
+      }
+     ],
+     "result": "",
+     "win": "",
+     "cls": "U11 C"
+    },
+    {
+     "ev": "Herresingle",
+     "round": "Pulje 3",
+     "no": "",
+     "time": "2026-12-12T12:40",
+     "when": "lø 12-12-2026 12:40",
+     "a": [
+      {
+       "id": "358845",
+       "name": "Thor Evan Seitzberg",
+       "club": "Hørsholm",
+       "us": true
+      }
+     ],
+     "b": [
+      {
+       "id": "365589",
+       "name": "Max W Planvig",
+       "club": "Skovshoved",
+       "us": false
+      }
+     ],
+     "result": "",
+     "win": "",
+     "cls": "U11 C"
+    },
+    {
+     "ev": "Herresingle",
+     "round": "Pulje 4",
+     "no": "",
+     "time": "2026-12-12T11:40",
+     "when": "lø 12-12-2026 11:40",
+     "a": [
+      {
+       "id": "365654",
+       "name": "Max Han Chen",
+       "club": "Hørsholm",
+       "us": true
+      }
+     ],
+     "b": [
+      {
+       "id": "347051",
+       "name": "Liam Daniel Gorgan",
+       "club": "Mørkøv",
+       "us": false
+      }
+     ],
+     "result": "",
+     "win": "",
+     "cls": "U11 C"
+    },
+    {
+     "ev": "Herresingle",
+     "round": "Pulje 4",
+     "no": "",
+     "time": "2026-12-12T12:40",
+     "when": "lø 12-12-2026 12:40",
+     "a": [
+      {
+       "id": "365654",
+       "name": "Max Han Chen",
+       "club": "Hørsholm",
+       "us": true
+      }
+     ],
+     "b": [
+      {
+       "id": "367968",
+       "name": "Mason Bille Smedegaard",
+       "club": "Holte",
+       "us": false
+      }
+     ],
+     "result": "",
+     "win": "",
+     "cls": "U11 C"
+    },
+    {
+     "ev": "Damesingle",
+     "round": "Pulje 1",
+     "no": "",
+     "time": "2026-12-12T10:40",
+     "when": "lø 12-12-2026 10:40",
+     "a": [
+      {
+       "id": "366431",
+       "name": "Vilde Bruhn Einholm",
+       "club": "Badminton Roskilde",
+       "us": false
+      }
+     ],
+     "b": [
+      {
+       "id": "368845",
+       "name": "Augusta Thies Hansen",
+       "club": "Hørsholm",
+       "us": true
+      }
+     ],
+     "result": "",
+     "win": "",
+     "cls": "U11 C"
+    },
+    {
+     "ev": "Damesingle",
+     "round": "Pulje 1",
+     "no": "",
+     "time": "2026-12-12T12:40",
+     "when": "lø 12-12-2026 12:40",
+     "a": [
+      {
+       "id": "368845",
+       "name": "Augusta Thies Hansen",
+       "club": "Hørsholm",
+       "us": true
+      }
+     ],
+     "b": [
+      {
+       "id": "362448",
+       "name": "Molly Fisker Christensen",
+       "club": "Lyngby",
+       "us": false
+      }
+     ],
+     "result": "",
+     "win": "",
+     "cls": "U11 C"
+    },
+    {
+     "ev": "Damesingle",
+     "round": "Pulje 1",
+     "no": "",
+     "time": "2026-12-12T13:40",
+     "when": "lø 12-12-2026 13:40",
+     "a": [
+      {
+       "id": "368343",
+       "name": "Elinor Sahlberg",
+       "club": "Virum",
+       "us": false
+      }
+     ],
+     "b": [
+      {
+       "id": "368845",
+       "name": "Augusta Thies Hansen",
+       "club": "Hørsholm",
+       "us": true
+      }
+     ],
+     "result": "",
+     "win": "",
+     "cls": "U11 C"
+    },
+    {
+     "ev": "Damesingle",
+     "round": "Pulje 1",
+     "no": "",
+     "time": "2026-12-12T14:40",
+     "when": "lø 12-12-2026 14:40",
+     "a": [
+      {
+       "id": "359588",
+       "name": "Ida Sofie Wacher Jansen",
+       "club": "Holte",
+       "us": false
+      }
+     ],
+     "b": [
+      {
+       "id": "368845",
+       "name": "Augusta Thies Hansen",
+       "club": "Hørsholm",
+       "us": true
+      }
+     ],
+     "result": "",
+     "win": "",
+     "cls": "U11 C"
+    },
+    {
+     "ev": "Herresingle",
+     "round": "Pulje 1",
+     "no": "",
+     "time": "2026-12-12T10:40",
+     "when": "lø 12-12-2026 10:40",
+     "a": [
+      {
+       "id": "365606",
+       "name": "Sofus Julius Christiansen",
+       "club": "Virum",
+       "us": false
+      }
+     ],
+     "b": [
+      {
+       "id": "365636",
+       "name": "Bertram Stenbæk Bro",
+       "club": "Hørsholm",
+       "us": true
+      }
+     ],
+     "result": "",
+     "win": "",
+     "cls": "U11 D"
+    },
+    {
+     "ev": "Herresingle",
+     "round": "Pulje 1",
+     "no": "",
+     "time": "2026-12-12T12:00",
+     "when": "lø 12-12-2026 12:00",
+     "a": [
+      {
+       "id": "365636",
+       "name": "Bertram Stenbæk Bro",
+       "club": "Hørsholm",
+       "us": true
+      }
+     ],
+     "b": [
+      {
+       "id": "365722",
+       "name": "August Due Hansen",
+       "club": "Melby",
+       "us": false
+      }
+     ],
+     "result": "",
+     "win": "",
+     "cls": "U11 D"
+    },
+    {
+     "ev": "Herresingle",
+     "round": "Pulje 1",
+     "no": "",
+     "time": "2026-12-12T13:00",
+     "when": "lø 12-12-2026 13:00",
+     "a": [
+      {
+       "id": "367858",
+       "name": "Bertram Schødt Pedersen",
+       "club": "Lundtofte",
+       "us": false,
+       "seed": "1"
+      }
+     ],
+     "b": [
+      {
+       "id": "365636",
+       "name": "Bertram Stenbæk Bro",
+       "club": "Hørsholm",
+       "us": true
+      }
+     ],
+     "result": "",
+     "win": "",
+     "cls": "U11 D"
+    },
+    {
+     "ev": "Herresingle",
+     "round": "Pulje 2",
+     "no": "",
+     "time": "2026-12-12T10:40",
+     "when": "lø 12-12-2026 10:40",
+     "a": [
+      {
+       "id": "365165",
+       "name": "Laurits Ruud Sørensen",
+       "club": "Melby",
+       "us": false
+      }
+     ],
+     "b": [
+      {
+       "id": "366570",
+       "name": "Malthe Hommel",
+       "club": "Hørsholm",
+       "us": true
+      }
+     ],
+     "result": "",
+     "win": "",
+     "cls": "U11 D"
+    },
+    {
+     "ev": "Herresingle",
+     "round": "Pulje 2",
+     "no": "",
+     "time": "2026-12-12T12:00",
+     "when": "lø 12-12-2026 12:00",
+     "a": [
+      {
+       "id": "366570",
+       "name": "Malthe Hommel",
+       "club": "Hørsholm",
+       "us": true
+      }
+     ],
+     "b": [
+      {
+       "id": "365963",
+       "name": "Alexander sohang larsen",
+       "club": "Værløse",
+       "us": false
+      }
+     ],
+     "result": "",
+     "win": "",
+     "cls": "U11 D"
+    },
+    {
+     "ev": "Herresingle",
+     "round": "Pulje 2",
+     "no": "",
+     "time": "2026-12-12T13:00",
+     "when": "lø 12-12-2026 13:00",
+     "a": [
+      {
+       "id": "368374",
+       "name": "Villum Elletoft Aaen",
+       "club": "Lundtofte",
+       "us": false,
+       "seed": "2"
+      }
+     ],
+     "b": [
+      {
+       "id": "366570",
+       "name": "Malthe Hommel",
+       "club": "Hørsholm",
+       "us": true
+      }
+     ],
+     "result": "",
+     "win": "",
+     "cls": "U11 D"
+    }
+   ],
    "regs": [
     {
      "ev": "Herresingle",
