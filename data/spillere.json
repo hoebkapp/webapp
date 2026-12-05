@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T19:45:23+00:00",
+ "updated": "2026-12-05T20:25:17+00:00",
  "season": "2026",
  "clubRanking": [
   {
@@ -529,9 +529,9 @@
    "id": "360548",
    "name": "MUHAMMAD MOHSIN Ali KHAN",
    "teams": [
+    "4 Spillere",
     "MOT 4 spillere Mester",
-    "MOT 4+4 Elite/Mester",
-    "4 Spillere"
+    "MOT 4+4 Elite/Mester"
    ],
    "played": 23,
    "won": 16,
@@ -1326,8 +1326,8 @@
    "id": "330569",
    "name": "Anders Johannessen",
    "teams": [
-    "MOT 4+4 Elite/Mester",
-    "4 Spillere"
+    "4 Spillere",
+    "MOT 4+4 Elite/Mester"
    ],
    "played": 8,
    "won": 1,
@@ -1370,8 +1370,8 @@
    "id": "277780",
    "name": "Mathilde Peetz",
    "teams": [
-    "MOT 4+4 Elite/Mester",
-    "4 Spillere"
+    "4 Spillere",
+    "MOT 4+4 Elite/Mester"
    ],
    "played": 16,
    "won": 1,
@@ -4007,8 +4007,8 @@
    "id": "330569",
    "name": "Anders Johannessen",
    "teams": [
-    "MOT 4+4 Elite/Mester",
-    "4 Spillere"
+    "4 Spillere",
+    "MOT 4+4 Elite/Mester"
    ],
    "adult": true,
    "games": [
@@ -24378,9 +24378,9 @@
    "id": "360548",
    "name": "MUHAMMAD MOHSIN Ali KHAN",
    "teams": [
+    "4 Spillere",
     "MOT 4 spillere Mester",
-    "MOT 4+4 Elite/Mester",
-    "4 Spillere"
+    "MOT 4+4 Elite/Mester"
    ],
    "adult": true,
    "games": [
@@ -29513,8 +29513,8 @@
    "id": "277780",
    "name": "Mathilde Peetz",
    "teams": [
-    "MOT 4+4 Elite/Mester",
-    "4 Spillere"
+    "4 Spillere",
+    "MOT 4+4 Elite/Mester"
    ],
    "adult": true,
    "games": [
