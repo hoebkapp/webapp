@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T19:15:32+00:00",
+ "updated": "2026-12-06T19:45:35+00:00",
  "season": "2026",
  "clubRanking": [
   {
@@ -107,11 +107,11 @@
    "teams": [
     "U15 A"
    ],
-   "played": 7,
-   "won": 7,
+   "played": 9,
+   "won": 9,
    "winPct": 100,
-   "pointsFor": 225,
-   "avgPoints": 32.1,
+   "pointsFor": 298,
+   "avgPoints": 33.1,
    "avgDiff": 11.7
   },
   {
@@ -328,6 +328,20 @@
   },
   {
    "rank": 24,
+   "id": "334106",
+   "name": "Malthe Larsen",
+   "teams": [
+    "U15 A"
+   ],
+   "played": 9,
+   "won": 8,
+   "winPct": 89,
+   "pointsFor": 279,
+   "avgPoints": 31.0,
+   "avgDiff": 8.3
+  },
+  {
+   "rank": 25,
    "id": "38545",
    "name": "Shankar Ralhan",
    "teams": [
@@ -341,7 +355,35 @@
    "avgDiff": 8.4
   },
   {
-   "rank": 25,
+   "rank": 26,
+   "id": "324944",
+   "name": "August Drescher",
+   "teams": [
+    "U15 A"
+   ],
+   "played": 8,
+   "won": 7,
+   "winPct": 88,
+   "pointsFor": 230,
+   "avgPoints": 28.8,
+   "avgDiff": 10.4
+  },
+  {
+   "rank": 27,
+   "id": "320930",
+   "name": "Julius Tolsøe",
+   "teams": [
+    "U15 A"
+   ],
+   "played": 8,
+   "won": 7,
+   "winPct": 88,
+   "pointsFor": 230,
+   "avgPoints": 28.8,
+   "avgDiff": 10.0
+  },
+  {
+   "rank": 28,
    "id": "9643",
    "name": "Kim Eriksen",
    "teams": [
@@ -356,21 +398,7 @@
    "avgDiff": 7.0
   },
   {
-   "rank": 26,
-   "id": "334106",
-   "name": "Malthe Larsen",
-   "teams": [
-    "U15 A"
-   ],
-   "played": 7,
-   "won": 6,
-   "winPct": 86,
-   "pointsFor": 219,
-   "avgPoints": 31.3,
-   "avgDiff": 7.3
-  },
-  {
-   "rank": 27,
+   "rank": 29,
    "id": "362880",
    "name": "Jonas Gaudesen",
    "teams": [
@@ -382,34 +410,6 @@
    "pointsFor": 164,
    "avgPoints": 32.8,
    "avgDiff": 8.2
-  },
-  {
-   "rank": 28,
-   "id": "320930",
-   "name": "Julius Tolsøe",
-   "teams": [
-    "U15 A"
-   ],
-   "played": 6,
-   "won": 5,
-   "winPct": 83,
-   "pointsFor": 169,
-   "avgPoints": 28.2,
-   "avgDiff": 10.3
-  },
-  {
-   "rank": 29,
-   "id": "324944",
-   "name": "August Drescher",
-   "teams": [
-    "U15 A"
-   ],
-   "played": 6,
-   "won": 5,
-   "winPct": 83,
-   "pointsFor": 169,
-   "avgPoints": 28.2,
-   "avgDiff": 10.0
   },
   {
    "rank": 30,
@@ -725,20 +725,6 @@
   },
   {
    "rank": 52,
-   "id": "326116",
-   "name": "Christopher Johannessen",
-   "teams": [
-    "U15 A"
-   ],
-   "played": 5,
-   "won": 3,
-   "winPct": 60,
-   "pointsFor": 131,
-   "avgPoints": 26.2,
-   "avgDiff": 1.6
-  },
-  {
-   "rank": 53,
    "id": "9877",
    "name": "Thomas Steffensen",
    "teams": [
@@ -752,7 +738,7 @@
    "avgDiff": 3.4
   },
   {
-   "rank": 54,
+   "rank": 53,
    "id": "350815",
    "name": "Cornelius Engen Peetz",
    "teams": [
@@ -767,7 +753,7 @@
    "avgDiff": -2.2
   },
   {
-   "rank": 55,
+   "rank": 54,
    "id": "12813",
    "name": "Anders Vedsted Nørrelund",
    "teams": [
@@ -781,7 +767,7 @@
    "avgDiff": 1.8
   },
   {
-   "rank": 56,
+   "rank": 55,
    "id": "13374",
    "name": "Signe Baldvinsson",
    "teams": [
@@ -793,6 +779,20 @@
    "pointsFor": 299,
    "avgPoints": 27.2,
    "avgDiff": 1.9
+  },
+  {
+   "rank": 56,
+   "id": "326116",
+   "name": "Christopher Johannessen",
+   "teams": [
+    "U15 A"
+   ],
+   "played": 7,
+   "won": 4,
+   "winPct": 57,
+   "pointsFor": 188,
+   "avgPoints": 26.9,
+   "avgDiff": 2.3
   },
   {
    "rank": 57,
@@ -988,12 +988,12 @@
     "U15 B",
     "U15 A"
    ],
-   "played": 9,
-   "won": 4,
-   "winPct": 44,
-   "pointsFor": 155,
-   "avgPoints": 31.0,
-   "avgDiff": 7.4
+   "played": 11,
+   "won": 5,
+   "winPct": 45,
+   "pointsFor": 218,
+   "avgPoints": 31.1,
+   "avgDiff": 5.7
   },
   {
    "rank": 71,
@@ -1921,6 +1921,61 @@
    "adult": false,
    "games": [
     {
+     "date": "2026-12-06",
+     "team": "U15 A",
+     "teamName": "Hørsholm 1",
+     "opponentTeam": "Køge 1",
+     "matchID": "516375",
+     "discipline": "3. D",
+     "partner": [
+      "Christopher Johannessen"
+     ],
+     "opponents": [
+      "Oscar Lin",
+      "Nicola Abé Andersen"
+     ],
+     "sets": [
+      [
+       15,
+       12
+      ],
+      [
+       15,
+       6
+      ]
+     ],
+     "won": true,
+     "walkover": ""
+    },
+    {
+     "date": "2026-12-06",
+     "team": "U15 A",
+     "teamName": "Hørsholm 1",
+     "opponentTeam": "Køge 1",
+     "matchID": "516375",
+     "discipline": "1. S",
+     "partner": [],
+     "opponents": [
+      "Maja Filippa Palada Poulsen"
+     ],
+     "sets": [
+      [
+       15,
+       10
+      ],
+      [
+       13,
+       15
+      ],
+      [
+       15,
+       7
+      ]
+     ],
+     "won": true,
+     "walkover": ""
+    },
+    {
      "date": "2026-11-15",
      "team": "U15 A",
      "teamName": "Hørsholm 1",
@@ -2108,24 +2163,24 @@
      "walkover": ""
     }
    ],
-   "played": 7,
-   "won": 7,
+   "played": 9,
+   "won": 9,
    "lost": 0,
    "winPct": 100,
-   "pointsFor": 225,
-   "pointsAgainst": 143,
-   "avgPoints": 32.1,
+   "pointsFor": 298,
+   "pointsAgainst": 193,
+   "avgPoints": 33.1,
    "avgDiff": 11.7,
-   "setsWon": 14,
-   "setsLost": 1,
+   "setsWon": 18,
+   "setsLost": 2,
    "byDiscipline": {
     "D": {
-     "played": 5,
-     "won": 5
+     "played": 6,
+     "won": 6
     },
     "S": {
-     "played": 2,
-     "won": 2
+     "played": 3,
+     "won": 3
     }
    },
    "clubMember": true,
@@ -6303,6 +6358,60 @@
    "adult": false,
    "games": [
     {
+     "date": "2026-12-06",
+     "team": "U15 A",
+     "teamName": "Hørsholm 1",
+     "opponentTeam": "Køge 1",
+     "matchID": "516375",
+     "discipline": "1. D",
+     "partner": [
+      "Malthe Larsen"
+     ],
+     "opponents": [
+      "Maja Filippa Palada Poulsen",
+      "Nicola Abé Andersen"
+     ],
+     "sets": [
+      [
+       15,
+       11
+      ],
+      [
+       15,
+       4
+      ]
+     ],
+     "won": true,
+     "walkover": ""
+    },
+    {
+     "date": "2026-12-06",
+     "team": "U15 A",
+     "teamName": "Hørsholm 1",
+     "opponentTeam": "Køge 1",
+     "matchID": "516375",
+     "discipline": "2. D",
+     "partner": [
+      "Julius Tolsøe"
+     ],
+     "opponents": [
+      "Maja Filippa Palada Poulsen",
+      "Alfred Mejer"
+     ],
+     "sets": [
+      [
+       16,
+       14
+      ],
+      [
+       15,
+       9
+      ]
+     ],
+     "won": true,
+     "walkover": ""
+    },
+    {
      "date": "2026-11-15",
      "team": "U15 A",
      "teamName": "Hørsholm 1",
@@ -6459,20 +6568,20 @@
      "walkover": ""
     }
    ],
-   "played": 6,
-   "won": 5,
+   "played": 8,
+   "won": 7,
    "lost": 1,
-   "winPct": 83,
-   "pointsFor": 169,
-   "pointsAgainst": 109,
-   "avgPoints": 28.2,
-   "avgDiff": 10.0,
-   "setsWon": 10,
+   "winPct": 88,
+   "pointsFor": 230,
+   "pointsAgainst": 147,
+   "avgPoints": 28.8,
+   "avgDiff": 10.4,
+   "setsWon": 14,
    "setsLost": 2,
    "byDiscipline": {
     "D": {
-     "played": 4,
-     "won": 3
+     "played": 6,
+     "won": 5
     },
     "S": {
      "played": 2,
@@ -7356,6 +7465,61 @@
      "walkover": "F"
     },
     {
+     "date": "2026-12-06",
+     "team": "U15 A",
+     "teamName": "Hørsholm 1",
+     "opponentTeam": "Køge 1",
+     "matchID": "516375",
+     "discipline": "4. D",
+     "partner": [
+      "Christopher Johannessen"
+     ],
+     "opponents": [
+      "Alfred Mejer",
+      "Oscar Lin"
+     ],
+     "sets": [
+      [
+       14,
+       16
+      ],
+      [
+       13,
+       15
+      ]
+     ],
+     "won": false,
+     "walkover": ""
+    },
+    {
+     "date": "2026-12-06",
+     "team": "U15 A",
+     "teamName": "Hørsholm 1",
+     "opponentTeam": "Køge 1",
+     "matchID": "516375",
+     "discipline": "3. S",
+     "partner": [],
+     "opponents": [
+      "Oscar Lin"
+     ],
+     "sets": [
+      [
+       6,
+       15
+      ],
+      [
+       15,
+       5
+      ],
+      [
+       15,
+       9
+      ]
+     ],
+     "won": true,
+     "walkover": ""
+    },
+    {
      "date": "2026-11-15",
      "team": "U15 A",
      "teamName": "Hørsholm 1",
@@ -7486,24 +7650,24 @@
      "walkover": ""
     }
    ],
-   "played": 9,
-   "won": 4,
-   "lost": 5,
-   "winPct": 44,
-   "pointsFor": 155,
-   "pointsAgainst": 118,
-   "avgPoints": 31.0,
-   "avgDiff": 7.4,
-   "setsWon": 9,
-   "setsLost": 2,
+   "played": 11,
+   "won": 5,
+   "lost": 6,
+   "winPct": 45,
+   "pointsFor": 218,
+   "pointsAgainst": 178,
+   "avgPoints": 31.1,
+   "avgDiff": 5.7,
+   "setsWon": 11,
+   "setsLost": 5,
    "byDiscipline": {
     "D": {
-     "played": 5,
+     "played": 6,
      "won": 2
     },
     "S": {
-     "played": 4,
-     "won": 2
+     "played": 5,
+     "won": 3
     }
    },
    "clubMember": true,
@@ -11834,6 +11998,60 @@
    "adult": false,
    "games": [
     {
+     "date": "2026-12-06",
+     "team": "U15 A",
+     "teamName": "Hørsholm 1",
+     "opponentTeam": "Køge 1",
+     "matchID": "516375",
+     "discipline": "4. D",
+     "partner": [
+      "Birk Lund Dujardin"
+     ],
+     "opponents": [
+      "Alfred Mejer",
+      "Oscar Lin"
+     ],
+     "sets": [
+      [
+       14,
+       16
+      ],
+      [
+       13,
+       15
+      ]
+     ],
+     "won": false,
+     "walkover": ""
+    },
+    {
+     "date": "2026-12-06",
+     "team": "U15 A",
+     "teamName": "Hørsholm 1",
+     "opponentTeam": "Køge 1",
+     "matchID": "516375",
+     "discipline": "3. D",
+     "partner": [
+      "Aksel Schroller Broerson"
+     ],
+     "opponents": [
+      "Oscar Lin",
+      "Nicola Abé Andersen"
+     ],
+     "sets": [
+      [
+       15,
+       12
+      ],
+      [
+       15,
+       6
+      ]
+     ],
+     "won": true,
+     "walkover": ""
+    },
+    {
      "date": "2026-11-15",
      "team": "U15 A",
      "teamName": "Hørsholm 1",
@@ -11963,20 +12181,20 @@
      "walkover": ""
     }
    ],
-   "played": 5,
-   "won": 3,
-   "lost": 2,
-   "winPct": 60,
-   "pointsFor": 131,
-   "pointsAgainst": 123,
-   "avgPoints": 26.2,
-   "avgDiff": 1.6,
-   "setsWon": 6,
-   "setsLost": 4,
+   "played": 7,
+   "won": 4,
+   "lost": 3,
+   "winPct": 57,
+   "pointsFor": 188,
+   "pointsAgainst": 172,
+   "avgPoints": 26.9,
+   "avgDiff": 2.3,
+   "setsWon": 8,
+   "setsLost": 6,
    "byDiscipline": {
     "D": {
-     "played": 3,
-     "won": 2
+     "played": 5,
+     "won": 3
     },
     "S": {
      "played": 2,
@@ -22112,6 +22330,57 @@
    "adult": false,
    "games": [
     {
+     "date": "2026-12-06",
+     "team": "U15 A",
+     "teamName": "Hørsholm 1",
+     "opponentTeam": "Køge 1",
+     "matchID": "516375",
+     "discipline": "2. D",
+     "partner": [
+      "August Drescher"
+     ],
+     "opponents": [
+      "Maja Filippa Palada Poulsen",
+      "Alfred Mejer"
+     ],
+     "sets": [
+      [
+       16,
+       14
+      ],
+      [
+       15,
+       9
+      ]
+     ],
+     "won": true,
+     "walkover": ""
+    },
+    {
+     "date": "2026-12-06",
+     "team": "U15 A",
+     "teamName": "Hørsholm 1",
+     "opponentTeam": "Køge 1",
+     "matchID": "516375",
+     "discipline": "4. S",
+     "partner": [],
+     "opponents": [
+      "Nicola Abé Andersen"
+     ],
+     "sets": [
+      [
+       15,
+       9
+      ],
+      [
+       15,
+       11
+      ]
+     ],
+     "won": true,
+     "walkover": ""
+    },
+    {
      "date": "2026-11-15",
      "team": "U15 A",
      "teamName": "Hørsholm 1",
@@ -22271,24 +22540,24 @@
      "walkover": ""
     }
    ],
-   "played": 6,
-   "won": 5,
+   "played": 8,
+   "won": 7,
    "lost": 1,
-   "winPct": 83,
-   "pointsFor": 169,
-   "pointsAgainst": 107,
-   "avgPoints": 28.2,
-   "avgDiff": 10.3,
-   "setsWon": 10,
+   "winPct": 88,
+   "pointsFor": 230,
+   "pointsAgainst": 150,
+   "avgPoints": 28.8,
+   "avgDiff": 10.0,
+   "setsWon": 14,
    "setsLost": 2,
    "byDiscipline": {
     "D": {
-     "played": 5,
-     "won": 4
+     "played": 6,
+     "won": 5
     },
     "S": {
-     "played": 1,
-     "won": 1
+     "played": 2,
+     "won": 2
     }
    },
    "clubMember": true,
@@ -26611,6 +26880,57 @@
    "adult": false,
    "games": [
     {
+     "date": "2026-12-06",
+     "team": "U15 A",
+     "teamName": "Hørsholm 1",
+     "opponentTeam": "Køge 1",
+     "matchID": "516375",
+     "discipline": "1. D",
+     "partner": [
+      "August Drescher"
+     ],
+     "opponents": [
+      "Maja Filippa Palada Poulsen",
+      "Nicola Abé Andersen"
+     ],
+     "sets": [
+      [
+       15,
+       11
+      ],
+      [
+       15,
+       4
+      ]
+     ],
+     "won": true,
+     "walkover": ""
+    },
+    {
+     "date": "2026-12-06",
+     "team": "U15 A",
+     "teamName": "Hørsholm 1",
+     "opponentTeam": "Køge 1",
+     "matchID": "516375",
+     "discipline": "2. S",
+     "partner": [],
+     "opponents": [
+      "Alfred Mejer"
+     ],
+     "sets": [
+      [
+       15,
+       10
+      ],
+      [
+       15,
+       11
+      ]
+     ],
+     "won": true,
+     "walkover": ""
+    },
+    {
      "date": "2026-11-15",
      "team": "U15 A",
      "teamName": "Hørsholm 1",
@@ -26798,24 +27118,24 @@
      "walkover": ""
     }
    ],
-   "played": 7,
-   "won": 6,
+   "played": 9,
+   "won": 8,
    "lost": 1,
-   "winPct": 86,
-   "pointsFor": 219,
-   "pointsAgainst": 168,
-   "avgPoints": 31.3,
-   "avgDiff": 7.3,
-   "setsWon": 12,
+   "winPct": 89,
+   "pointsFor": 279,
+   "pointsAgainst": 204,
+   "avgPoints": 31.0,
+   "avgDiff": 8.3,
+   "setsWon": 16,
    "setsLost": 3,
    "byDiscipline": {
     "D": {
-     "played": 5,
-     "won": 4
+     "played": 6,
+     "won": 5
     },
     "S": {
-     "played": 2,
-     "won": 2
+     "played": 3,
+     "won": 3
     }
    },
    "clubMember": true,

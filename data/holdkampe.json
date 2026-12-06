@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T19:15:32+00:00",
+  "updated": "2026-12-06T19:45:35+00:00",
   "season": "2026",
   "clubID": "1151",
   "source": "badmintonplayer.dk",
@@ -16784,7 +16784,7 @@
       "name": "Hørsholm 1",
       "pulje": "U15 A, 7200 (4 spillere) Pulje 1",
       "label": "U15 A",
-      "position": "4",
+      "position": "2",
       "standing": [
         {
           "pos": "1",
@@ -16799,6 +16799,17 @@
         },
         {
           "pos": "2",
+          "team": "Hørsholm 1",
+          "teamID": "124884",
+          "isUs": true,
+          "played": "4",
+          "won": "4",
+          "score": "27-5",
+          "sets": "55-14",
+          "points": "15"
+        },
+        {
+          "pos": "3",
           "team": "KBK Kbh. 2",
           "teamID": "124586",
           "isUs": false,
@@ -16809,7 +16820,7 @@
           "points": "13"
         },
         {
-          "pos": "3",
+          "pos": "4",
           "team": "VBC/FKIF 1",
           "teamID": "124887",
           "isUs": false,
@@ -16818,17 +16829,6 @@
           "score": "21-11",
           "sets": "47-28",
           "points": "12"
-        },
-        {
-          "pos": "4",
-          "team": "Hørsholm 1",
-          "teamID": "124884",
-          "isUs": true,
-          "played": "3",
-          "won": "3",
-          "score": "20-4",
-          "sets": "41-10",
-          "points": "11"
         },
         {
           "pos": "5",
@@ -16890,10 +16890,10 @@
           "team": "Køge 1",
           "teamID": "124588",
           "isUs": false,
-          "played": "2",
+          "played": "3",
           "won": "0",
-          "score": "4-12",
-          "sets": "10-25",
+          "score": "5-19",
+          "sets": "14-39",
           "points": "1"
         },
         {
@@ -17769,14 +17769,271 @@
           "opponent": "Køge 1",
           "organiser": "Køge",
           "venue": "Køge Nord Sports Center",
-          "result": null,
-          "points": null,
-          "outcome": null,
+          "result": "7-1",
+          "points": "4-0",
+          "outcome": "V",
           "walkover": "",
-          "played": false,
+          "played": true,
           "matchID": "516375",
           "url": "https://badmintonplayer.dk/DBF/HoldTurnering/Stilling/#5,2026,19106,5,8,,516375,1151,",
-          "games": [],
+          "games": [
+            {
+              "discipline": "1. D",
+              "home": [
+                {
+                  "id": "334106",
+                  "name": "Malthe Larsen"
+                },
+                {
+                  "id": "324944",
+                  "name": "August Drescher"
+                }
+              ],
+              "away": [
+                {
+                  "id": "332575",
+                  "name": "Maja Filippa Palada Poulsen"
+                },
+                {
+                  "id": "332445",
+                  "name": "Nicola Abé Andersen"
+                }
+              ],
+              "sets": [
+                [
+                  15,
+                  11
+                ],
+                [
+                  15,
+                  4
+                ]
+              ],
+              "winner": "home",
+              "walkover": ""
+            },
+            {
+              "discipline": "4. D",
+              "home": [
+                {
+                  "id": "326116",
+                  "name": "Christopher Johannessen"
+                },
+                {
+                  "id": "352483",
+                  "name": "Birk Lund Dujardin"
+                }
+              ],
+              "away": [
+                {
+                  "id": "355140",
+                  "name": "Alfred Mejer"
+                },
+                {
+                  "id": "326751",
+                  "name": "Oscar Lin"
+                }
+              ],
+              "sets": [
+                [
+                  14,
+                  16
+                ],
+                [
+                  13,
+                  15
+                ]
+              ],
+              "winner": "away",
+              "walkover": ""
+            },
+            {
+              "discipline": "2. D",
+              "home": [
+                {
+                  "id": "320930",
+                  "name": "Julius Tolsøe"
+                },
+                {
+                  "id": "324944",
+                  "name": "August Drescher"
+                }
+              ],
+              "away": [
+                {
+                  "id": "332575",
+                  "name": "Maja Filippa Palada Poulsen"
+                },
+                {
+                  "id": "355140",
+                  "name": "Alfred Mejer"
+                }
+              ],
+              "sets": [
+                [
+                  16,
+                  14
+                ],
+                [
+                  15,
+                  9
+                ]
+              ],
+              "winner": "home",
+              "walkover": ""
+            },
+            {
+              "discipline": "3. D",
+              "home": [
+                {
+                  "id": "324936",
+                  "name": "Aksel Schroller Broerson"
+                },
+                {
+                  "id": "326116",
+                  "name": "Christopher Johannessen"
+                }
+              ],
+              "away": [
+                {
+                  "id": "326751",
+                  "name": "Oscar Lin"
+                },
+                {
+                  "id": "332445",
+                  "name": "Nicola Abé Andersen"
+                }
+              ],
+              "sets": [
+                [
+                  15,
+                  12
+                ],
+                [
+                  15,
+                  6
+                ]
+              ],
+              "winner": "home",
+              "walkover": ""
+            },
+            {
+              "discipline": "1. S",
+              "home": [
+                {
+                  "id": "324936",
+                  "name": "Aksel Schroller Broerson"
+                }
+              ],
+              "away": [
+                {
+                  "id": "332575",
+                  "name": "Maja Filippa Palada Poulsen"
+                }
+              ],
+              "sets": [
+                [
+                  15,
+                  10
+                ],
+                [
+                  13,
+                  15
+                ],
+                [
+                  15,
+                  7
+                ]
+              ],
+              "winner": "home",
+              "walkover": ""
+            },
+            {
+              "discipline": "2. S",
+              "home": [
+                {
+                  "id": "334106",
+                  "name": "Malthe Larsen"
+                }
+              ],
+              "away": [
+                {
+                  "id": "355140",
+                  "name": "Alfred Mejer"
+                }
+              ],
+              "sets": [
+                [
+                  15,
+                  10
+                ],
+                [
+                  15,
+                  11
+                ]
+              ],
+              "winner": "home",
+              "walkover": ""
+            },
+            {
+              "discipline": "3. S",
+              "home": [
+                {
+                  "id": "352483",
+                  "name": "Birk Lund Dujardin"
+                }
+              ],
+              "away": [
+                {
+                  "id": "326751",
+                  "name": "Oscar Lin"
+                }
+              ],
+              "sets": [
+                [
+                  6,
+                  15
+                ],
+                [
+                  15,
+                  5
+                ],
+                [
+                  15,
+                  9
+                ]
+              ],
+              "winner": "home",
+              "walkover": ""
+            },
+            {
+              "discipline": "4. S",
+              "home": [
+                {
+                  "id": "320930",
+                  "name": "Julius Tolsøe"
+                }
+              ],
+              "away": [
+                {
+                  "id": "332445",
+                  "name": "Nicola Abé Andersen"
+                }
+              ],
+              "sets": [
+                [
+                  15,
+                  9
+                ],
+                [
+                  15,
+                  11
+                ]
+              ],
+              "winner": "home",
+              "walkover": ""
+            }
+          ],
           "travel": {
             "min": 51,
             "km": 63,
@@ -17947,8 +18204,8 @@
         {
           "id": "324936",
           "name": "Aksel Schroller Broerson",
-          "games": 7,
-          "won": 7,
+          "games": 9,
+          "won": 9,
           "disciplines": [
             "D",
             "S"
@@ -17958,8 +18215,8 @@
         {
           "id": "334106",
           "name": "Malthe Larsen",
-          "games": 7,
-          "won": 6,
+          "games": 9,
+          "won": 8,
           "disciplines": [
             "D",
             "S"
@@ -17969,8 +18226,8 @@
         {
           "id": "324944",
           "name": "August Drescher",
-          "games": 6,
-          "won": 5,
+          "games": 8,
+          "won": 7,
           "disciplines": [
             "D",
             "S"
@@ -17980,8 +18237,8 @@
         {
           "id": "320930",
           "name": "Julius Tolsøe",
-          "games": 6,
-          "won": 5,
+          "games": 8,
+          "won": 7,
           "disciplines": [
             "D",
             "S"
@@ -17991,8 +18248,8 @@
         {
           "id": "352483",
           "name": "Birk Lund Dujardin",
-          "games": 5,
-          "won": 4,
+          "games": 7,
+          "won": 5,
           "disciplines": [
             "D",
             "S"
@@ -18002,8 +18259,8 @@
         {
           "id": "326116",
           "name": "Christopher Johannessen",
-          "games": 5,
-          "won": 3,
+          "games": 7,
+          "won": 4,
           "disciplines": [
             "D",
             "S"

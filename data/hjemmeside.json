@@ -1,20 +1,9 @@
 {
- "updated": "2026-12-06T18:15:43+00:00",
+ "updated": "2026-12-06T19:45:35+00:00",
  "season": "2026",
  "app": "https://app.hoebk.dk/",
  "teams": 15,
  "upcoming": [
-  {
-   "team": "U15 A",
-   "club": "Hørsholm 1",
-   "date": "2026-12-06",
-   "time": "13:45",
-   "opponent": "Køge 1",
-   "home": false,
-   "listedHome": true,
-   "venue": "Køge Nord Sports Center",
-   "url": "https://badmintonplayer.dk/DBF/HoldTurnering/Stilling/#5,2026,19106,5,8,,516375,1151,"
-  },
   {
    "team": "U15 A",
    "club": "Hørsholm 1",
@@ -91,6 +80,17 @@
    "listedHome": false,
    "venue": "Nordkysthallen",
    "url": "https://badmintonplayer.dk/DBF/HoldTurnering/Stilling/#5,2026,19068,9,10,,513118,1151,"
+  },
+  {
+   "team": "Danmarksserien",
+   "club": "Hørsholm",
+   "date": "2027-01-16",
+   "time": "15:30",
+   "opponent": "Vanløse",
+   "home": true,
+   "listedHome": true,
+   "venue": "Hørsholm Badminton Hal 1-7",
+   "url": "https://badmintonplayer.dk/DBF/HoldTurnering/Stilling/#5,2026,18858,1,1,,507832,1151,"
   }
  ],
  "results": [
@@ -107,6 +107,20 @@
    "result": "6-0",
    "outcome": "V",
    "walkover": "Afb."
+  },
+  {
+   "team": "U15 A",
+   "club": "Hørsholm 1",
+   "date": "2026-12-06",
+   "time": "13:45",
+   "opponent": "Køge 1",
+   "home": false,
+   "listedHome": true,
+   "venue": "Køge Nord Sports Center",
+   "url": "https://badmintonplayer.dk/DBF/HoldTurnering/Stilling/#5,2026,19106,5,8,,516375,1151,",
+   "result": "7-1",
+   "outcome": "V",
+   "walkover": ""
   },
   {
    "team": "U15 B",
@@ -190,20 +204,6 @@
    "url": "https://badmintonplayer.dk/DBF/HoldTurnering/Stilling/#5,2026,18960,16,19,,510413,1151,",
    "result": "1-5",
    "outcome": "V",
-   "walkover": ""
-  },
-  {
-   "team": "MOT 4+4 Elite/Mester",
-   "club": "Hørsholm 2",
-   "date": "2026-11-29",
-   "time": "10:00",
-   "opponent": "Stenløse 1",
-   "home": true,
-   "listedHome": true,
-   "venue": "Hørsholm Badminton Hal 1-4",
-   "url": "https://badmintonplayer.dk/DBF/HoldTurnering/Stilling/#5,2026,18971,16,19,,510463,1151,",
-   "result": "1-11",
-   "outcome": "T",
    "walkover": ""
   }
  ]
