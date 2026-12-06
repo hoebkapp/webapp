@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T05:22:30+00:00",
+ "updated": "2026-12-06T11:15:37+00:00",
  "season": "2026",
  "app": "https://app.hoebk.dk/",
  "teams": 15,
@@ -25,17 +25,6 @@
    "listedHome": false,
    "venue": "Frederikssundhallen",
    "url": "https://badmintonplayer.dk/DBF/HoldTurnering/Stilling/#5,2026,19102,5,10,,514341,1151,"
-  },
-  {
-   "team": "U15 B",
-   "club": "Hørsholm 2",
-   "date": "2026-12-06",
-   "time": "12:00",
-   "opponent": "Frederikssund 1",
-   "home": false,
-   "listedHome": true,
-   "venue": "Frederikssundhallen",
-   "url": "https://badmintonplayer.dk/DBF/HoldTurnering/Stilling/#5,2026,19102,5,10,,514342,1151,"
   },
   {
    "team": "U15 A",
@@ -91,9 +80,34 @@
    "listedHome": true,
    "venue": "Værløsehallerne 8-10",
    "url": "https://badmintonplayer.dk/DBF/HoldTurnering/Stilling/#5,2026,18975,4,8,,513157,1151,"
+  },
+  {
+   "team": "U15 A",
+   "club": "Hørsholm 1",
+   "date": "2027-01-16",
+   "time": "12:00",
+   "opponent": "BC37/IBB 1",
+   "home": true,
+   "listedHome": false,
+   "venue": "Hørsholm Badminton Hal 1-4",
+   "url": "https://badmintonplayer.dk/DBF/HoldTurnering/Stilling/#5,2026,19106,5,8,,516384,1151,"
   }
  ],
  "results": [
+  {
+   "team": "U15 B",
+   "club": "Hørsholm 2",
+   "date": "2026-12-06",
+   "time": "12:00",
+   "opponent": "Frederikssund 1",
+   "home": false,
+   "listedHome": true,
+   "venue": "Frederikssundhallen",
+   "url": "https://badmintonplayer.dk/DBF/HoldTurnering/Stilling/#5,2026,19102,5,10,,514342,1151,",
+   "result": "0-8",
+   "outcome": "T",
+   "walkover": "Afb."
+  },
   {
    "team": "Danmarksserien",
    "club": "Hørsholm",
@@ -190,20 +204,6 @@
    "url": "https://badmintonplayer.dk/DBF/HoldTurnering/Stilling/#5,2026,19102,5,10,,514332,1151,",
    "result": "4-4",
    "outcome": "U",
-   "walkover": ""
-  },
-  {
-   "team": "U13 A",
-   "club": "Hørsholm 1",
-   "date": "2026-11-15",
-   "time": "11:30",
-   "opponent": "BC37 Amager 1",
-   "home": false,
-   "listedHome": false,
-   "venue": "Værløsehallerne 5-7",
-   "url": "https://badmintonplayer.dk/DBF/HoldTurnering/Stilling/#5,2026,18975,4,8,,510586,1151,",
-   "result": "2-6",
-   "outcome": "V",
    "walkover": ""
   }
  ]

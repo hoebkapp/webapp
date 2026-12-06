@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T10:56:00+00:00",
+  "updated": "2026-12-06T11:15:37+00:00",
   "season": "2026",
   "clubID": "1151",
   "source": "badmintonplayer.dk",
@@ -14699,11 +14699,11 @@
           "team": "Frederikssund 1",
           "teamID": "124564",
           "isUs": false,
-          "played": "5",
-          "won": "4",
-          "score": "32-8",
-          "sets": "66-23",
-          "points": "17"
+          "played": "6",
+          "won": "5",
+          "score": "40-8",
+          "sets": "82-23",
+          "points": "21"
         },
         {
           "pos": "2",
@@ -14754,10 +14754,10 @@
           "team": "Hørsholm 2",
           "teamID": "124566",
           "isUs": true,
-          "played": "4",
+          "played": "5",
           "won": "1",
-          "score": "12-20",
-          "sets": "34-45",
+          "score": "12-28",
+          "sets": "34-61",
           "points": "6"
         },
         {
@@ -15982,14 +15982,144 @@
           "opponent": "Frederikssund 1",
           "organiser": "Frederikssund",
           "venue": "Frederikssundhallen",
-          "result": null,
-          "points": null,
-          "outcome": null,
-          "walkover": "",
-          "played": false,
+          "result": "0-8",
+          "points": "0-4",
+          "outcome": "T",
+          "walkover": "Afb.",
+          "played": true,
           "matchID": "514342",
           "url": "https://badmintonplayer.dk/DBF/HoldTurnering/Stilling/#5,2026,19102,5,10,,514342,1151,",
-          "games": [],
+          "games": [
+            {
+              "discipline": "1. D",
+              "home": [
+                {
+                  "id": "335593",
+                  "name": "Oliver Vedsted Nørrelund"
+                },
+                {
+                  "id": "352483",
+                  "name": "Birk Lund Dujardin"
+                }
+              ],
+              "away": [
+                {
+                  "id": "341804",
+                  "name": "Oliver Graae Birkmann"
+                },
+                {
+                  "id": "354720",
+                  "name": "Valdemar Kristian Dragsbæk-Egeberg"
+                }
+              ],
+              "sets": [],
+              "winner": "away",
+              "walkover": "F"
+            },
+            {
+              "discipline": "4. D",
+              "home": [],
+              "away": [
+                {
+                  "id": "341811",
+                  "name": "Valdemar Lindgren"
+                },
+                {
+                  "id": "343495",
+                  "name": "Laurits Lund Kirkegaard"
+                }
+              ],
+              "sets": [],
+              "winner": "away",
+              "walkover": "F"
+            },
+            {
+              "discipline": "2. D",
+              "home": [],
+              "away": [
+                {
+                  "id": "341804",
+                  "name": "Oliver Graae Birkmann"
+                },
+                {
+                  "id": "341811",
+                  "name": "Valdemar Lindgren"
+                }
+              ],
+              "sets": [],
+              "winner": "away",
+              "walkover": "F"
+            },
+            {
+              "discipline": "3. D",
+              "home": [],
+              "away": [
+                {
+                  "id": "354720",
+                  "name": "Valdemar Kristian Dragsbæk-Egeberg"
+                },
+                {
+                  "id": "343495",
+                  "name": "Laurits Lund Kirkegaard"
+                }
+              ],
+              "sets": [],
+              "winner": "away",
+              "walkover": "F"
+            },
+            {
+              "discipline": "1. S",
+              "home": [],
+              "away": [
+                {
+                  "id": "354720",
+                  "name": "Valdemar Kristian Dragsbæk-Egeberg"
+                }
+              ],
+              "sets": [],
+              "winner": "away",
+              "walkover": "F"
+            },
+            {
+              "discipline": "2. S",
+              "home": [],
+              "away": [
+                {
+                  "id": "341811",
+                  "name": "Valdemar Lindgren"
+                }
+              ],
+              "sets": [],
+              "winner": "away",
+              "walkover": "F"
+            },
+            {
+              "discipline": "3. S",
+              "home": [],
+              "away": [
+                {
+                  "id": "343495",
+                  "name": "Laurits Lund Kirkegaard"
+                }
+              ],
+              "sets": [],
+              "winner": "away",
+              "walkover": "F"
+            },
+            {
+              "discipline": "4. S",
+              "home": [],
+              "away": [
+                {
+                  "id": "341804",
+                  "name": "Oliver Graae Birkmann"
+                }
+              ],
+              "sets": [],
+              "winner": "away",
+              "walkover": "F"
+            }
+          ],
           "travel": {
             "min": 42,
             "km": 38,
@@ -16160,7 +16290,7 @@
         {
           "id": "335593",
           "name": "Oliver Vedsted Nørrelund",
-          "games": 11,
+          "games": 12,
           "won": 7,
           "disciplines": [
             "D",
@@ -16232,6 +16362,16 @@
             "D"
           ],
           "url": "https://badmintonplayer.dk/DBF/Spiller/VisSpiller/#335592"
+        },
+        {
+          "id": "352483",
+          "name": "Birk Lund Dujardin",
+          "games": 1,
+          "won": 0,
+          "disciplines": [
+            "D"
+          ],
+          "url": "https://badmintonplayer.dk/DBF/Spiller/VisSpiller/#352483"
         }
       ]
     },

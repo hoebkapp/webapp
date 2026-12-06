@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T10:56:00+00:00",
+ "updated": "2026-12-06T11:15:37+00:00",
  "season": "2026",
  "clubRanking": [
   {
@@ -428,20 +428,6 @@
   },
   {
    "rank": 31,
-   "id": "352483",
-   "name": "Birk Lund Dujardin",
-   "teams": [
-    "U15 A"
-   ],
-   "played": 5,
-   "won": 4,
-   "winPct": 80,
-   "pointsFor": 155,
-   "avgPoints": 31.0,
-   "avgDiff": 7.4
-  },
-  {
-   "rank": 32,
    "id": "366509",
    "name": "Oscar spliid",
    "teams": [
@@ -455,7 +441,7 @@
    "avgDiff": 6.2
   },
   {
-   "rank": 33,
+   "rank": 32,
    "id": "338663",
    "name": "Sebastian Rossau",
    "teams": [
@@ -469,7 +455,7 @@
    "avgDiff": 6.0
   },
   {
-   "rank": 34,
+   "rank": 33,
    "id": "338789",
    "name": "Charles Jordahn Brandt",
    "teams": [
@@ -483,7 +469,7 @@
    "avgDiff": 5.8
   },
   {
-   "rank": 35,
+   "rank": 34,
    "id": "11839",
    "name": "Morten Plougmann",
    "teams": [
@@ -497,7 +483,7 @@
    "avgDiff": 7.0
   },
   {
-   "rank": 36,
+   "rank": 35,
    "id": "332881",
    "name": "Agnes Schroller Broerson",
    "teams": [
@@ -511,7 +497,7 @@
    "avgDiff": 4.8
   },
   {
-   "rank": 37,
+   "rank": 36,
    "id": "365721",
    "name": "Sylvester Engen Peetz",
    "teams": [
@@ -525,7 +511,7 @@
    "avgDiff": 4.2
   },
   {
-   "rank": 38,
+   "rank": 37,
    "id": "360548",
    "name": "MUHAMMAD MOHSIN Ali KHAN",
    "teams": [
@@ -539,6 +525,21 @@
    "pointsFor": 670,
    "avgPoints": 29.1,
    "avgDiff": 3.6
+  },
+  {
+   "rank": 38,
+   "id": "352483",
+   "name": "Birk Lund Dujardin",
+   "teams": [
+    "U15 B",
+    "U15 A"
+   ],
+   "played": 6,
+   "won": 4,
+   "winPct": 67,
+   "pointsFor": 155,
+   "avgPoints": 31.0,
+   "avgDiff": 7.4
   },
   {
    "rank": 39,
@@ -697,20 +698,6 @@
   },
   {
    "rank": 50,
-   "id": "335593",
-   "name": "Oliver Vedsted Nørrelund",
-   "teams": [
-    "U15 B"
-   ],
-   "played": 11,
-   "won": 7,
-   "winPct": 64,
-   "pointsFor": 404,
-   "avgPoints": 36.7,
-   "avgDiff": 4.0
-  },
-  {
-   "rank": 51,
    "id": "250810",
    "name": "Andreas Qianyou Kristensen",
    "teams": [
@@ -724,7 +711,7 @@
    "avgDiff": 2.9
   },
   {
-   "rank": 52,
+   "rank": 51,
    "id": "359708",
    "name": "Marius Løkke Knutsson",
    "teams": [
@@ -738,7 +725,7 @@
    "avgDiff": 3.4
   },
   {
-   "rank": 53,
+   "rank": 52,
    "id": "326116",
    "name": "Christopher Johannessen",
    "teams": [
@@ -752,7 +739,7 @@
    "avgDiff": 1.6
   },
   {
-   "rank": 54,
+   "rank": 53,
    "id": "9877",
    "name": "Thomas Steffensen",
    "teams": [
@@ -766,7 +753,7 @@
    "avgDiff": 3.4
   },
   {
-   "rank": 55,
+   "rank": 54,
    "id": "350815",
    "name": "Cornelius Engen Peetz",
    "teams": [
@@ -781,7 +768,7 @@
    "avgDiff": -2.2
   },
   {
-   "rank": 56,
+   "rank": 55,
    "id": "362142",
    "name": "Maximilian Vessel Nielsen",
    "teams": [
@@ -796,7 +783,7 @@
    "avgDiff": 4.7
   },
   {
-   "rank": 57,
+   "rank": 56,
    "id": "12813",
    "name": "Anders Vedsted Nørrelund",
    "teams": [
@@ -808,6 +795,20 @@
    "pointsFor": 343,
    "avgPoints": 28.6,
    "avgDiff": 1.8
+  },
+  {
+   "rank": 57,
+   "id": "335593",
+   "name": "Oliver Vedsted Nørrelund",
+   "teams": [
+    "U15 B"
+   ],
+   "played": 12,
+   "won": 7,
+   "winPct": 58,
+   "pointsFor": 404,
+   "avgPoints": 36.7,
+   "avgDiff": 4.0
   },
   {
    "rank": 58,
@@ -7265,10 +7266,29 @@
    "id": "352483",
    "name": "Birk Lund Dujardin",
    "teams": [
+    "U15 B",
     "U15 A"
    ],
    "adult": false,
    "games": [
+    {
+     "date": "2026-12-06",
+     "team": "U15 B",
+     "teamName": "Hørsholm 2",
+     "opponentTeam": "Frederikssund 1",
+     "matchID": "514342",
+     "discipline": "1. D",
+     "partner": [
+      "Oliver Vedsted Nørrelund"
+     ],
+     "opponents": [
+      "Oliver Graae Birkmann",
+      "Valdemar Kristian Dragsbæk-Egeberg"
+     ],
+     "sets": [],
+     "won": false,
+     "walkover": "F"
+    },
     {
      "date": "2026-11-15",
      "team": "U15 A",
@@ -7400,10 +7420,10 @@
      "walkover": ""
     }
    ],
-   "played": 5,
+   "played": 6,
    "won": 4,
-   "lost": 1,
-   "winPct": 80,
+   "lost": 2,
+   "winPct": 67,
    "pointsFor": 155,
    "pointsAgainst": 118,
    "avgPoints": 31.0,
@@ -7412,7 +7432,7 @@
    "setsLost": 2,
    "byDiscipline": {
     "D": {
-     "played": 2,
+     "played": 3,
      "won": 2
     },
     "S": {
@@ -34716,6 +34736,24 @@
    "adult": false,
    "games": [
     {
+     "date": "2026-12-06",
+     "team": "U15 B",
+     "teamName": "Hørsholm 2",
+     "opponentTeam": "Frederikssund 1",
+     "matchID": "514342",
+     "discipline": "1. D",
+     "partner": [
+      "Birk Lund Dujardin"
+     ],
+     "opponents": [
+      "Oliver Graae Birkmann",
+      "Valdemar Kristian Dragsbæk-Egeberg"
+     ],
+     "sets": [],
+     "won": false,
+     "walkover": "F"
+    },
+    {
      "date": "2026-11-15",
      "team": "U15 B",
      "teamName": "Hørsholm 2",
@@ -35029,10 +35067,10 @@
      "walkover": ""
     }
    ],
-   "played": 11,
+   "played": 12,
    "won": 7,
-   "lost": 4,
-   "winPct": 64,
+   "lost": 5,
+   "winPct": 58,
    "pointsFor": 404,
    "pointsAgainst": 360,
    "avgPoints": 36.7,
@@ -35041,7 +35079,7 @@
    "setsLost": 12,
    "byDiscipline": {
     "D": {
-     "played": 7,
+     "played": 8,
      "won": 4
     },
     "S": {
