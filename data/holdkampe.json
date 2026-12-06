@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T17:45:30+00:00",
+  "updated": "2026-12-06T18:15:43+00:00",
   "season": "2026",
   "clubID": "1151",
   "source": "badmintonplayer.dk",
@@ -4502,14 +4502,25 @@
           "team": "Hørsholm 1",
           "teamID": "122641",
           "isUs": true,
-          "played": "3",
+          "played": "4",
           "won": "2",
-          "score": "13-5",
-          "sets": "29-11",
-          "points": "7"
+          "score": "15-9",
+          "sets": "36-20",
+          "points": "8"
         },
         {
           "pos": "3",
+          "team": "Herlev/Hjorten 2",
+          "teamID": "122640",
+          "isUs": false,
+          "played": "4",
+          "won": "2",
+          "score": "14-10",
+          "sets": "33-26",
+          "points": "7"
+        },
+        {
+          "pos": "4",
           "team": "Ganløse 1",
           "teamID": "122644",
           "isUs": false,
@@ -4520,7 +4531,7 @@
           "points": "7"
         },
         {
-          "pos": "4",
+          "pos": "5",
           "team": "Slangerup 3",
           "teamID": "122645",
           "isUs": false,
@@ -4529,17 +4540,6 @@
           "score": "15-15",
           "sets": "33-34",
           "points": "7"
-        },
-        {
-          "pos": "5",
-          "team": "Herlev/Hjorten 2",
-          "teamID": "122640",
-          "isUs": false,
-          "played": "3",
-          "won": "1",
-          "score": "10-8",
-          "sets": "24-19",
-          "points": "5"
         },
         {
           "pos": "6",
@@ -5337,14 +5337,241 @@
           "opponent": "Herlev/Hjorten 2",
           "organiser": "",
           "venue": "Skinderskovhallen 7-8",
-          "result": null,
-          "points": null,
-          "outcome": null,
+          "result": "4-2",
+          "points": "2-1",
+          "outcome": "T",
           "walkover": "",
-          "played": false,
+          "played": true,
           "matchID": "510396",
           "url": "https://badmintonplayer.dk/DBF/HoldTurnering/Stilling/#5,2026,18960,16,19,,510396,1151,",
-          "games": [],
+          "games": [
+            {
+              "discipline": "1. D",
+              "home": [
+                {
+                  "id": "54938",
+                  "name": "Daniel Froberg"
+                },
+                {
+                  "id": "334022",
+                  "name": "Claes Ladefoged"
+                }
+              ],
+              "away": [
+                {
+                  "id": "360548",
+                  "name": "MUHAMMAD MOHSIN Ali KHAN"
+                },
+                {
+                  "id": "158737",
+                  "name": "Michael Schutt Nielsen"
+                }
+              ],
+              "sets": [
+                [
+                  12,
+                  15
+                ],
+                [
+                  15,
+                  11
+                ],
+                [
+                  15,
+                  13
+                ]
+              ],
+              "winner": "home",
+              "walkover": ""
+            },
+            {
+              "discipline": "2. D",
+              "home": [
+                {
+                  "id": "301174",
+                  "name": "Søren Knudsen"
+                },
+                {
+                  "id": "251972",
+                  "name": "Thomas Hartwich"
+                }
+              ],
+              "away": [
+                {
+                  "id": "251767",
+                  "name": "Christian Skytt"
+                },
+                {
+                  "id": "245961",
+                  "name": "Jesper Østergaard"
+                }
+              ],
+              "sets": [
+                [
+                  16,
+                  14
+                ],
+                [
+                  11,
+                  15
+                ],
+                [
+                  13,
+                  15
+                ]
+              ],
+              "winner": "away",
+              "walkover": ""
+            },
+            {
+              "discipline": "3. D",
+              "home": [
+                {
+                  "id": "54938",
+                  "name": "Daniel Froberg"
+                },
+                {
+                  "id": "301174",
+                  "name": "Søren Knudsen"
+                }
+              ],
+              "away": [
+                {
+                  "id": "158737",
+                  "name": "Michael Schutt Nielsen"
+                },
+                {
+                  "id": "251767",
+                  "name": "Christian Skytt"
+                }
+              ],
+              "sets": [
+                [
+                  12,
+                  15
+                ],
+                [
+                  15,
+                  13
+                ],
+                [
+                  15,
+                  10
+                ]
+              ],
+              "winner": "home",
+              "walkover": ""
+            },
+            {
+              "discipline": "4. D",
+              "home": [
+                {
+                  "id": "334022",
+                  "name": "Claes Ladefoged"
+                },
+                {
+                  "id": "251972",
+                  "name": "Thomas Hartwich"
+                }
+              ],
+              "away": [
+                {
+                  "id": "245961",
+                  "name": "Jesper Østergaard"
+                },
+                {
+                  "id": "360548",
+                  "name": "MUHAMMAD MOHSIN Ali KHAN"
+                }
+              ],
+              "sets": [
+                [
+                  15,
+                  12
+                ],
+                [
+                  13,
+                  15
+                ],
+                [
+                  15,
+                  12
+                ]
+              ],
+              "winner": "home",
+              "walkover": ""
+            },
+            {
+              "discipline": "5. D",
+              "home": [
+                {
+                  "id": "54938",
+                  "name": "Daniel Froberg"
+                },
+                {
+                  "id": "251972",
+                  "name": "Thomas Hartwich"
+                }
+              ],
+              "away": [
+                {
+                  "id": "158737",
+                  "name": "Michael Schutt Nielsen"
+                },
+                {
+                  "id": "245961",
+                  "name": "Jesper Østergaard"
+                }
+              ],
+              "sets": [
+                [
+                  15,
+                  7
+                ],
+                [
+                  15,
+                  7
+                ]
+              ],
+              "winner": "home",
+              "walkover": ""
+            },
+            {
+              "discipline": "6. D",
+              "home": [
+                {
+                  "id": "334022",
+                  "name": "Claes Ladefoged"
+                },
+                {
+                  "id": "301174",
+                  "name": "Søren Knudsen"
+                }
+              ],
+              "away": [
+                {
+                  "id": "360548",
+                  "name": "MUHAMMAD MOHSIN Ali KHAN"
+                },
+                {
+                  "id": "251767",
+                  "name": "Christian Skytt"
+                }
+              ],
+              "sets": [
+                [
+                  7,
+                  15
+                ],
+                [
+                  12,
+                  15
+                ]
+              ],
+              "winner": "away",
+              "walkover": ""
+            }
+          ],
           "travel": {
             "min": 24,
             "km": 24,
@@ -5463,8 +5690,8 @@
         {
           "id": "251767",
           "name": "Christian Skytt",
-          "games": 9,
-          "won": 6,
+          "games": 12,
+          "won": 8,
           "disciplines": [
             "D"
           ],
@@ -5481,6 +5708,26 @@
           "url": "https://badmintonplayer.dk/DBF/Spiller/VisSpiller/#9643"
         },
         {
+          "id": "360548",
+          "name": "MUHAMMAD MOHSIN Ali KHAN",
+          "games": 9,
+          "won": 5,
+          "disciplines": [
+            "D"
+          ],
+          "url": "https://badmintonplayer.dk/DBF/Spiller/VisSpiller/#360548"
+        },
+        {
+          "id": "245961",
+          "name": "Jesper Østergaard",
+          "games": 6,
+          "won": 1,
+          "disciplines": [
+            "D"
+          ],
+          "url": "https://badmintonplayer.dk/DBF/Spiller/VisSpiller/#245961"
+        },
+        {
           "id": "355614",
           "name": "Kent bisgaard",
           "games": 6,
@@ -5491,29 +5738,9 @@
           "url": "https://badmintonplayer.dk/DBF/Spiller/VisSpiller/#355614"
         },
         {
-          "id": "360548",
-          "name": "MUHAMMAD MOHSIN Ali KHAN",
-          "games": 6,
-          "won": 4,
-          "disciplines": [
-            "D"
-          ],
-          "url": "https://badmintonplayer.dk/DBF/Spiller/VisSpiller/#360548"
-        },
-        {
-          "id": "245961",
-          "name": "Jesper Østergaard",
-          "games": 3,
-          "won": 0,
-          "disciplines": [
-            "D"
-          ],
-          "url": "https://badmintonplayer.dk/DBF/Spiller/VisSpiller/#245961"
-        },
-        {
           "id": "158737",
           "name": "Michael Schutt Nielsen",
-          "games": 3,
+          "games": 6,
           "won": 3,
           "disciplines": [
             "D"
@@ -14718,6 +14945,17 @@
         },
         {
           "pos": "3",
+          "team": "Hillerød 1",
+          "teamID": "124563",
+          "isUs": false,
+          "played": "6",
+          "won": "3",
+          "score": "28-20",
+          "sets": "60-47",
+          "points": "13"
+        },
+        {
+          "pos": "4",
           "team": "Herlev/Hjorten 1",
           "teamID": "124565",
           "isUs": false,
@@ -14728,26 +14966,15 @@
           "points": "12"
         },
         {
-          "pos": "4",
-          "team": "Hillerød 1",
-          "teamID": "124563",
-          "isUs": false,
-          "played": "5",
-          "won": "2",
-          "score": "23-17",
-          "sets": "50-38",
-          "points": "10"
-        },
-        {
           "pos": "5",
           "team": "Virum 1",
           "teamID": "124568",
           "isUs": false,
-          "played": "5",
+          "played": "6",
           "won": "2",
-          "score": "19-21",
-          "sets": "46-50",
-          "points": "10"
+          "score": "22-26",
+          "sets": "55-60",
+          "points": "11"
         },
         {
           "pos": "6",

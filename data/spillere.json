@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T17:45:31+00:00",
+ "updated": "2026-12-06T18:15:43+00:00",
  "season": "2026",
  "clubRanking": [
   {
@@ -413,21 +413,6 @@
   },
   {
    "rank": 30,
-   "id": "158737",
-   "name": "Michael Schutt Nielsen",
-   "teams": [
-    "MOT 4 spillere Mester",
-    "4 Spillere A-række"
-   ],
-   "played": 6,
-   "won": 5,
-   "winPct": 83,
-   "pointsFor": 186,
-   "avgPoints": 31.0,
-   "avgDiff": 7.2
-  },
-  {
-   "rank": 31,
    "id": "357023",
    "name": "Ellie Schroller Broerson",
    "teams": [
@@ -441,7 +426,7 @@
    "avgDiff": 7.4
   },
   {
-   "rank": 32,
+   "rank": 31,
    "id": "366509",
    "name": "Oscar spliid",
    "teams": [
@@ -455,7 +440,7 @@
    "avgDiff": 6.2
   },
   {
-   "rank": 33,
+   "rank": 32,
    "id": "338663",
    "name": "Sebastian Rossau",
    "teams": [
@@ -469,7 +454,7 @@
    "avgDiff": 6.0
   },
   {
-   "rank": 34,
+   "rank": 33,
    "id": "338789",
    "name": "Charles Jordahn Brandt",
    "teams": [
@@ -483,7 +468,7 @@
    "avgDiff": 5.8
   },
   {
-   "rank": 35,
+   "rank": 34,
    "id": "11839",
    "name": "Morten Plougmann",
    "teams": [
@@ -497,7 +482,7 @@
    "avgDiff": 7.0
   },
   {
-   "rank": 36,
+   "rank": 35,
    "id": "355614",
    "name": "Kent bisgaard",
    "teams": [
@@ -512,7 +497,7 @@
    "avgDiff": 4.3
   },
   {
-   "rank": 37,
+   "rank": 36,
    "id": "332881",
    "name": "Agnes Schroller Broerson",
    "teams": [
@@ -526,7 +511,7 @@
    "avgDiff": 4.8
   },
   {
-   "rank": 38,
+   "rank": 37,
    "id": "365721",
    "name": "Sylvester Engen Peetz",
    "teams": [
@@ -540,7 +525,7 @@
    "avgDiff": 4.2
   },
   {
-   "rank": 39,
+   "rank": 38,
    "id": "11745",
    "name": "Steffen Bille Rannes",
    "teams": [
@@ -555,23 +540,7 @@
    "avgDiff": -6.7
   },
   {
-   "rank": 40,
-   "id": "360548",
-   "name": "MUHAMMAD MOHSIN Ali KHAN",
-   "teams": [
-    "4 Spillere",
-    "MOT 4 spillere Mester",
-    "MOT 4+4 Elite/Mester"
-   ],
-   "played": 23,
-   "won": 16,
-   "winPct": 70,
-   "pointsFor": 670,
-   "avgPoints": 29.1,
-   "avgDiff": 3.6
-  },
-  {
-   "rank": 41,
+   "rank": 39,
    "id": "348034",
    "name": "Dorte Glintborg",
    "teams": [
@@ -585,7 +554,7 @@
    "avgDiff": 6.8
   },
   {
-   "rank": 42,
+   "rank": 40,
    "id": "337294",
    "name": "Julie Bille Rannes",
    "teams": [
@@ -599,7 +568,7 @@
    "avgDiff": 7.6
   },
   {
-   "rank": 43,
+   "rank": 41,
    "id": "352440",
    "name": "Ethan Jing",
    "teams": [
@@ -613,7 +582,7 @@
    "avgDiff": 5.3
   },
   {
-   "rank": 44,
+   "rank": 42,
    "id": "250193",
    "name": "Hans Christian Blomberg",
    "teams": [
@@ -627,21 +596,7 @@
    "avgDiff": 5.5
   },
   {
-   "rank": 45,
-   "id": "251767",
-   "name": "Christian Skytt",
-   "teams": [
-    "MOT 4 spillere Mester"
-   ],
-   "played": 9,
-   "won": 6,
-   "winPct": 67,
-   "pointsFor": 267,
-   "avgPoints": 29.7,
-   "avgDiff": 2.9
-  },
-  {
-   "rank": 46,
+   "rank": 43,
    "id": "367929",
    "name": "liam yuliang zhang",
    "teams": [
@@ -655,7 +610,21 @@
    "avgDiff": 5.2
   },
   {
-   "rank": 47,
+   "rank": 44,
+   "id": "251767",
+   "name": "Christian Skytt",
+   "teams": [
+    "MOT 4 spillere Mester"
+   ],
+   "played": 12,
+   "won": 8,
+   "winPct": 67,
+   "pointsFor": 379,
+   "avgPoints": 31.6,
+   "avgDiff": 3.1
+  },
+  {
+   "rank": 45,
    "id": "348495",
    "name": "Alexander Dahl Plougmann",
    "teams": [
@@ -669,7 +638,7 @@
    "avgDiff": 4.2
   },
   {
-   "rank": 48,
+   "rank": 46,
    "id": "236648",
    "name": "Rasmus Thorsted Mortensen",
    "teams": [
@@ -683,7 +652,7 @@
    "avgDiff": 5.0
   },
   {
-   "rank": 49,
+   "rank": 47,
    "id": "358565",
    "name": "Vincent Ziyu Ding",
    "teams": [
@@ -697,7 +666,7 @@
    "avgDiff": 0.5
   },
   {
-   "rank": 50,
+   "rank": 48,
    "id": "13123",
    "name": "Camilla Strøm",
    "teams": [
@@ -711,7 +680,23 @@
    "avgDiff": 1.7
   },
   {
-   "rank": 51,
+   "rank": 49,
+   "id": "360548",
+   "name": "MUHAMMAD MOHSIN Ali KHAN",
+   "teams": [
+    "4 Spillere",
+    "MOT 4 spillere Mester",
+    "MOT 4+4 Elite/Mester"
+   ],
+   "played": 26,
+   "won": 17,
+   "winPct": 65,
+   "pointsFor": 778,
+   "avgPoints": 29.9,
+   "avgDiff": 3.3
+  },
+  {
+   "rank": 50,
    "id": "250810",
    "name": "Andreas Qianyou Kristensen",
    "teams": [
@@ -725,7 +710,7 @@
    "avgDiff": 2.9
   },
   {
-   "rank": 52,
+   "rank": 51,
    "id": "359708",
    "name": "Marius Løkke Knutsson",
    "teams": [
@@ -739,7 +724,7 @@
    "avgDiff": 3.4
   },
   {
-   "rank": 53,
+   "rank": 52,
    "id": "326116",
    "name": "Christopher Johannessen",
    "teams": [
@@ -753,7 +738,7 @@
    "avgDiff": 1.6
   },
   {
-   "rank": 54,
+   "rank": 53,
    "id": "9877",
    "name": "Thomas Steffensen",
    "teams": [
@@ -767,7 +752,7 @@
    "avgDiff": 3.4
   },
   {
-   "rank": 55,
+   "rank": 54,
    "id": "350815",
    "name": "Cornelius Engen Peetz",
    "teams": [
@@ -782,7 +767,7 @@
    "avgDiff": -2.2
   },
   {
-   "rank": 56,
+   "rank": 55,
    "id": "12813",
    "name": "Anders Vedsted Nørrelund",
    "teams": [
@@ -796,7 +781,7 @@
    "avgDiff": 1.8
   },
   {
-   "rank": 57,
+   "rank": 56,
    "id": "13374",
    "name": "Signe Baldvinsson",
    "teams": [
@@ -810,7 +795,7 @@
    "avgDiff": 1.9
   },
   {
-   "rank": 58,
+   "rank": 57,
    "id": "309153",
    "name": "Mark saejueng",
    "teams": [
@@ -822,6 +807,21 @@
    "pointsFor": 193,
    "avgPoints": 27.6,
    "avgDiff": 1.9
+  },
+  {
+   "rank": 58,
+   "id": "158737",
+   "name": "Michael Schutt Nielsen",
+   "teams": [
+    "MOT 4 spillere Mester",
+    "4 Spillere A-række"
+   ],
+   "played": 9,
+   "won": 5,
+   "winPct": 56,
+   "pointsFor": 277,
+   "avgPoints": 30.8,
+   "avgDiff": 2.2
   },
   {
    "rank": 59,
@@ -1311,6 +1311,20 @@
   },
   {
    "rank": 93,
+   "id": "245961",
+   "name": "Jesper Østergaard",
+   "teams": [
+    "MOT 4 spillere Mester"
+   ],
+   "played": 6,
+   "won": 1,
+   "winPct": 17,
+   "pointsFor": 194,
+   "avgPoints": 32.3,
+   "avgDiff": -5.8
+  },
+  {
+   "rank": 94,
    "id": "268924",
    "name": "Marianne Seydel Jørgensen",
    "teams": [
@@ -1324,7 +1338,7 @@
    "avgDiff": -5.3
   },
   {
-   "rank": 94,
+   "rank": 95,
    "id": "330795",
    "name": "Brit Johannessen",
    "teams": [
@@ -1338,7 +1352,7 @@
    "avgDiff": -7.6
   },
   {
-   "rank": 95,
+   "rank": 96,
    "id": "330569",
    "name": "Anders Johannessen",
    "teams": [
@@ -1353,7 +1367,7 @@
    "avgDiff": -6.5
   },
   {
-   "rank": 96,
+   "rank": 97,
    "id": "345764",
    "name": "Emilie Drescher",
    "teams": [
@@ -1367,7 +1381,7 @@
    "avgDiff": -12.6
   },
   {
-   "rank": 97,
+   "rank": 98,
    "id": "344356",
    "name": "Malthe Kiilerich",
    "teams": [
@@ -1382,7 +1396,7 @@
    "avgDiff": -10.4
   },
   {
-   "rank": 98,
+   "rank": 99,
    "id": "277780",
    "name": "Mathilde Peetz",
    "teams": [
@@ -1397,7 +1411,7 @@
    "avgDiff": -12.0
   },
   {
-   "rank": 99,
+   "rank": 100,
    "id": "362351",
    "name": "Clara Høgh Staufeldt",
    "teams": [
@@ -1411,7 +1425,7 @@
    "avgDiff": -10.3
   },
   {
-   "rank": 100,
+   "rank": 101,
    "id": "362167",
    "name": "William Løvenholdt Petersen",
    "teams": [
@@ -1423,20 +1437,6 @@
    "pointsFor": 102,
    "avgPoints": 34.0,
    "avgDiff": -5.7
-  },
-  {
-   "rank": 101,
-   "id": "245961",
-   "name": "Jesper Østergaard",
-   "teams": [
-    "MOT 4 spillere Mester"
-   ],
-   "played": 3,
-   "won": 0,
-   "winPct": 0,
-   "pointsFor": 97,
-   "avgPoints": 32.3,
-   "avgDiff": -6.3
   },
   {
    "rank": 102,
@@ -11094,6 +11094,95 @@
    "adult": true,
    "games": [
     {
+     "date": "2026-12-06",
+     "team": "MOT 4 spillere Mester",
+     "teamName": "Hørsholm 1",
+     "opponentTeam": "Herlev/Hjorten 2",
+     "matchID": "510396",
+     "discipline": "2. D",
+     "partner": [
+      "Jesper Østergaard"
+     ],
+     "opponents": [
+      "Søren Knudsen",
+      "Thomas Hartwich"
+     ],
+     "sets": [
+      [
+       14,
+       16
+      ],
+      [
+       15,
+       11
+      ],
+      [
+       15,
+       13
+      ]
+     ],
+     "won": true,
+     "walkover": ""
+    },
+    {
+     "date": "2026-12-06",
+     "team": "MOT 4 spillere Mester",
+     "teamName": "Hørsholm 1",
+     "opponentTeam": "Herlev/Hjorten 2",
+     "matchID": "510396",
+     "discipline": "3. D",
+     "partner": [
+      "Michael Schutt Nielsen"
+     ],
+     "opponents": [
+      "Daniel Froberg",
+      "Søren Knudsen"
+     ],
+     "sets": [
+      [
+       15,
+       12
+      ],
+      [
+       13,
+       15
+      ],
+      [
+       10,
+       15
+      ]
+     ],
+     "won": false,
+     "walkover": ""
+    },
+    {
+     "date": "2026-12-06",
+     "team": "MOT 4 spillere Mester",
+     "teamName": "Hørsholm 1",
+     "opponentTeam": "Herlev/Hjorten 2",
+     "matchID": "510396",
+     "discipline": "6. D",
+     "partner": [
+      "MUHAMMAD MOHSIN Ali KHAN"
+     ],
+     "opponents": [
+      "Claes Ladefoged",
+      "Søren Knudsen"
+     ],
+     "sets": [
+      [
+       15,
+       7
+      ],
+      [
+       15,
+       12
+      ]
+     ],
+     "won": true,
+     "walkover": ""
+    },
+    {
      "date": "2026-12-02",
      "team": "MOT 4 spillere Mester",
      "teamName": "Hørsholm 1",
@@ -11345,20 +11434,20 @@
      "walkover": ""
     }
    ],
-   "played": 9,
-   "won": 6,
-   "lost": 3,
+   "played": 12,
+   "won": 8,
+   "lost": 4,
    "winPct": 67,
-   "pointsFor": 267,
-   "pointsAgainst": 241,
-   "avgPoints": 29.7,
-   "avgDiff": 2.9,
-   "setsWon": 13,
-   "setsLost": 7,
+   "pointsFor": 379,
+   "pointsAgainst": 342,
+   "avgPoints": 31.6,
+   "avgDiff": 3.1,
+   "setsWon": 18,
+   "setsLost": 10,
    "byDiscipline": {
     "D": {
-     "played": 9,
-     "won": 6
+     "played": 12,
+     "won": 8
     }
    },
    "clubMember": true,
@@ -20743,6 +20832,95 @@
    "adult": true,
    "games": [
     {
+     "date": "2026-12-06",
+     "team": "MOT 4 spillere Mester",
+     "teamName": "Hørsholm 1",
+     "opponentTeam": "Herlev/Hjorten 2",
+     "matchID": "510396",
+     "discipline": "2. D",
+     "partner": [
+      "Christian Skytt"
+     ],
+     "opponents": [
+      "Søren Knudsen",
+      "Thomas Hartwich"
+     ],
+     "sets": [
+      [
+       14,
+       16
+      ],
+      [
+       15,
+       11
+      ],
+      [
+       15,
+       13
+      ]
+     ],
+     "won": true,
+     "walkover": ""
+    },
+    {
+     "date": "2026-12-06",
+     "team": "MOT 4 spillere Mester",
+     "teamName": "Hørsholm 1",
+     "opponentTeam": "Herlev/Hjorten 2",
+     "matchID": "510396",
+     "discipline": "4. D",
+     "partner": [
+      "MUHAMMAD MOHSIN Ali KHAN"
+     ],
+     "opponents": [
+      "Claes Ladefoged",
+      "Thomas Hartwich"
+     ],
+     "sets": [
+      [
+       12,
+       15
+      ],
+      [
+       15,
+       13
+      ],
+      [
+       12,
+       15
+      ]
+     ],
+     "won": false,
+     "walkover": ""
+    },
+    {
+     "date": "2026-12-06",
+     "team": "MOT 4 spillere Mester",
+     "teamName": "Hørsholm 1",
+     "opponentTeam": "Herlev/Hjorten 2",
+     "matchID": "510396",
+     "discipline": "5. D",
+     "partner": [
+      "Michael Schutt Nielsen"
+     ],
+     "opponents": [
+      "Daniel Froberg",
+      "Thomas Hartwich"
+     ],
+     "sets": [
+      [
+       7,
+       15
+      ],
+      [
+       7,
+       15
+      ]
+     ],
+     "won": false,
+     "walkover": ""
+    },
+    {
      "date": "2026-10-04",
      "team": "MOT 4 spillere Mester",
      "teamName": "Hørsholm 1",
@@ -20832,20 +21010,20 @@
      "walkover": ""
     }
    ],
-   "played": 3,
-   "won": 0,
-   "lost": 3,
-   "winPct": 0,
-   "pointsFor": 97,
-   "pointsAgainst": 116,
+   "played": 6,
+   "won": 1,
+   "lost": 5,
+   "winPct": 17,
+   "pointsFor": 194,
+   "pointsAgainst": 229,
    "avgPoints": 32.3,
-   "avgDiff": -6.3,
-   "setsWon": 2,
-   "setsLost": 6,
+   "avgDiff": -5.8,
+   "setsWon": 5,
+   "setsLost": 11,
    "byDiscipline": {
     "D": {
-     "played": 3,
-     "won": 0
+     "played": 6,
+     "won": 1
     }
    },
    "clubMember": true,
@@ -24594,6 +24772,95 @@
    "adult": true,
    "games": [
     {
+     "date": "2026-12-06",
+     "team": "MOT 4 spillere Mester",
+     "teamName": "Hørsholm 1",
+     "opponentTeam": "Herlev/Hjorten 2",
+     "matchID": "510396",
+     "discipline": "1. D",
+     "partner": [
+      "Michael Schutt Nielsen"
+     ],
+     "opponents": [
+      "Daniel Froberg",
+      "Claes Ladefoged"
+     ],
+     "sets": [
+      [
+       15,
+       12
+      ],
+      [
+       11,
+       15
+      ],
+      [
+       13,
+       15
+      ]
+     ],
+     "won": false,
+     "walkover": ""
+    },
+    {
+     "date": "2026-12-06",
+     "team": "MOT 4 spillere Mester",
+     "teamName": "Hørsholm 1",
+     "opponentTeam": "Herlev/Hjorten 2",
+     "matchID": "510396",
+     "discipline": "4. D",
+     "partner": [
+      "Jesper Østergaard"
+     ],
+     "opponents": [
+      "Claes Ladefoged",
+      "Thomas Hartwich"
+     ],
+     "sets": [
+      [
+       12,
+       15
+      ],
+      [
+       15,
+       13
+      ],
+      [
+       12,
+       15
+      ]
+     ],
+     "won": false,
+     "walkover": ""
+    },
+    {
+     "date": "2026-12-06",
+     "team": "MOT 4 spillere Mester",
+     "teamName": "Hørsholm 1",
+     "opponentTeam": "Herlev/Hjorten 2",
+     "matchID": "510396",
+     "discipline": "6. D",
+     "partner": [
+      "Christian Skytt"
+     ],
+     "opponents": [
+      "Claes Ladefoged",
+      "Søren Knudsen"
+     ],
+     "sets": [
+      [
+       15,
+       7
+      ],
+      [
+       15,
+       12
+      ]
+     ],
+     "won": true,
+     "walkover": ""
+    },
+    {
      "date": "2026-12-05",
      "team": "4 Spillere",
      "teamName": "Hørsholm 3",
@@ -25221,20 +25488,20 @@
      "walkover": ""
     }
    ],
-   "played": 23,
-   "won": 16,
-   "lost": 7,
-   "winPct": 70,
-   "pointsFor": 670,
-   "pointsAgainst": 588,
-   "avgPoints": 29.1,
-   "avgDiff": 3.6,
-   "setsWon": 33,
-   "setsLost": 16,
+   "played": 26,
+   "won": 17,
+   "lost": 9,
+   "winPct": 65,
+   "pointsFor": 778,
+   "pointsAgainst": 692,
+   "avgPoints": 29.9,
+   "avgDiff": 3.3,
+   "setsWon": 37,
+   "setsLost": 20,
    "byDiscipline": {
     "D": {
-     "played": 12,
-     "won": 10
+     "played": 15,
+     "won": 11
     },
     "S": {
      "played": 2,
@@ -31709,6 +31976,95 @@
    "adult": true,
    "games": [
     {
+     "date": "2026-12-06",
+     "team": "MOT 4 spillere Mester",
+     "teamName": "Hørsholm 1",
+     "opponentTeam": "Herlev/Hjorten 2",
+     "matchID": "510396",
+     "discipline": "1. D",
+     "partner": [
+      "MUHAMMAD MOHSIN Ali KHAN"
+     ],
+     "opponents": [
+      "Daniel Froberg",
+      "Claes Ladefoged"
+     ],
+     "sets": [
+      [
+       15,
+       12
+      ],
+      [
+       11,
+       15
+      ],
+      [
+       13,
+       15
+      ]
+     ],
+     "won": false,
+     "walkover": ""
+    },
+    {
+     "date": "2026-12-06",
+     "team": "MOT 4 spillere Mester",
+     "teamName": "Hørsholm 1",
+     "opponentTeam": "Herlev/Hjorten 2",
+     "matchID": "510396",
+     "discipline": "3. D",
+     "partner": [
+      "Christian Skytt"
+     ],
+     "opponents": [
+      "Daniel Froberg",
+      "Søren Knudsen"
+     ],
+     "sets": [
+      [
+       15,
+       12
+      ],
+      [
+       13,
+       15
+      ],
+      [
+       10,
+       15
+      ]
+     ],
+     "won": false,
+     "walkover": ""
+    },
+    {
+     "date": "2026-12-06",
+     "team": "MOT 4 spillere Mester",
+     "teamName": "Hørsholm 1",
+     "opponentTeam": "Herlev/Hjorten 2",
+     "matchID": "510396",
+     "discipline": "5. D",
+     "partner": [
+      "Jesper Østergaard"
+     ],
+     "opponents": [
+      "Daniel Froberg",
+      "Thomas Hartwich"
+     ],
+     "sets": [
+      [
+       7,
+       15
+      ],
+      [
+       7,
+       15
+      ]
+     ],
+     "won": false,
+     "walkover": ""
+    },
+    {
      "date": "2026-11-08",
      "team": "MOT 4 spillere Mester",
      "teamName": "Hørsholm 1",
@@ -31875,19 +32231,19 @@
      "walkover": ""
     }
    ],
-   "played": 6,
+   "played": 9,
    "won": 5,
-   "lost": 1,
-   "winPct": 83,
-   "pointsFor": 186,
-   "pointsAgainst": 143,
-   "avgPoints": 31.0,
-   "avgDiff": 7.2,
-   "setsWon": 10,
-   "setsLost": 3,
+   "lost": 4,
+   "winPct": 56,
+   "pointsFor": 277,
+   "pointsAgainst": 257,
+   "avgPoints": 30.8,
+   "avgDiff": 2.2,
+   "setsWon": 12,
+   "setsLost": 9,
    "byDiscipline": {
     "D": {
-     "played": 6,
+     "played": 9,
      "won": 5
     }
    },
