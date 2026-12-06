@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T12:59:49+00:00",
+ "updated": "2026-12-06T13:15:33+00:00",
  "season": "2026",
  "clubRanking": [
   {
@@ -528,21 +528,6 @@
   },
   {
    "rank": 38,
-   "id": "352483",
-   "name": "Birk Lund Dujardin",
-   "teams": [
-    "U15 B",
-    "U15 A"
-   ],
-   "played": 6,
-   "won": 4,
-   "winPct": 67,
-   "pointsFor": 155,
-   "avgPoints": 31.0,
-   "avgDiff": 7.4
-  },
-  {
-   "rank": 39,
    "id": "348034",
    "name": "Dorte Glintborg",
    "teams": [
@@ -556,7 +541,7 @@
    "avgDiff": 6.8
   },
   {
-   "rank": 40,
+   "rank": 39,
    "id": "337294",
    "name": "Julie Bille Rannes",
    "teams": [
@@ -570,7 +555,7 @@
    "avgDiff": 7.6
   },
   {
-   "rank": 41,
+   "rank": 40,
    "id": "352440",
    "name": "Ethan Jing",
    "teams": [
@@ -584,7 +569,7 @@
    "avgDiff": 5.3
   },
   {
-   "rank": 42,
+   "rank": 41,
    "id": "355614",
    "name": "Kent bisgaard",
    "teams": [
@@ -599,7 +584,7 @@
    "avgDiff": 4.3
   },
   {
-   "rank": 43,
+   "rank": 42,
    "id": "250193",
    "name": "Hans Christian Blomberg",
    "teams": [
@@ -613,7 +598,7 @@
    "avgDiff": 5.5
   },
   {
-   "rank": 44,
+   "rank": 43,
    "id": "251767",
    "name": "Christian Skytt",
    "teams": [
@@ -627,7 +612,7 @@
    "avgDiff": 2.9
   },
   {
-   "rank": 45,
+   "rank": 44,
    "id": "367929",
    "name": "liam yuliang zhang",
    "teams": [
@@ -641,7 +626,7 @@
    "avgDiff": 5.2
   },
   {
-   "rank": 46,
+   "rank": 45,
    "id": "348495",
    "name": "Alexander Dahl Plougmann",
    "teams": [
@@ -655,7 +640,7 @@
    "avgDiff": 4.2
   },
   {
-   "rank": 47,
+   "rank": 46,
    "id": "236648",
    "name": "Rasmus Thorsted Mortensen",
    "teams": [
@@ -669,7 +654,7 @@
    "avgDiff": 5.0
   },
   {
-   "rank": 48,
+   "rank": 47,
    "id": "358565",
    "name": "Vincent Ziyu Ding",
    "teams": [
@@ -683,7 +668,7 @@
    "avgDiff": 0.5
   },
   {
-   "rank": 49,
+   "rank": 48,
    "id": "13123",
    "name": "Camilla Strøm",
    "teams": [
@@ -697,7 +682,7 @@
    "avgDiff": 1.7
   },
   {
-   "rank": 50,
+   "rank": 49,
    "id": "250810",
    "name": "Andreas Qianyou Kristensen",
    "teams": [
@@ -711,7 +696,7 @@
    "avgDiff": 2.9
   },
   {
-   "rank": 51,
+   "rank": 50,
    "id": "359708",
    "name": "Marius Løkke Knutsson",
    "teams": [
@@ -725,7 +710,7 @@
    "avgDiff": 3.4
   },
   {
-   "rank": 52,
+   "rank": 51,
    "id": "326116",
    "name": "Christopher Johannessen",
    "teams": [
@@ -739,7 +724,7 @@
    "avgDiff": 1.6
   },
   {
-   "rank": 53,
+   "rank": 52,
    "id": "9877",
    "name": "Thomas Steffensen",
    "teams": [
@@ -753,7 +738,7 @@
    "avgDiff": 3.4
   },
   {
-   "rank": 54,
+   "rank": 53,
    "id": "350815",
    "name": "Cornelius Engen Peetz",
    "teams": [
@@ -768,22 +753,7 @@
    "avgDiff": -2.2
   },
   {
-   "rank": 55,
-   "id": "362142",
-   "name": "Maximilian Vessel Nielsen",
-   "teams": [
-    "U13 C-D",
-    "U15 B"
-   ],
-   "played": 12,
-   "won": 7,
-   "winPct": 58,
-   "pointsFor": 317,
-   "avgPoints": 26.4,
-   "avgDiff": 4.7
-  },
-  {
-   "rank": 56,
+   "rank": 54,
    "id": "12813",
    "name": "Anders Vedsted Nørrelund",
    "teams": [
@@ -797,21 +767,7 @@
    "avgDiff": 1.8
   },
   {
-   "rank": 57,
-   "id": "335593",
-   "name": "Oliver Vedsted Nørrelund",
-   "teams": [
-    "U15 B"
-   ],
-   "played": 12,
-   "won": 7,
-   "winPct": 58,
-   "pointsFor": 404,
-   "avgPoints": 36.7,
-   "avgDiff": 4.0
-  },
-  {
-   "rank": 58,
+   "rank": 55,
    "id": "13374",
    "name": "Signe Baldvinsson",
    "teams": [
@@ -825,7 +781,7 @@
    "avgDiff": 1.9
   },
   {
-   "rank": 59,
+   "rank": 56,
    "id": "309153",
    "name": "Mark saejueng",
    "teams": [
@@ -839,7 +795,7 @@
    "avgDiff": 1.9
   },
   {
-   "rank": 60,
+   "rank": 57,
    "id": "339514",
    "name": "Sutthita Høybye",
    "teams": [
@@ -854,7 +810,22 @@
    "avgDiff": -0.3
   },
   {
-   "rank": 61,
+   "rank": 58,
+   "id": "362142",
+   "name": "Maximilian Vessel Nielsen",
+   "teams": [
+    "U13 C-D",
+    "U15 B"
+   ],
+   "played": 14,
+   "won": 7,
+   "winPct": 50,
+   "pointsFor": 317,
+   "avgPoints": 26.4,
+   "avgDiff": 4.7
+  },
+  {
+   "rank": 59,
    "id": "336079",
    "name": "Stefanie Flamand",
    "teams": [
@@ -868,7 +839,7 @@
    "avgDiff": 9.2
   },
   {
-   "rank": 62,
+   "rank": 60,
    "id": "275709",
    "name": "Sebastian Søbjerg Lynfort",
    "teams": [
@@ -882,7 +853,7 @@
    "avgDiff": 0.2
   },
   {
-   "rank": 63,
+   "rank": 61,
    "id": "320827",
    "name": "Emma Sejberg Rasmussen",
    "teams": [
@@ -897,7 +868,7 @@
    "avgDiff": 3.0
   },
   {
-   "rank": 64,
+   "rank": 62,
    "id": "330735",
    "name": "Claudia Orholm Nielsen",
    "teams": [
@@ -911,7 +882,7 @@
    "avgDiff": -2.0
   },
   {
-   "rank": 65,
+   "rank": 63,
    "id": "358845",
    "name": "Thor Evan Seitzberg",
    "teams": [
@@ -925,7 +896,7 @@
    "avgDiff": 0.8
   },
   {
-   "rank": 66,
+   "rank": 64,
    "id": "357320",
    "name": "Sebastian Feodor Nilsson",
    "teams": [
@@ -939,7 +910,7 @@
    "avgDiff": -6.3
   },
   {
-   "rank": 67,
+   "rank": 65,
    "id": "346993",
    "name": "Mikkel Christian Korsholm",
    "teams": [
@@ -953,7 +924,7 @@
    "avgDiff": -0.2
   },
   {
-   "rank": 68,
+   "rank": 66,
    "id": "358591",
    "name": "Bertil Emil Bæhrenz Peetz",
    "teams": [
@@ -967,7 +938,7 @@
    "avgDiff": -6.2
   },
   {
-   "rank": 69,
+   "rank": 67,
    "id": "11745",
    "name": "Steffen Bille Rannes",
    "teams": [
@@ -979,6 +950,35 @@
    "pointsFor": 77,
    "avgPoints": 25.7,
    "avgDiff": -6.7
+  },
+  {
+   "rank": 68,
+   "id": "335593",
+   "name": "Oliver Vedsted Nørrelund",
+   "teams": [
+    "U15 B"
+   ],
+   "played": 15,
+   "won": 7,
+   "winPct": 47,
+   "pointsFor": 404,
+   "avgPoints": 36.7,
+   "avgDiff": 4.0
+  },
+  {
+   "rank": 69,
+   "id": "352483",
+   "name": "Birk Lund Dujardin",
+   "teams": [
+    "U15 B",
+    "U15 A"
+   ],
+   "played": 9,
+   "won": 4,
+   "winPct": 44,
+   "pointsFor": 155,
+   "avgPoints": 31.0,
+   "avgDiff": 7.4
   },
   {
    "rank": 70,
@@ -1167,20 +1167,6 @@
   },
   {
    "rank": 83,
-   "id": "346992",
-   "name": "Carl Grønfeldt",
-   "teams": [
-    "U15 B"
-   ],
-   "played": 7,
-   "won": 2,
-   "winPct": 29,
-   "pointsFor": 163,
-   "avgPoints": 23.3,
-   "avgDiff": -7.7
-  },
-  {
-   "rank": 84,
    "id": "348494",
    "name": "Mathilde Dahl Plougmann",
    "teams": [
@@ -1195,7 +1181,7 @@
    "avgDiff": -6.6
   },
   {
-   "rank": 85,
+   "rank": 84,
    "id": "24376",
    "name": "Christian Skovgaard",
    "teams": [
@@ -1209,7 +1195,7 @@
    "avgDiff": -3.8
   },
   {
-   "rank": 86,
+   "rank": 85,
    "id": "357481",
    "name": "Nikolaj Feodor Nilsson",
    "teams": [
@@ -1221,6 +1207,20 @@
    "pointsFor": 296,
    "avgPoints": 32.9,
    "avgDiff": -2.4
+  },
+  {
+   "rank": 86,
+   "id": "346992",
+   "name": "Carl Grønfeldt",
+   "teams": [
+    "U15 B"
+   ],
+   "played": 9,
+   "won": 2,
+   "winPct": 22,
+   "pointsFor": 163,
+   "avgPoints": 23.3,
+   "avgDiff": -7.7
   },
   {
    "rank": 87,
@@ -1514,7 +1514,7 @@
    "teams": [
     "U15 B"
    ],
-   "played": 2,
+   "played": 4,
    "won": 0,
    "winPct": 0,
    "pointsFor": 32,
@@ -7275,6 +7275,57 @@
      "date": "2026-12-06",
      "team": "U15 B",
      "teamName": "Hørsholm 2",
+     "opponentTeam": "Hillerød 1",
+     "matchID": "514341",
+     "discipline": "1. D",
+     "partner": [
+      "Oliver Vedsted Nørrelund"
+     ],
+     "opponents": [
+      "Erik Heinfelt Sørensen",
+      "Matti Juul Bojko Sarring"
+     ],
+     "sets": [],
+     "won": false,
+     "walkover": "(1)"
+    },
+    {
+     "date": "2026-12-06",
+     "team": "U15 B",
+     "teamName": "Hørsholm 2",
+     "opponentTeam": "Hillerød 1",
+     "matchID": "514341",
+     "discipline": "3. D",
+     "partner": [
+      "Maximilian Vessel Nielsen"
+     ],
+     "opponents": [
+      "Erik Heinfelt Sørensen",
+      "William Rejkjær Hjorth"
+     ],
+     "sets": [],
+     "won": false,
+     "walkover": "(1)"
+    },
+    {
+     "date": "2026-12-06",
+     "team": "U15 B",
+     "teamName": "Hørsholm 2",
+     "opponentTeam": "Hillerød 1",
+     "matchID": "514341",
+     "discipline": "1. S",
+     "partner": [],
+     "opponents": [
+      "Malthe Eldrup Mortensen"
+     ],
+     "sets": [],
+     "won": false,
+     "walkover": "(1)"
+    },
+    {
+     "date": "2026-12-06",
+     "team": "U15 B",
+     "teamName": "Hørsholm 2",
      "opponentTeam": "Frederikssund 1",
      "matchID": "514342",
      "discipline": "1. D",
@@ -7420,10 +7471,10 @@
      "walkover": ""
     }
    ],
-   "played": 6,
+   "played": 9,
    "won": 4,
-   "lost": 2,
-   "winPct": 67,
+   "lost": 5,
+   "winPct": 44,
    "pointsFor": 155,
    "pointsAgainst": 118,
    "avgPoints": 31.0,
@@ -7432,11 +7483,11 @@
    "setsLost": 2,
    "byDiscipline": {
     "D": {
-     "played": 3,
+     "played": 5,
      "won": 2
     },
     "S": {
-     "played": 3,
+     "played": 4,
      "won": 2
     }
    },
@@ -9317,6 +9368,39 @@
    "adult": false,
    "games": [
     {
+     "date": "2026-12-06",
+     "team": "U15 B",
+     "teamName": "Hørsholm 2",
+     "opponentTeam": "Hillerød 1",
+     "matchID": "514341",
+     "discipline": "4. D",
+     "partner": [
+      "William Vedsted Nørrelund"
+     ],
+     "opponents": [
+      "Malthe Eldrup Mortensen",
+      "Felix Hartmann-Andersen"
+     ],
+     "sets": [],
+     "won": false,
+     "walkover": "(1)"
+    },
+    {
+     "date": "2026-12-06",
+     "team": "U15 B",
+     "teamName": "Hørsholm 2",
+     "opponentTeam": "Hillerød 1",
+     "matchID": "514341",
+     "discipline": "4. S",
+     "partner": [],
+     "opponents": [
+      "Felix Hartmann-Andersen"
+     ],
+     "sets": [],
+     "won": false,
+     "walkover": "(1)"
+    },
+    {
      "date": "2026-11-15",
      "team": "U15 B",
      "teamName": "Hørsholm 2",
@@ -9507,10 +9591,10 @@
      "walkover": ""
     }
    ],
-   "played": 7,
+   "played": 9,
    "won": 2,
-   "lost": 5,
-   "winPct": 29,
+   "lost": 7,
+   "winPct": 22,
    "pointsFor": 163,
    "pointsAgainst": 217,
    "avgPoints": 23.3,
@@ -9519,11 +9603,11 @@
    "setsLost": 10,
    "byDiscipline": {
     "D": {
-     "played": 6,
+     "played": 7,
      "won": 1
     },
     "S": {
-     "played": 1,
+     "played": 2,
      "won": 1
     }
    },
@@ -30864,6 +30948,39 @@
    "adult": false,
    "games": [
     {
+     "date": "2026-12-06",
+     "team": "U15 B",
+     "teamName": "Hørsholm 2",
+     "opponentTeam": "Hillerød 1",
+     "matchID": "514341",
+     "discipline": "3. D",
+     "partner": [
+      "Birk Lund Dujardin"
+     ],
+     "opponents": [
+      "Erik Heinfelt Sørensen",
+      "William Rejkjær Hjorth"
+     ],
+     "sets": [],
+     "won": false,
+     "walkover": "(1)"
+    },
+    {
+     "date": "2026-12-06",
+     "team": "U15 B",
+     "teamName": "Hørsholm 2",
+     "opponentTeam": "Hillerød 1",
+     "matchID": "514341",
+     "discipline": "3. S",
+     "partner": [],
+     "opponents": [
+      "Matti Juul Bojko Sarring"
+     ],
+     "sets": [],
+     "won": false,
+     "walkover": "(1)"
+    },
+    {
      "date": "2026-11-15",
      "team": "U15 B",
      "teamName": "Hørsholm 2",
@@ -31174,10 +31291,10 @@
      "walkover": ""
     }
    ],
-   "played": 12,
+   "played": 14,
    "won": 7,
-   "lost": 5,
-   "winPct": 58,
+   "lost": 7,
+   "winPct": 50,
    "pointsFor": 317,
    "pointsAgainst": 261,
    "avgPoints": 26.4,
@@ -31185,13 +31302,13 @@
    "setsWon": 15,
    "setsLost": 10,
    "byDiscipline": {
-    "S": {
-     "played": 6,
-     "won": 3
-    },
     "D": {
-     "played": 6,
+     "played": 7,
      "won": 4
+    },
+    "S": {
+     "played": 7,
+     "won": 3
     }
    },
    "clubMember": true,
@@ -34739,6 +34856,57 @@
      "date": "2026-12-06",
      "team": "U15 B",
      "teamName": "Hørsholm 2",
+     "opponentTeam": "Hillerød 1",
+     "matchID": "514341",
+     "discipline": "1. D",
+     "partner": [
+      "Birk Lund Dujardin"
+     ],
+     "opponents": [
+      "Erik Heinfelt Sørensen",
+      "Matti Juul Bojko Sarring"
+     ],
+     "sets": [],
+     "won": false,
+     "walkover": "(1)"
+    },
+    {
+     "date": "2026-12-06",
+     "team": "U15 B",
+     "teamName": "Hørsholm 2",
+     "opponentTeam": "Hillerød 1",
+     "matchID": "514341",
+     "discipline": "2. D",
+     "partner": [
+      "William Vedsted Nørrelund"
+     ],
+     "opponents": [
+      "Matti Juul Bojko Sarring",
+      "Felix Hartmann-Andersen"
+     ],
+     "sets": [],
+     "won": false,
+     "walkover": "(1)"
+    },
+    {
+     "date": "2026-12-06",
+     "team": "U15 B",
+     "teamName": "Hørsholm 2",
+     "opponentTeam": "Hillerød 1",
+     "matchID": "514341",
+     "discipline": "2. S",
+     "partner": [],
+     "opponents": [
+      "William Rejkjær Hjorth"
+     ],
+     "sets": [],
+     "won": false,
+     "walkover": "(1)"
+    },
+    {
+     "date": "2026-12-06",
+     "team": "U15 B",
+     "teamName": "Hørsholm 2",
      "opponentTeam": "Frederikssund 1",
      "matchID": "514342",
      "discipline": "1. D",
@@ -35067,10 +35235,10 @@
      "walkover": ""
     }
    ],
-   "played": 12,
+   "played": 15,
    "won": 7,
-   "lost": 5,
-   "winPct": 58,
+   "lost": 8,
+   "winPct": 47,
    "pointsFor": 404,
    "pointsAgainst": 360,
    "avgPoints": 36.7,
@@ -35079,11 +35247,11 @@
    "setsLost": 12,
    "byDiscipline": {
     "D": {
-     "played": 8,
+     "played": 10,
      "won": 4
     },
     "S": {
-     "played": 4,
+     "played": 5,
      "won": 3
     }
    },
@@ -44016,6 +44184,42 @@
    "adult": false,
    "games": [
     {
+     "date": "2026-12-06",
+     "team": "U15 B",
+     "teamName": "Hørsholm 2",
+     "opponentTeam": "Hillerød 1",
+     "matchID": "514341",
+     "discipline": "4. D",
+     "partner": [
+      "Carl Grønfeldt"
+     ],
+     "opponents": [
+      "Malthe Eldrup Mortensen",
+      "Felix Hartmann-Andersen"
+     ],
+     "sets": [],
+     "won": false,
+     "walkover": "(1)"
+    },
+    {
+     "date": "2026-12-06",
+     "team": "U15 B",
+     "teamName": "Hørsholm 2",
+     "opponentTeam": "Hillerød 1",
+     "matchID": "514341",
+     "discipline": "2. D",
+     "partner": [
+      "Oliver Vedsted Nørrelund"
+     ],
+     "opponents": [
+      "Matti Juul Bojko Sarring",
+      "Felix Hartmann-Andersen"
+     ],
+     "sets": [],
+     "won": false,
+     "walkover": "(1)"
+    },
+    {
      "date": "2026-11-15",
      "team": "U15 B",
      "teamName": "Hørsholm 2",
@@ -44070,9 +44274,9 @@
      "walkover": ""
     }
    ],
-   "played": 2,
+   "played": 4,
    "won": 0,
-   "lost": 2,
+   "lost": 4,
    "winPct": 0,
    "pointsFor": 32,
    "pointsAgainst": 60,
@@ -44082,7 +44286,7 @@
    "setsLost": 4,
    "byDiscipline": {
     "D": {
-     "played": 2,
+     "played": 4,
      "won": 0
     }
    },

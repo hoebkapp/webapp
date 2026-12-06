@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T12:59:49+00:00",
+  "updated": "2026-12-06T13:15:33+00:00",
   "season": "2026",
   "clubID": "1151",
   "source": "badmintonplayer.dk",
@@ -14718,6 +14718,17 @@
         },
         {
           "pos": "3",
+          "team": "Hillerød 1",
+          "teamID": "124563",
+          "isUs": false,
+          "played": "5",
+          "won": "2",
+          "score": "23-17",
+          "sets": "50-38",
+          "points": "10"
+        },
+        {
+          "pos": "4",
           "team": "Virum 1",
           "teamID": "124568",
           "isUs": false,
@@ -14728,7 +14739,7 @@
           "points": "10"
         },
         {
-          "pos": "4",
+          "pos": "5",
           "team": "Herlev/Hjorten 1",
           "teamID": "124565",
           "isUs": false,
@@ -14739,25 +14750,14 @@
           "points": "7"
         },
         {
-          "pos": "5",
-          "team": "Hillerød 1",
-          "teamID": "124563",
-          "isUs": false,
-          "played": "4",
-          "won": "1",
-          "score": "15-17",
-          "sets": "34-38",
-          "points": "6"
-        },
-        {
           "pos": "6",
           "team": "Hørsholm 2",
           "teamID": "124566",
           "isUs": true,
-          "played": "5",
+          "played": "6",
           "won": "1",
-          "score": "12-28",
-          "sets": "34-61",
+          "score": "12-36",
+          "sets": "34-77",
           "points": "6"
         },
         {
@@ -15956,14 +15956,191 @@
           "opponent": "Hillerød 1",
           "organiser": "Frederikssund",
           "venue": "Frederikssundhallen",
-          "result": null,
-          "points": null,
-          "outcome": null,
-          "walkover": "",
-          "played": false,
+          "result": "8-0",
+          "points": "4-0",
+          "outcome": "T",
+          "walkover": "Afb.",
+          "played": true,
           "matchID": "514341",
           "url": "https://badmintonplayer.dk/DBF/HoldTurnering/Stilling/#5,2026,19102,5,10,,514341,1151,",
-          "games": [],
+          "games": [
+            {
+              "discipline": "1. D",
+              "home": [
+                {
+                  "id": "356712",
+                  "name": "Erik Heinfelt Sørensen"
+                },
+                {
+                  "id": "324841",
+                  "name": "Matti Juul Bojko Sarring"
+                }
+              ],
+              "away": [
+                {
+                  "id": "335593",
+                  "name": "Oliver Vedsted Nørrelund"
+                },
+                {
+                  "id": "352483",
+                  "name": "Birk Lund Dujardin"
+                }
+              ],
+              "sets": [],
+              "winner": "home",
+              "walkover": "(1)"
+            },
+            {
+              "discipline": "4. D",
+              "home": [
+                {
+                  "id": "347204",
+                  "name": "Malthe Eldrup Mortensen"
+                },
+                {
+                  "id": "317695",
+                  "name": "Felix Hartmann-Andersen"
+                }
+              ],
+              "away": [
+                {
+                  "id": "335592",
+                  "name": "William Vedsted Nørrelund"
+                },
+                {
+                  "id": "346992",
+                  "name": "Carl Grønfeldt"
+                }
+              ],
+              "sets": [],
+              "winner": "home",
+              "walkover": "(1)"
+            },
+            {
+              "discipline": "2. D",
+              "home": [
+                {
+                  "id": "324841",
+                  "name": "Matti Juul Bojko Sarring"
+                },
+                {
+                  "id": "317695",
+                  "name": "Felix Hartmann-Andersen"
+                }
+              ],
+              "away": [
+                {
+                  "id": "335593",
+                  "name": "Oliver Vedsted Nørrelund"
+                },
+                {
+                  "id": "335592",
+                  "name": "William Vedsted Nørrelund"
+                }
+              ],
+              "sets": [],
+              "winner": "home",
+              "walkover": "(1)"
+            },
+            {
+              "discipline": "3. D",
+              "home": [
+                {
+                  "id": "356712",
+                  "name": "Erik Heinfelt Sørensen"
+                },
+                {
+                  "id": "335304",
+                  "name": "William Rejkjær Hjorth"
+                }
+              ],
+              "away": [
+                {
+                  "id": "352483",
+                  "name": "Birk Lund Dujardin"
+                },
+                {
+                  "id": "362142",
+                  "name": "Maximilian Vessel Nielsen"
+                }
+              ],
+              "sets": [],
+              "winner": "home",
+              "walkover": "(1)"
+            },
+            {
+              "discipline": "1. S",
+              "home": [
+                {
+                  "id": "347204",
+                  "name": "Malthe Eldrup Mortensen"
+                }
+              ],
+              "away": [
+                {
+                  "id": "352483",
+                  "name": "Birk Lund Dujardin"
+                }
+              ],
+              "sets": [],
+              "winner": "home",
+              "walkover": "(1)"
+            },
+            {
+              "discipline": "2. S",
+              "home": [
+                {
+                  "id": "335304",
+                  "name": "William Rejkjær Hjorth"
+                }
+              ],
+              "away": [
+                {
+                  "id": "335593",
+                  "name": "Oliver Vedsted Nørrelund"
+                }
+              ],
+              "sets": [],
+              "winner": "home",
+              "walkover": "(1)"
+            },
+            {
+              "discipline": "3. S",
+              "home": [
+                {
+                  "id": "324841",
+                  "name": "Matti Juul Bojko Sarring"
+                }
+              ],
+              "away": [
+                {
+                  "id": "362142",
+                  "name": "Maximilian Vessel Nielsen"
+                }
+              ],
+              "sets": [],
+              "winner": "home",
+              "walkover": "(1)"
+            },
+            {
+              "discipline": "4. S",
+              "home": [
+                {
+                  "id": "317695",
+                  "name": "Felix Hartmann-Andersen"
+                }
+              ],
+              "away": [
+                {
+                  "id": "346992",
+                  "name": "Carl Grønfeldt"
+                }
+              ],
+              "sets": [],
+              "winner": "home",
+              "walkover": "(1)"
+            }
+          ],
           "travel": {
             "min": 42,
             "km": 38,
@@ -16290,13 +16467,24 @@
         {
           "id": "335593",
           "name": "Oliver Vedsted Nørrelund",
-          "games": 12,
+          "games": 15,
           "won": 7,
           "disciplines": [
             "D",
             "S"
           ],
           "url": "https://badmintonplayer.dk/DBF/Spiller/VisSpiller/#335593"
+        },
+        {
+          "id": "346992",
+          "name": "Carl Grønfeldt",
+          "games": 9,
+          "won": 2,
+          "disciplines": [
+            "D",
+            "S"
+          ],
+          "url": "https://badmintonplayer.dk/DBF/Spiller/VisSpiller/#346992"
         },
         {
           "id": "337844",
@@ -16321,26 +16509,26 @@
           "url": "https://badmintonplayer.dk/DBF/Spiller/VisSpiller/#357481"
         },
         {
-          "id": "346992",
-          "name": "Carl Grønfeldt",
-          "games": 7,
-          "won": 2,
-          "disciplines": [
-            "D",
-            "S"
-          ],
-          "url": "https://badmintonplayer.dk/DBF/Spiller/VisSpiller/#346992"
-        },
-        {
           "id": "362142",
           "name": "Maximilian Vessel Nielsen",
-          "games": 6,
+          "games": 8,
           "won": 1,
           "disciplines": [
             "D",
             "S"
           ],
           "url": "https://badmintonplayer.dk/DBF/Spiller/VisSpiller/#362142"
+        },
+        {
+          "id": "352483",
+          "name": "Birk Lund Dujardin",
+          "games": 4,
+          "won": 0,
+          "disciplines": [
+            "D",
+            "S"
+          ],
+          "url": "https://badmintonplayer.dk/DBF/Spiller/VisSpiller/#352483"
         },
         {
           "id": "346993",
@@ -16356,22 +16544,12 @@
         {
           "id": "335592",
           "name": "William Vedsted Nørrelund",
-          "games": 2,
+          "games": 4,
           "won": 0,
           "disciplines": [
             "D"
           ],
           "url": "https://badmintonplayer.dk/DBF/Spiller/VisSpiller/#335592"
-        },
-        {
-          "id": "352483",
-          "name": "Birk Lund Dujardin",
-          "games": 1,
-          "won": 0,
-          "disciplines": [
-            "D"
-          ],
-          "url": "https://badmintonplayer.dk/DBF/Spiller/VisSpiller/#352483"
         }
       ]
     },
