@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T11:33:17Z",
+ "updated": "2026-12-06T06:33:28Z",
  "club": "1151",
  "tournaments": [
   {
@@ -13,6 +13,14 @@
     "invitation"
    ],
    "classes": [
+    [
+     "123776",
+     "U17/U19 Bxtra"
+    ],
+    [
+     "123777",
+     "U17/U19 Cxtra"
+    ],
     [
      "122061",
      "E-M*-række"
@@ -105,7 +113,7 @@
      "cls": "U17/U19 X"
     }
    ],
-   "regAt": "2026-12-05T06:33:25Z"
+   "regAt": "2026-12-06T06:33:28Z"
   },
   {
    "id": "115718",
@@ -971,7 +979,7 @@
      "cls": "U11 D"
     }
    ],
-   "regAt": "2026-12-05T06:33:25Z"
+   "regAt": "2026-12-06T06:33:28Z"
   },
   {
    "id": "116278",
@@ -1231,7 +1239,7 @@
      "cls": "U15 C"
     }
    ],
-   "regAt": "2026-12-05T06:33:25Z"
+   "regAt": "2026-12-06T06:33:28Z"
   },
   {
    "id": "117606",
@@ -1297,7 +1305,7 @@
      "cls": "U09 D"
     }
    ],
-   "regAt": "2026-12-05T06:33:25Z"
+   "regAt": "2026-12-06T06:33:28Z"
   },
   {
    "id": "119380",
@@ -1395,7 +1403,122 @@
      "cls": "U15 A"
     }
    ],
-   "regAt": "2026-12-05T06:33:25Z"
+   "regAt": "2026-12-06T06:33:28Z"
+  },
+  {
+   "id": "115827",
+   "name": "Toksværd",
+   "start": "2026-12-27",
+   "end": "2026-12-27",
+   "deadline": "2026-12-10",
+   "links": [
+    "invitation",
+    "program",
+    "resultater",
+    "tilmelding"
+   ],
+   "classes": [
+    [
+     "115827",
+     "U13 A"
+    ],
+    [
+     "115828",
+     "U13 B"
+    ],
+    [
+     "115829",
+     "U13 C"
+    ],
+    [
+     "115830",
+     "U13 D"
+    ],
+    [
+     "115831",
+     "U15 A"
+    ],
+    [
+     "115832",
+     "U15 B"
+    ],
+    [
+     "115833",
+     "U15 C"
+    ],
+    [
+     "115834",
+     "U15 D"
+    ]
+   ],
+   "url": "https://www.badmintonplayer.dk/DBF/Turnering/VisResultater/#115827,-8",
+   "regUrl": "https://www.badmintonplayer.dk/DBF/Turnering/DeltagerListe/115827",
+   "program": false,
+   "players": [],
+   "matches": [],
+   "regs": [
+    {
+     "ev": "Herresingle",
+     "players": [
+      {
+       "id": "352483",
+       "name": "Birk Lund Dujardin",
+       "club": "Hørsholm",
+       "us": true
+      }
+     ],
+     "cls": "U15 A"
+    },
+    {
+     "ev": "Herresingle",
+     "players": [
+      {
+       "id": "320930",
+       "name": "Julius Tolsøe",
+       "club": "Hørsholm",
+       "us": true
+      }
+     ],
+     "cls": "U15 A"
+    },
+    {
+     "ev": "Herredouble",
+     "players": [
+      {
+       "id": "336870",
+       "name": "Aleksander Stæhr",
+       "club": "Lillerød",
+       "us": false
+      },
+      {
+       "id": "352483",
+       "name": "Birk Lund Dujardin",
+       "club": "Hørsholm",
+       "us": true
+      }
+     ],
+     "cls": "U15 A"
+    },
+    {
+     "ev": "Mixdouble",
+     "players": [
+      {
+       "id": "319935",
+       "name": "Jasmina Phakinee Sorheng",
+       "club": "Værløse",
+       "us": false
+      },
+      {
+       "id": "320930",
+       "name": "Julius Tolsøe",
+       "club": "Hørsholm",
+       "us": true
+      }
+     ],
+     "cls": "U15 A"
+    }
+   ],
+   "regAt": "2026-12-06T06:33:28Z"
   }
  ]
 }
