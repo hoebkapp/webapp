@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T06:29:51+00:00",
+  "updated": "2026-12-06T08:15:31+00:00",
   "season": "2026",
   "clubID": "1151",
   "source": "badmintonplayer.dk",
@@ -20512,6 +20512,17 @@
         },
         {
           "pos": "5",
+          "team": "Farum 2",
+          "teamID": "122519",
+          "isUs": false,
+          "played": "6",
+          "won": "3",
+          "score": "33-45",
+          "sets": "74-84",
+          "points": "7"
+        },
+        {
+          "pos": "6",
           "team": "Humlebæk 3",
           "teamID": "122520",
           "isUs": false,
@@ -20522,26 +20533,15 @@
           "points": "7"
         },
         {
-          "pos": "6",
+          "pos": "7",
           "team": "Frederikssund/Jyllinge",
           "teamID": "122523",
           "isUs": false,
-          "played": "5",
+          "played": "6",
           "won": "2",
-          "score": "27-38",
-          "sets": "54-78",
-          "points": "6"
-        },
-        {
-          "pos": "7",
-          "team": "Farum 2",
-          "teamID": "122519",
-          "isUs": false,
-          "played": "5",
-          "won": "2",
-          "score": "26-39",
-          "sets": "60-75",
-          "points": "5"
+          "score": "33-45",
+          "sets": "63-92",
+          "points": "7"
         },
         {
           "pos": "8",
