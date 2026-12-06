@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T13:15:33+00:00",
+  "updated": "2026-12-06T13:45:39+00:00",
   "season": "2026",
   "clubID": "1151",
   "source": "badmintonplayer.dk",
@@ -23255,10 +23255,21 @@
       "name": "Hørsholm",
       "pulje": "4 Spillere A-række Pulje 1",
       "label": "4 Spillere A-række",
-      "position": "3",
+      "position": "1",
       "standing": [
         {
           "pos": "1",
+          "team": "Hørsholm",
+          "teamID": "124301",
+          "isUs": true,
+          "played": "3",
+          "won": "2",
+          "score": "15-3",
+          "sets": "30-7",
+          "points": "5"
+        },
+        {
+          "pos": "2",
           "team": "Team Nordkysten",
           "teamID": "124299",
           "isUs": false,
@@ -23269,7 +23280,7 @@
           "points": "4"
         },
         {
-          "pos": "2",
+          "pos": "3",
           "team": "Dianalund BK",
           "teamID": "124300",
           "isUs": false,
@@ -23278,17 +23289,6 @@
           "score": "11-13",
           "sets": "22-29",
           "points": "4"
-        },
-        {
-          "pos": "3",
-          "team": "Hørsholm",
-          "teamID": "124301",
-          "isUs": true,
-          "played": "2",
-          "won": "1",
-          "score": "9-3",
-          "sets": "18-7",
-          "points": "3"
         },
         {
           "pos": "4",
@@ -23306,10 +23306,10 @@
           "team": "Greve 2",
           "teamID": "124298",
           "isUs": false,
-          "played": "2",
+          "played": "3",
           "won": "0",
-          "score": "2-10",
-          "sets": "9-22",
+          "score": "2-16",
+          "sets": "9-34",
           "points": "0"
         }
       ],
@@ -23653,14 +23653,117 @@
           "opponent": "Greve 2",
           "organiser": "Hørsholm",
           "venue": "Hørsholm Badminton Hal 1-2",
-          "result": null,
-          "points": null,
-          "outcome": null,
-          "walkover": "",
-          "played": false,
+          "result": "6-0",
+          "points": "2-0",
+          "outcome": "V",
+          "walkover": "Afb.",
+          "played": true,
           "matchID": "513115",
           "url": "https://badmintonplayer.dk/DBF/HoldTurnering/Stilling/#5,2026,19068,9,10,,513115,1151,",
-          "games": [],
+          "games": [
+            {
+              "discipline": "1. D",
+              "home": [
+                {
+                  "id": "11745",
+                  "name": "Steffen Bille Rannes"
+                },
+                {
+                  "id": "355614",
+                  "name": "Kent bisgaard"
+                }
+              ],
+              "away": [],
+              "sets": [],
+              "winner": "home",
+              "walkover": ""
+            },
+            {
+              "discipline": "2. D",
+              "home": [
+                {
+                  "id": "9643",
+                  "name": "Kim Eriksen"
+                },
+                {
+                  "id": "7157",
+                  "name": "Per Viuff Christensen"
+                }
+              ],
+              "away": [],
+              "sets": [],
+              "winner": "home",
+              "walkover": ""
+            },
+            {
+              "discipline": "3. D",
+              "home": [
+                {
+                  "id": "11745",
+                  "name": "Steffen Bille Rannes"
+                },
+                {
+                  "id": "9643",
+                  "name": "Kim Eriksen"
+                }
+              ],
+              "away": [],
+              "sets": [],
+              "winner": "home",
+              "walkover": ""
+            },
+            {
+              "discipline": "4. D",
+              "home": [
+                {
+                  "id": "355614",
+                  "name": "Kent bisgaard"
+                },
+                {
+                  "id": "7157",
+                  "name": "Per Viuff Christensen"
+                }
+              ],
+              "away": [],
+              "sets": [],
+              "winner": "home",
+              "walkover": ""
+            },
+            {
+              "discipline": "5. D",
+              "home": [
+                {
+                  "id": "11745",
+                  "name": "Steffen Bille Rannes"
+                },
+                {
+                  "id": "7157",
+                  "name": "Per Viuff Christensen"
+                }
+              ],
+              "away": [],
+              "sets": [],
+              "winner": "home",
+              "walkover": ""
+            },
+            {
+              "discipline": "6. D",
+              "home": [
+                {
+                  "id": "355614",
+                  "name": "Kent bisgaard"
+                },
+                {
+                  "id": "9643",
+                  "name": "Kim Eriksen"
+                }
+              ],
+              "away": [],
+              "sets": [],
+              "winner": "home",
+              "walkover": ""
+            }
+          ],
           "travel": {
             "min": 0,
             "km": 0,
@@ -23699,6 +23802,26 @@
       ],
       "players": [
         {
+          "id": "355614",
+          "name": "Kent bisgaard",
+          "games": 6,
+          "won": 4,
+          "disciplines": [
+            "D"
+          ],
+          "url": "https://badmintonplayer.dk/DBF/Spiller/VisSpiller/#355614"
+        },
+        {
+          "id": "9643",
+          "name": "Kim Eriksen",
+          "games": 6,
+          "won": 5,
+          "disciplines": [
+            "D"
+          ],
+          "url": "https://badmintonplayer.dk/DBF/Spiller/VisSpiller/#9643"
+        },
+        {
           "id": "314546",
           "name": "Andreas Tønnesen",
           "games": 3,
@@ -23709,26 +23832,6 @@
           "url": "https://badmintonplayer.dk/DBF/Spiller/VisSpiller/#314546"
         },
         {
-          "id": "355614",
-          "name": "Kent bisgaard",
-          "games": 3,
-          "won": 1,
-          "disciplines": [
-            "D"
-          ],
-          "url": "https://badmintonplayer.dk/DBF/Spiller/VisSpiller/#355614"
-        },
-        {
-          "id": "9643",
-          "name": "Kim Eriksen",
-          "games": 3,
-          "won": 2,
-          "disciplines": [
-            "D"
-          ],
-          "url": "https://badmintonplayer.dk/DBF/Spiller/VisSpiller/#9643"
-        },
-        {
           "id": "158737",
           "name": "Michael Schutt Nielsen",
           "games": 3,
@@ -23737,6 +23840,26 @@
             "D"
           ],
           "url": "https://badmintonplayer.dk/DBF/Spiller/VisSpiller/#158737"
+        },
+        {
+          "id": "7157",
+          "name": "Per Viuff Christensen",
+          "games": 3,
+          "won": 3,
+          "disciplines": [
+            "D"
+          ],
+          "url": "https://badmintonplayer.dk/DBF/Spiller/VisSpiller/#7157"
+        },
+        {
+          "id": "11745",
+          "name": "Steffen Bille Rannes",
+          "games": 3,
+          "won": 3,
+          "disciplines": [
+            "D"
+          ],
+          "url": "https://badmintonplayer.dk/DBF/Spiller/VisSpiller/#11745"
         }
       ]
     }

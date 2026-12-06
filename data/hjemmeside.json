@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T13:15:33+00:00",
+ "updated": "2026-12-06T13:45:39+00:00",
  "season": "2026",
  "app": "https://app.hoebk.dk/",
  "teams": 15,
@@ -25,17 +25,6 @@
    "listedHome": true,
    "venue": "Køge Nord Sports Center",
    "url": "https://badmintonplayer.dk/DBF/HoldTurnering/Stilling/#5,2026,19106,5,8,,516375,1151,"
-  },
-  {
-   "team": "4 Spillere A-række",
-   "club": "Hørsholm",
-   "date": "2026-12-06",
-   "time": "14:00",
-   "opponent": "Greve 2",
-   "home": true,
-   "listedHome": true,
-   "venue": "Hørsholm Badminton Hal 1-2",
-   "url": "https://badmintonplayer.dk/DBF/HoldTurnering/Stilling/#5,2026,19068,9,10,,513115,1151,"
   },
   {
    "team": "U15 A",
@@ -91,9 +80,34 @@
    "listedHome": true,
    "venue": "HBH Hallen 4-6",
    "url": "https://badmintonplayer.dk/DBF/HoldTurnering/Stilling/#5,2026,19079,3,10,,513413,1151,"
+  },
+  {
+   "team": "Serie 2",
+   "club": "Hørsholm 2",
+   "date": "2027-01-16",
+   "time": "13:00",
+   "opponent": "Ølstykke 2",
+   "home": true,
+   "listedHome": true,
+   "venue": "Hørsholm Badminton Hal",
+   "url": "https://badmintonplayer.dk/DBF/HoldTurnering/Stilling/#5,2026,18931,1,10,,509699,1151,"
   }
  ],
  "results": [
+  {
+   "team": "4 Spillere A-række",
+   "club": "Hørsholm",
+   "date": "2026-12-06",
+   "time": "14:00",
+   "opponent": "Greve 2",
+   "home": true,
+   "listedHome": true,
+   "venue": "Hørsholm Badminton Hal 1-2",
+   "url": "https://badmintonplayer.dk/DBF/HoldTurnering/Stilling/#5,2026,19068,9,10,,513115,1151,",
+   "result": "6-0",
+   "outcome": "V",
+   "walkover": "Afb."
+  },
   {
    "team": "U15 B",
    "club": "Hørsholm 2",
@@ -190,20 +204,6 @@
    "url": "https://badmintonplayer.dk/DBF/HoldTurnering/Stilling/#5,2026,18972,16,19,,510518,1151,",
    "result": "6-6",
    "outcome": "U",
-   "walkover": ""
-  },
-  {
-   "team": "MOT 4+4 Elite/Mester",
-   "club": "Hørsholm 2",
-   "date": "2026-11-22",
-   "time": "10:00",
-   "opponent": "Hareskov 2",
-   "home": true,
-   "listedHome": true,
-   "venue": "Hørsholm Badminton Hal 1-4",
-   "url": "https://badmintonplayer.dk/DBF/HoldTurnering/Stilling/#5,2026,18971,16,19,,510462,1151,",
-   "result": "2-10",
-   "outcome": "T",
    "walkover": ""
   }
  ]
