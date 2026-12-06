@@ -108,6 +108,10 @@
   ],
   "122061": [
    {
+    "d": "2026-12-06",
+    "t": "Nye rækker: U17/U19 Bxtra"
+   },
+   {
     "d": "2026-12-04",
     "t": "Deltagerlisten er offentliggjort"
    },
@@ -372,6 +376,10 @@
   ],
   "119514": [
    {
+    "d": "2026-12-06",
+    "t": "Navnet er ændret til VICTOR LMU, Højbjerg: U10 - U18 A-rækker"
+   },
+   {
     "d": "2026-12-01",
     "t": "Invitationen er lagt ud"
    },
@@ -382,6 +390,10 @@
   ],
   "119515": [
    {
+    "d": "2026-12-06",
+    "t": "Navnet er ændret til VICTOR LMU, Højbjerg: U10 - U18 B-rækker"
+   },
+   {
     "d": "2026-12-01",
     "t": "Invitationen er lagt ud"
    },
@@ -391,6 +403,10 @@
    }
   ],
   "119524": [
+   {
+    "d": "2026-12-06",
+    "t": "Navnet er ændret til VICTOR LMU, Højbjerg: U14 - U16 E-rækker"
+   },
    {
     "d": "2026-12-01",
     "t": "Invitationen er lagt ud"
@@ -410,6 +426,10 @@
   ],
   "119518": [
    {
+    "d": "2026-12-06",
+    "t": "Navnet er ændret til VICTOR LMU, Højbjerg: U12 - U18 M-rækker"
+   },
+   {
     "d": "2026-12-01",
     "t": "Invitationen er lagt ud"
    },
@@ -420,6 +440,10 @@
   ],
   "119513": [
    {
+    "d": "2026-12-06",
+    "t": "Navnet er ændret til VICTOR LMU, Højbjerg: U8 D-række"
+   },
+   {
     "d": "2026-12-01",
     "t": "Invitationen er lagt ud"
    },
@@ -429,6 +453,10 @@
    }
   ],
   "119516": [
+   {
+    "d": "2026-12-06",
+    "t": "Navnet er ændret til VICTOR LMU, Højbjerg: U10 - U18 CD-rækker"
+   },
    {
     "d": "2026-12-01",
     "t": "Invitationen er lagt ud"
@@ -1746,5 +1774,5 @@
   "x456c6b3ee4": "118959",
   "123656": "x3d9185f66b"
  },
- "updated": "2026-12-05T21:46:40+00:00"
+ "updated": "2026-12-06T05:22:36+00:00"
 }

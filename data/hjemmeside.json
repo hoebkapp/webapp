@@ -1,20 +1,9 @@
 {
- "updated": "2026-12-05T18:15:25+00:00",
+ "updated": "2026-12-06T05:22:30+00:00",
  "season": "2026",
  "app": "https://app.hoebk.dk/",
  "teams": 15,
  "upcoming": [
-  {
-   "team": "Serie 2",
-   "club": "Hørsholm 2",
-   "date": "2026-12-05",
-   "time": "13:00",
-   "opponent": "Virum",
-   "home": true,
-   "listedHome": true,
-   "venue": "Hørsholm Badminton Hal",
-   "url": "https://badmintonplayer.dk/DBF/HoldTurnering/Stilling/#5,2026,18931,1,10,,509698,1151,"
-  },
   {
    "team": "MOT 4 spillere Mester",
    "club": "Hørsholm 1",
@@ -91,6 +80,17 @@
    "listedHome": false,
    "venue": "HBH Hallen 4-6",
    "url": "https://badmintonplayer.dk/DBF/HoldTurnering/Stilling/#5,2026,19079,3,10,,513412,1151,"
+  },
+  {
+   "team": "U13 A",
+   "club": "Hørsholm 1",
+   "date": "2027-01-16",
+   "time": "11:30",
+   "opponent": "Værløse 1",
+   "home": false,
+   "listedHome": true,
+   "venue": "Værløsehallerne 8-10",
+   "url": "https://badmintonplayer.dk/DBF/HoldTurnering/Stilling/#5,2026,18975,4,8,,513157,1151,"
   }
  ],
  "results": [
