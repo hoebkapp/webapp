@@ -1697,6 +1697,9 @@
   "min": 129,
   "roadKm": 183
  },
+ "Orleans Masters Super 300": {
+  "abroad": true
+ },
  "Pigetræningsdag i Langeskov d. 14.oktober 2026": {
   "sted": "Langeskov d",
   "lat": 55.3582,
@@ -1707,6 +1710,12 @@
   "roadKm": 171
  },
  "Polish International IS": {
+  "abroad": true
+ },
+ "Polish Open IC": {
+  "abroad": true
+ },
+ "Portugal International IS": {
   "abroad": true
  },
  "Påsketurnering i Havdrup": {
@@ -1982,6 +1991,9 @@
   "roadKm": 425
  },
  "Swedish Youth Games U17": {
+  "abroad": true
+ },
+ "Swiss Open Super 300": {
   "abroad": true
  },
  "Søften": {

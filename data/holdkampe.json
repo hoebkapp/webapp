@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07T19:45:20+00:00",
+  "updated": "2026-12-07T20:21:11+00:00",
   "season": "2026",
   "clubID": "1151",
   "source": "badmintonplayer.dk",
@@ -12867,11 +12867,11 @@
           "team": "Frem - Hellebæk 1",
           "teamID": "122732",
           "isUs": false,
-          "played": "2",
-          "won": "1",
-          "score": "11-13",
-          "sets": "24-29",
-          "points": "3"
+          "played": "3",
+          "won": "2",
+          "score": "22-14",
+          "sets": "46-32",
+          "points": "6"
         },
         {
           "pos": "5",
@@ -12889,10 +12889,10 @@
           "team": "Værløse 5",
           "teamID": "122728",
           "isUs": false,
-          "played": "3",
+          "played": "4",
           "won": "1",
-          "score": "13-23",
-          "sets": "28-49",
+          "score": "14-34",
+          "sets": "31-71",
           "points": "2"
         },
         {
@@ -18882,6 +18882,1503 @@
       ]
     },
     {
+      "name": "Hørsholm 1",
+      "pulje": "U11 C, 5000 (4 spillere) Pulje 1",
+      "label": "U11 C",
+      "position": "3",
+      "standing": [
+        {
+          "pos": "1",
+          "team": "Humlebæk 1",
+          "teamID": "124384",
+          "isUs": false,
+          "played": "4",
+          "won": "4",
+          "score": "27-5",
+          "sets": "55-12",
+          "points": "15"
+        },
+        {
+          "pos": "2",
+          "team": "Slangerup/Skibby 1",
+          "teamID": "124388",
+          "isUs": false,
+          "played": "4",
+          "won": "3",
+          "score": "22-10",
+          "sets": "49-26",
+          "points": "13"
+        },
+        {
+          "pos": "3",
+          "team": "Hørsholm 1",
+          "teamID": "124385",
+          "isUs": true,
+          "played": "4",
+          "won": "3",
+          "score": "17-15",
+          "sets": "35-34",
+          "points": "10"
+        },
+        {
+          "pos": "4",
+          "team": "Lillerød 1",
+          "teamID": "124382",
+          "isUs": false,
+          "played": "4",
+          "won": "2",
+          "score": "17-15",
+          "sets": "36-35",
+          "points": "9"
+        },
+        {
+          "pos": "5",
+          "team": "Badminton Roskilde 2",
+          "teamID": "124387",
+          "isUs": false,
+          "played": "4",
+          "won": "1",
+          "score": "11-21",
+          "sets": "28-44",
+          "points": "5"
+        },
+        {
+          "pos": "6",
+          "team": "Hillerød 2",
+          "teamID": "124383",
+          "isUs": false,
+          "played": "4",
+          "won": "1",
+          "score": "11-21",
+          "sets": "25-45",
+          "points": "4"
+        },
+        {
+          "pos": "7",
+          "team": "Badminton Roskilde 1",
+          "teamID": "124386",
+          "isUs": false,
+          "played": "4",
+          "won": "0",
+          "score": "7-25",
+          "sets": "21-53",
+          "points": "0"
+        }
+      ],
+      "leagueGroupID": "19079",
+      "ageGroupID": "3",
+      "leagueGroupTeamID": "124385",
+      "bpArgs": {
+        "seasonID": "2026",
+        "leagueGroupID": "19079",
+        "ageGroupID": "3",
+        "regionID": "10",
+        "leagueGroupTeamID": "124385",
+        "clubID": "1151",
+        "playerID": ""
+      },
+      "url": "https://badmintonplayer.dk/DBF/HoldTurnering/Stilling/#3,2026,19079,3,10,124385,,1151,",
+      "standingUrl": "https://badmintonplayer.dk/DBF/HoldTurnering/Stilling/#2,2026,19079,3,10,,,1151,",
+      "matches": [
+        {
+          "date": "2026-10-25",
+          "time": "09:00",
+          "home": "Hørsholm 1",
+          "away": "Badminton Roskilde 1",
+          "isHome": true,
+          "opponent": "Badminton Roskilde 1",
+          "organiser": "Hørsholm",
+          "venue": "Hørsholm Badminton Hal 1-4",
+          "result": "6-2",
+          "points": "4-0",
+          "outcome": "V",
+          "walkover": "",
+          "played": true,
+          "matchID": "513400",
+          "url": "https://badmintonplayer.dk/DBF/HoldTurnering/Stilling/#5,2026,19079,3,10,,513400,1151,",
+          "games": [
+            {
+              "discipline": "1. D",
+              "home": [
+                {
+                  "id": "348495",
+                  "name": "Alexander Dahl Plougmann"
+                },
+                {
+                  "id": "350815",
+                  "name": "Cornelius Engen Peetz"
+                }
+              ],
+              "away": [
+                {
+                  "id": "358386",
+                  "name": "Jonathan Kryger"
+                },
+                {
+                  "id": "358281",
+                  "name": "Jonathan Mandrup"
+                }
+              ],
+              "sets": [
+                [
+                  15,
+                  10
+                ],
+                [
+                  15,
+                  11
+                ]
+              ],
+              "winner": "home",
+              "walkover": ""
+            },
+            {
+              "discipline": "4. D",
+              "home": [
+                {
+                  "id": "357024",
+                  "name": "Ella Baldvinsson Frewald"
+                },
+                {
+                  "id": "352440",
+                  "name": "Ethan Jing"
+                }
+              ],
+              "away": [
+                {
+                  "id": "365701",
+                  "name": "Sofie Frederiksen-Serup"
+                },
+                {
+                  "id": "366146",
+                  "name": "Ella Bjerrum Enevoldsen"
+                }
+              ],
+              "sets": [
+                [
+                  15,
+                  9
+                ],
+                [
+                  16,
+                  14
+                ]
+              ],
+              "winner": "home",
+              "walkover": ""
+            },
+            {
+              "discipline": "2. D",
+              "home": [
+                {
+                  "id": "348495",
+                  "name": "Alexander Dahl Plougmann"
+                },
+                {
+                  "id": "352440",
+                  "name": "Ethan Jing"
+                }
+              ],
+              "away": [
+                {
+                  "id": "358386",
+                  "name": "Jonathan Kryger"
+                },
+                {
+                  "id": "365701",
+                  "name": "Sofie Frederiksen-Serup"
+                }
+              ],
+              "sets": [
+                [
+                  15,
+                  6
+                ],
+                [
+                  15,
+                  6
+                ]
+              ],
+              "winner": "home",
+              "walkover": ""
+            },
+            {
+              "discipline": "3. D",
+              "home": [
+                {
+                  "id": "357024",
+                  "name": "Ella Baldvinsson Frewald"
+                },
+                {
+                  "id": "350815",
+                  "name": "Cornelius Engen Peetz"
+                }
+              ],
+              "away": [
+                {
+                  "id": "343963",
+                  "name": "Arthur Høiberg Kruse"
+                },
+                {
+                  "id": "366146",
+                  "name": "Ella Bjerrum Enevoldsen"
+                }
+              ],
+              "sets": [
+                [
+                  15,
+                  9
+                ],
+                [
+                  15,
+                  6
+                ]
+              ],
+              "winner": "home",
+              "walkover": ""
+            },
+            {
+              "discipline": "1. S",
+              "home": [
+                {
+                  "id": "348495",
+                  "name": "Alexander Dahl Plougmann"
+                }
+              ],
+              "away": [
+                {
+                  "id": "343963",
+                  "name": "Arthur Høiberg Kruse"
+                }
+              ],
+              "sets": [
+                [
+                  15,
+                  8
+                ],
+                [
+                  15,
+                  11
+                ]
+              ],
+              "winner": "home",
+              "walkover": ""
+            },
+            {
+              "discipline": "2. S",
+              "home": [
+                {
+                  "id": "350815",
+                  "name": "Cornelius Engen Peetz"
+                }
+              ],
+              "away": [
+                {
+                  "id": "358281",
+                  "name": "Jonathan Mandrup"
+                }
+              ],
+              "sets": [
+                [
+                  10,
+                  15
+                ],
+                [
+                  11,
+                  15
+                ]
+              ],
+              "winner": "away",
+              "walkover": ""
+            },
+            {
+              "discipline": "3. S",
+              "home": [
+                {
+                  "id": "357024",
+                  "name": "Ella Baldvinsson Frewald"
+                }
+              ],
+              "away": [
+                {
+                  "id": "358386",
+                  "name": "Jonathan Kryger"
+                }
+              ],
+              "sets": [
+                [
+                  15,
+                  17
+                ],
+                [
+                  13,
+                  15
+                ]
+              ],
+              "winner": "away",
+              "walkover": ""
+            },
+            {
+              "discipline": "4. S",
+              "home": [
+                {
+                  "id": "352440",
+                  "name": "Ethan Jing"
+                }
+              ],
+              "away": [
+                {
+                  "id": "365701",
+                  "name": "Sofie Frederiksen-Serup"
+                }
+              ],
+              "sets": [
+                [
+                  15,
+                  11
+                ],
+                [
+                  15,
+                  10
+                ]
+              ],
+              "winner": "home",
+              "walkover": ""
+            }
+          ],
+          "travel": {
+            "min": 0,
+            "km": 0,
+            "precision": "hal",
+            "lat": 55.8783,
+            "lon": 12.5167,
+            "query": "Hørsholm Badminton Hal, Hørsholm"
+          }
+        },
+        {
+          "date": "2026-10-25",
+          "time": "10:30",
+          "home": "Slangerup/Skibby 1",
+          "away": "Hørsholm 1",
+          "isHome": false,
+          "opponent": "Slangerup/Skibby 1",
+          "organiser": "Hørsholm",
+          "venue": "Hørsholm Badminton Hal 1-4",
+          "result": "3-5",
+          "points": "1-3",
+          "outcome": "V",
+          "walkover": "",
+          "played": true,
+          "matchID": "513402",
+          "url": "https://badmintonplayer.dk/DBF/HoldTurnering/Stilling/#5,2026,19079,3,10,,513402,1151,",
+          "games": [
+            {
+              "discipline": "1. D",
+              "home": [
+                {
+                  "id": "336204",
+                  "name": "Johan Skov Andersen"
+                },
+                {
+                  "id": "341815",
+                  "name": "Valdemar Birkjær"
+                }
+              ],
+              "away": [
+                {
+                  "id": "348495",
+                  "name": "Alexander Dahl Plougmann"
+                },
+                {
+                  "id": "350815",
+                  "name": "Cornelius Engen Peetz"
+                }
+              ],
+              "sets": [
+                [
+                  15,
+                  12
+                ],
+                [
+                  14,
+                  16
+                ],
+                [
+                  13,
+                  15
+                ]
+              ],
+              "winner": "away",
+              "walkover": ""
+            },
+            {
+              "discipline": "4. D",
+              "home": [
+                {
+                  "id": "359981",
+                  "name": "Aldin George"
+                },
+                {
+                  "id": "352925",
+                  "name": "Edwin Eldhose"
+                }
+              ],
+              "away": [
+                {
+                  "id": "352440",
+                  "name": "Ethan Jing"
+                },
+                {
+                  "id": "357024",
+                  "name": "Ella Baldvinsson Frewald"
+                }
+              ],
+              "sets": [
+                [
+                  15,
+                  13
+                ],
+                [
+                  15,
+                  5
+                ]
+              ],
+              "winner": "home",
+              "walkover": ""
+            },
+            {
+              "discipline": "2. D",
+              "home": [
+                {
+                  "id": "341815",
+                  "name": "Valdemar Birkjær"
+                },
+                {
+                  "id": "352925",
+                  "name": "Edwin Eldhose"
+                }
+              ],
+              "away": [
+                {
+                  "id": "357024",
+                  "name": "Ella Baldvinsson Frewald"
+                },
+                {
+                  "id": "350815",
+                  "name": "Cornelius Engen Peetz"
+                }
+              ],
+              "sets": [
+                [
+                  15,
+                  17
+                ],
+                [
+                  8,
+                  15
+                ]
+              ],
+              "winner": "away",
+              "walkover": ""
+            },
+            {
+              "discipline": "3. D",
+              "home": [
+                {
+                  "id": "359981",
+                  "name": "Aldin George"
+                },
+                {
+                  "id": "336204",
+                  "name": "Johan Skov Andersen"
+                }
+              ],
+              "away": [
+                {
+                  "id": "348495",
+                  "name": "Alexander Dahl Plougmann"
+                },
+                {
+                  "id": "352440",
+                  "name": "Ethan Jing"
+                }
+              ],
+              "sets": [
+                [
+                  18,
+                  16
+                ],
+                [
+                  7,
+                  15
+                ],
+                [
+                  20,
+                  18
+                ]
+              ],
+              "winner": "home",
+              "walkover": ""
+            },
+            {
+              "discipline": "1. S",
+              "home": [
+                {
+                  "id": "336204",
+                  "name": "Johan Skov Andersen"
+                }
+              ],
+              "away": [
+                {
+                  "id": "348495",
+                  "name": "Alexander Dahl Plougmann"
+                }
+              ],
+              "sets": [
+                [
+                  8,
+                  15
+                ],
+                [
+                  15,
+                  12
+                ],
+                [
+                  17,
+                  19
+                ]
+              ],
+              "winner": "away",
+              "walkover": ""
+            },
+            {
+              "discipline": "2. S",
+              "home": [
+                {
+                  "id": "341815",
+                  "name": "Valdemar Birkjær"
+                }
+              ],
+              "away": [
+                {
+                  "id": "350815",
+                  "name": "Cornelius Engen Peetz"
+                }
+              ],
+              "sets": [
+                [
+                  15,
+                  3
+                ],
+                [
+                  14,
+                  16
+                ],
+                [
+                  13,
+                  15
+                ]
+              ],
+              "winner": "away",
+              "walkover": ""
+            },
+            {
+              "discipline": "3. S",
+              "home": [
+                {
+                  "id": "352925",
+                  "name": "Edwin Eldhose"
+                }
+              ],
+              "away": [
+                {
+                  "id": "357024",
+                  "name": "Ella Baldvinsson Frewald"
+                }
+              ],
+              "sets": [
+                [
+                  15,
+                  9
+                ],
+                [
+                  15,
+                  8
+                ]
+              ],
+              "winner": "home",
+              "walkover": ""
+            },
+            {
+              "discipline": "4. S",
+              "home": [
+                {
+                  "id": "359981",
+                  "name": "Aldin George"
+                }
+              ],
+              "away": [
+                {
+                  "id": "352440",
+                  "name": "Ethan Jing"
+                }
+              ],
+              "sets": [
+                [
+                  13,
+                  15
+                ],
+                [
+                  12,
+                  15
+                ]
+              ],
+              "winner": "away",
+              "walkover": ""
+            }
+          ],
+          "travel": {
+            "min": 0,
+            "km": 0,
+            "precision": "hal",
+            "lat": 55.8783,
+            "lon": 12.5167,
+            "query": "Hørsholm Badminton Hal, Hørsholm"
+          }
+        },
+        {
+          "date": "2026-11-14",
+          "time": "09:00",
+          "home": "Hillerød 2",
+          "away": "Hørsholm 1",
+          "isHome": false,
+          "opponent": "Hillerød 2",
+          "organiser": "Hillerød",
+          "venue": "Hillerød Badmintonklub 1-4",
+          "result": "3-5",
+          "points": "1-3",
+          "outcome": "V",
+          "walkover": "",
+          "played": true,
+          "matchID": "513407",
+          "url": "https://badmintonplayer.dk/DBF/HoldTurnering/Stilling/#5,2026,19079,3,10,,513407,1151,",
+          "games": [
+            {
+              "discipline": "1. D",
+              "home": [
+                {
+                  "id": "359975",
+                  "name": "Oskar Florang Dessau"
+                },
+                {
+                  "id": "356261",
+                  "name": "Lucas Petersen"
+                }
+              ],
+              "away": [
+                {
+                  "id": "348495",
+                  "name": "Alexander Dahl Plougmann"
+                },
+                {
+                  "id": "358845",
+                  "name": "Thor Evan Seitzberg"
+                }
+              ],
+              "sets": [
+                [
+                  12,
+                  15
+                ],
+                [
+                  12,
+                  15
+                ]
+              ],
+              "winner": "away",
+              "walkover": ""
+            },
+            {
+              "discipline": "4. D",
+              "home": [
+                {
+                  "id": "360060",
+                  "name": "Valde Puck Nørby"
+                },
+                {
+                  "id": "353119",
+                  "name": "Carl Østergaard"
+                }
+              ],
+              "away": [
+                {
+                  "id": "357024",
+                  "name": "Ella Baldvinsson Frewald"
+                },
+                {
+                  "id": "348494",
+                  "name": "Mathilde Dahl Plougmann"
+                }
+              ],
+              "sets": [
+                [
+                  12,
+                  15
+                ],
+                [
+                  14,
+                  16
+                ]
+              ],
+              "winner": "away",
+              "walkover": ""
+            },
+            {
+              "discipline": "2. D",
+              "home": [
+                {
+                  "id": "356261",
+                  "name": "Lucas Petersen"
+                },
+                {
+                  "id": "353119",
+                  "name": "Carl Østergaard"
+                }
+              ],
+              "away": [
+                {
+                  "id": "348495",
+                  "name": "Alexander Dahl Plougmann"
+                },
+                {
+                  "id": "357024",
+                  "name": "Ella Baldvinsson Frewald"
+                }
+              ],
+              "sets": [
+                [
+                  15,
+                  11
+                ],
+                [
+                  15,
+                  9
+                ]
+              ],
+              "winner": "home",
+              "walkover": ""
+            },
+            {
+              "discipline": "3. D",
+              "home": [
+                {
+                  "id": "360060",
+                  "name": "Valde Puck Nørby"
+                },
+                {
+                  "id": "359975",
+                  "name": "Oskar Florang Dessau"
+                }
+              ],
+              "away": [
+                {
+                  "id": "348494",
+                  "name": "Mathilde Dahl Plougmann"
+                },
+                {
+                  "id": "358845",
+                  "name": "Thor Evan Seitzberg"
+                }
+              ],
+              "sets": [
+                [
+                  6,
+                  15
+                ],
+                [
+                  7,
+                  15
+                ]
+              ],
+              "winner": "away",
+              "walkover": ""
+            },
+            {
+              "discipline": "1. S",
+              "home": [
+                {
+                  "id": "356261",
+                  "name": "Lucas Petersen"
+                }
+              ],
+              "away": [
+                {
+                  "id": "348494",
+                  "name": "Mathilde Dahl Plougmann"
+                }
+              ],
+              "sets": [
+                [
+                  15,
+                  11
+                ],
+                [
+                  15,
+                  6
+                ]
+              ],
+              "winner": "home",
+              "walkover": ""
+            },
+            {
+              "discipline": "2. S",
+              "home": [
+                {
+                  "id": "359975",
+                  "name": "Oskar Florang Dessau"
+                }
+              ],
+              "away": [
+                {
+                  "id": "348495",
+                  "name": "Alexander Dahl Plougmann"
+                }
+              ],
+              "sets": [
+                [
+                  4,
+                  15
+                ],
+                [
+                  9,
+                  15
+                ]
+              ],
+              "winner": "away",
+              "walkover": ""
+            },
+            {
+              "discipline": "3. S",
+              "home": [
+                {
+                  "id": "353119",
+                  "name": "Carl Østergaard"
+                }
+              ],
+              "away": [
+                {
+                  "id": "358845",
+                  "name": "Thor Evan Seitzberg"
+                }
+              ],
+              "sets": [
+                [
+                  7,
+                  15
+                ],
+                [
+                  15,
+                  10
+                ],
+                [
+                  6,
+                  15
+                ]
+              ],
+              "winner": "away",
+              "walkover": ""
+            },
+            {
+              "discipline": "4. S",
+              "home": [
+                {
+                  "id": "360060",
+                  "name": "Valde Puck Nørby"
+                }
+              ],
+              "away": [
+                {
+                  "id": "357024",
+                  "name": "Ella Baldvinsson Frewald"
+                }
+              ],
+              "sets": [
+                [
+                  15,
+                  12
+                ],
+                [
+                  15,
+                  7
+                ]
+              ],
+              "winner": "home",
+              "walkover": ""
+            }
+          ],
+          "travel": {
+            "min": 23,
+            "km": 19,
+            "precision": "hal",
+            "lat": 55.9204,
+            "lon": 12.2997,
+            "query": "Hillerød Badmintonklub, Hillerød"
+          }
+        },
+        {
+          "date": "2026-11-14",
+          "time": "10:30",
+          "home": "Hørsholm 1",
+          "away": "Humlebæk 1",
+          "isHome": true,
+          "opponent": "Humlebæk 1",
+          "organiser": "Hillerød",
+          "venue": "Hillerød Badmintonklub 1-4",
+          "result": "1-7",
+          "points": "0-4",
+          "outcome": "T",
+          "walkover": "",
+          "played": true,
+          "matchID": "513409",
+          "url": "https://badmintonplayer.dk/DBF/HoldTurnering/Stilling/#5,2026,19079,3,10,,513409,1151,",
+          "games": [
+            {
+              "discipline": "1. D",
+              "home": [
+                {
+                  "id": "348494",
+                  "name": "Mathilde Dahl Plougmann"
+                },
+                {
+                  "id": "348495",
+                  "name": "Alexander Dahl Plougmann"
+                }
+              ],
+              "away": [
+                {
+                  "id": "356803",
+                  "name": "Liam Tosun Brydensholt"
+                },
+                {
+                  "id": "352867",
+                  "name": "Milo Reipurth"
+                }
+              ],
+              "sets": [
+                [
+                  15,
+                  11
+                ],
+                [
+                  15,
+                  13
+                ]
+              ],
+              "winner": "home",
+              "walkover": ""
+            },
+            {
+              "discipline": "4. D",
+              "home": [
+                {
+                  "id": "357024",
+                  "name": "Ella Baldvinsson Frewald"
+                },
+                {
+                  "id": "358845",
+                  "name": "Thor Evan Seitzberg"
+                }
+              ],
+              "away": [
+                {
+                  "id": "355961",
+                  "name": "Peilin Artsilarat"
+                },
+                {
+                  "id": "357080",
+                  "name": "Alex Markovas"
+                }
+              ],
+              "sets": [
+                [
+                  8,
+                  15
+                ],
+                [
+                  8,
+                  15
+                ]
+              ],
+              "winner": "away",
+              "walkover": ""
+            },
+            {
+              "discipline": "2. D",
+              "home": [
+                {
+                  "id": "348495",
+                  "name": "Alexander Dahl Plougmann"
+                },
+                {
+                  "id": "358845",
+                  "name": "Thor Evan Seitzberg"
+                }
+              ],
+              "away": [
+                {
+                  "id": "355961",
+                  "name": "Peilin Artsilarat"
+                },
+                {
+                  "id": "357018",
+                  "name": "Bjørg Hartvig"
+                }
+              ],
+              "sets": [
+                [
+                  7,
+                  15
+                ],
+                [
+                  15,
+                  17
+                ]
+              ],
+              "winner": "away",
+              "walkover": ""
+            },
+            {
+              "discipline": "3. D",
+              "home": [
+                {
+                  "id": "348494",
+                  "name": "Mathilde Dahl Plougmann"
+                },
+                {
+                  "id": "357024",
+                  "name": "Ella Baldvinsson Frewald"
+                }
+              ],
+              "away": [
+                {
+                  "id": "352867",
+                  "name": "Milo Reipurth"
+                },
+                {
+                  "id": "357080",
+                  "name": "Alex Markovas"
+                }
+              ],
+              "sets": [
+                [
+                  12,
+                  15
+                ],
+                [
+                  9,
+                  15
+                ]
+              ],
+              "winner": "away",
+              "walkover": ""
+            },
+            {
+              "discipline": "1. S",
+              "home": [
+                {
+                  "id": "348495",
+                  "name": "Alexander Dahl Plougmann"
+                }
+              ],
+              "away": [
+                {
+                  "id": "356803",
+                  "name": "Liam Tosun Brydensholt"
+                }
+              ],
+              "sets": [
+                [
+                  18,
+                  20
+                ],
+                [
+                  10,
+                  15
+                ]
+              ],
+              "winner": "away",
+              "walkover": ""
+            },
+            {
+              "discipline": "2. S",
+              "home": [
+                {
+                  "id": "348494",
+                  "name": "Mathilde Dahl Plougmann"
+                }
+              ],
+              "away": [
+                {
+                  "id": "355961",
+                  "name": "Peilin Artsilarat"
+                }
+              ],
+              "sets": [
+                [
+                  12,
+                  15
+                ],
+                [
+                  7,
+                  15
+                ]
+              ],
+              "winner": "away",
+              "walkover": ""
+            },
+            {
+              "discipline": "3. S",
+              "home": [
+                {
+                  "id": "358845",
+                  "name": "Thor Evan Seitzberg"
+                }
+              ],
+              "away": [
+                {
+                  "id": "357018",
+                  "name": "Bjørg Hartvig"
+                }
+              ],
+              "sets": [
+                [
+                  11,
+                  15
+                ],
+                [
+                  13,
+                  15
+                ]
+              ],
+              "winner": "away",
+              "walkover": ""
+            },
+            {
+              "discipline": "4. S",
+              "home": [
+                {
+                  "id": "357024",
+                  "name": "Ella Baldvinsson Frewald"
+                }
+              ],
+              "away": [
+                {
+                  "id": "357080",
+                  "name": "Alex Markovas"
+                }
+              ],
+              "sets": [
+                [
+                  15,
+                  17
+                ],
+                [
+                  10,
+                  15
+                ]
+              ],
+              "winner": "away",
+              "walkover": ""
+            }
+          ],
+          "travel": {
+            "min": 23,
+            "km": 19,
+            "precision": "hal",
+            "lat": 55.9204,
+            "lon": 12.2997,
+            "query": "Hillerød Badmintonklub, Hillerød"
+          }
+        },
+        {
+          "date": "2027-01-16",
+          "time": "11:00",
+          "home": "Lillerød 1",
+          "away": "Hørsholm 1",
+          "isHome": false,
+          "opponent": "Lillerød 1",
+          "organiser": "Badminton Roskilde",
+          "venue": "HBH Hallen 4-6",
+          "result": null,
+          "points": null,
+          "outcome": null,
+          "walkover": "",
+          "played": false,
+          "matchID": "513412",
+          "url": "https://badmintonplayer.dk/DBF/HoldTurnering/Stilling/#5,2026,19079,3,10,,513412,1151,",
+          "games": [],
+          "travel": {
+            "min": 44,
+            "km": 52,
+            "precision": "by",
+            "lat": 55.6433,
+            "lon": 12.0819,
+            "query": "HBH Hallen, Roskilde"
+          }
+        },
+        {
+          "date": "2027-01-16",
+          "time": "12:30",
+          "home": "Hørsholm 1",
+          "away": "Badminton Roskilde 2",
+          "isHome": true,
+          "opponent": "Badminton Roskilde 2",
+          "organiser": "Badminton Roskilde",
+          "venue": "HBH Hallen 4-6",
+          "result": null,
+          "points": null,
+          "outcome": null,
+          "walkover": "",
+          "played": false,
+          "matchID": "513413",
+          "url": "https://badmintonplayer.dk/DBF/HoldTurnering/Stilling/#5,2026,19079,3,10,,513413,1151,",
+          "games": [],
+          "travel": {
+            "min": 44,
+            "km": 52,
+            "precision": "by",
+            "lat": 55.6433,
+            "lon": 12.0819,
+            "query": "HBH Hallen, Roskilde"
+          }
+        },
+        {
+          "date": "2027-02-07",
+          "time": "10:15",
+          "home": "Humlebæk 1",
+          "away": "Hørsholm 1",
+          "isHome": false,
+          "opponent": "Humlebæk 1",
+          "organiser": "Slangerup/Skibby",
+          "venue": "Slangerup Idræts- og Kulturcenter 1-2",
+          "result": null,
+          "points": null,
+          "outcome": null,
+          "walkover": "",
+          "played": false,
+          "matchID": "513719",
+          "url": "https://badmintonplayer.dk/DBF/HoldTurnering/Stilling/#5,2026,19079,3,10,,513719,1151,",
+          "games": [],
+          "travel": {
+            "min": 32,
+            "km": 27,
+            "precision": "by",
+            "lat": 55.8456,
+            "lon": 12.1744,
+            "query": "Slangerup Idræts- og Kulturcenter, Slangerup"
+          }
+        },
+        {
+          "date": "2027-02-07",
+          "time": "11:30",
+          "home": "Hørsholm 1",
+          "away": "Slangerup/Skibby 1",
+          "isHome": true,
+          "opponent": "Slangerup/Skibby 1",
+          "organiser": "Slangerup/Skibby",
+          "venue": "Slangerup Idræts- og Kulturcenter 3-6",
+          "result": null,
+          "points": null,
+          "outcome": null,
+          "walkover": "",
+          "played": false,
+          "matchID": "513720",
+          "url": "https://badmintonplayer.dk/DBF/HoldTurnering/Stilling/#5,2026,19079,3,10,,513720,1151,",
+          "games": [],
+          "travel": {
+            "min": 32,
+            "km": 27,
+            "precision": "by",
+            "lat": 55.8456,
+            "lon": 12.1744,
+            "query": "Slangerup Idræts- og Kulturcenter, Slangerup"
+          }
+        },
+        {
+          "date": "2027-03-07",
+          "time": "09:00",
+          "home": "Hørsholm 1",
+          "away": "Hillerød 2",
+          "isHome": true,
+          "opponent": "Hillerød 2",
+          "organiser": "Hillerød",
+          "venue": "Hillerød Badmintonklub 3-5",
+          "result": null,
+          "points": null,
+          "outcome": null,
+          "walkover": "",
+          "played": false,
+          "matchID": "513725",
+          "url": "https://badmintonplayer.dk/DBF/HoldTurnering/Stilling/#5,2026,19079,3,10,,513725,1151,",
+          "games": [],
+          "travel": {
+            "min": 23,
+            "km": 19,
+            "precision": "hal",
+            "lat": 55.9204,
+            "lon": 12.2997,
+            "query": "Hillerød Badmintonklub, Hillerød"
+          }
+        },
+        {
+          "date": "2027-03-07",
+          "time": "10:30",
+          "home": "Badminton Roskilde 2",
+          "away": "Hørsholm 1",
+          "isHome": false,
+          "opponent": "Badminton Roskilde 2",
+          "organiser": "Hillerød",
+          "venue": "Hillerød Badmintonklub 3-5",
+          "result": null,
+          "points": null,
+          "outcome": null,
+          "walkover": "",
+          "played": false,
+          "matchID": "513726",
+          "url": "https://badmintonplayer.dk/DBF/HoldTurnering/Stilling/#5,2026,19079,3,10,,513726,1151,",
+          "games": [],
+          "travel": {
+            "min": 23,
+            "km": 19,
+            "precision": "hal",
+            "lat": 55.9204,
+            "lon": 12.2997,
+            "query": "Hillerød Badmintonklub, Hillerød"
+          }
+        },
+        {
+          "date": "2027-03-21",
+          "time": "09:00",
+          "home": "Badminton Roskilde 1",
+          "away": "Hørsholm 1",
+          "isHome": false,
+          "opponent": "Badminton Roskilde 1",
+          "organiser": "Hørsholm",
+          "venue": "Hørsholm Badminton Hal 1-4",
+          "result": null,
+          "points": null,
+          "outcome": null,
+          "walkover": "",
+          "played": false,
+          "matchID": "513734",
+          "url": "https://badmintonplayer.dk/DBF/HoldTurnering/Stilling/#5,2026,19079,3,10,,513734,1151,",
+          "games": [],
+          "travel": {
+            "min": 0,
+            "km": 0,
+            "precision": "hal",
+            "lat": 55.8783,
+            "lon": 12.5167,
+            "query": "Hørsholm Badminton Hal, Hørsholm"
+          }
+        },
+        {
+          "date": "2027-03-21",
+          "time": "10:30",
+          "home": "Hørsholm 1",
+          "away": "Lillerød 1",
+          "isHome": true,
+          "opponent": "Lillerød 1",
+          "organiser": "Hørsholm",
+          "venue": "Hørsholm Badminton Hal 1-4",
+          "result": null,
+          "points": null,
+          "outcome": null,
+          "walkover": "",
+          "played": false,
+          "matchID": "513732",
+          "url": "https://badmintonplayer.dk/DBF/HoldTurnering/Stilling/#5,2026,19079,3,10,,513732,1151,",
+          "games": [],
+          "travel": {
+            "min": 0,
+            "km": 0,
+            "precision": "hal",
+            "lat": 55.8783,
+            "lon": 12.5167,
+            "query": "Hørsholm Badminton Hal, Hørsholm"
+          }
+        }
+      ],
+      "players": [
+        {
+          "id": "348495",
+          "name": "Alexander Dahl Plougmann",
+          "games": 12,
+          "won": 8,
+          "disciplines": [
+            "D",
+            "S"
+          ],
+          "url": "https://badmintonplayer.dk/DBF/Spiller/VisSpiller/#348495"
+        },
+        {
+          "id": "357024",
+          "name": "Ella Baldvinsson Frewald",
+          "games": 12,
+          "won": 4,
+          "disciplines": [
+            "D",
+            "S"
+          ],
+          "url": "https://badmintonplayer.dk/DBF/Spiller/VisSpiller/#357024"
+        },
+        {
+          "id": "350815",
+          "name": "Cornelius Engen Peetz",
+          "games": 6,
+          "won": 5,
+          "disciplines": [
+            "D",
+            "S"
+          ],
+          "url": "https://badmintonplayer.dk/DBF/Spiller/VisSpiller/#350815"
+        },
+        {
+          "id": "352440",
+          "name": "Ethan Jing",
+          "games": 6,
+          "won": 4,
+          "disciplines": [
+            "D",
+            "S"
+          ],
+          "url": "https://badmintonplayer.dk/DBF/Spiller/VisSpiller/#352440"
+        },
+        {
+          "id": "348494",
+          "name": "Mathilde Dahl Plougmann",
+          "games": 6,
+          "won": 3,
+          "disciplines": [
+            "D",
+            "S"
+          ],
+          "url": "https://badmintonplayer.dk/DBF/Spiller/VisSpiller/#348494"
+        },
+        {
+          "id": "358845",
+          "name": "Thor Evan Seitzberg",
+          "games": 6,
+          "won": 3,
+          "disciplines": [
+            "D",
+            "S"
+          ],
+          "url": "https://badmintonplayer.dk/DBF/Spiller/VisSpiller/#358845"
+        }
+      ]
+    },
+    {
       "name": "Hørsholm 2",
       "pulje": "Serie 2 Pulje 2",
       "label": "Serie 2",
@@ -21351,1503 +22848,6 @@
             "HD"
           ],
           "url": "https://badmintonplayer.dk/DBF/Spiller/VisSpiller/#318476"
-        }
-      ]
-    },
-    {
-      "name": "Hørsholm 1",
-      "pulje": "U11 C, 5000 (4 spillere) Pulje 1",
-      "label": "U11 C",
-      "position": "3",
-      "standing": [
-        {
-          "pos": "1",
-          "team": "Humlebæk 1",
-          "teamID": "124384",
-          "isUs": false,
-          "played": "4",
-          "won": "4",
-          "score": "27-5",
-          "sets": "55-12",
-          "points": "15"
-        },
-        {
-          "pos": "2",
-          "team": "Slangerup/Skibby 1",
-          "teamID": "124388",
-          "isUs": false,
-          "played": "4",
-          "won": "3",
-          "score": "22-10",
-          "sets": "49-26",
-          "points": "13"
-        },
-        {
-          "pos": "3",
-          "team": "Hørsholm 1",
-          "teamID": "124385",
-          "isUs": true,
-          "played": "4",
-          "won": "3",
-          "score": "17-15",
-          "sets": "35-34",
-          "points": "10"
-        },
-        {
-          "pos": "4",
-          "team": "Lillerød 1",
-          "teamID": "124382",
-          "isUs": false,
-          "played": "4",
-          "won": "2",
-          "score": "17-15",
-          "sets": "36-35",
-          "points": "9"
-        },
-        {
-          "pos": "5",
-          "team": "Badminton Roskilde 2",
-          "teamID": "124387",
-          "isUs": false,
-          "played": "4",
-          "won": "1",
-          "score": "11-21",
-          "sets": "28-44",
-          "points": "5"
-        },
-        {
-          "pos": "6",
-          "team": "Hillerød 2",
-          "teamID": "124383",
-          "isUs": false,
-          "played": "4",
-          "won": "1",
-          "score": "11-21",
-          "sets": "25-45",
-          "points": "4"
-        },
-        {
-          "pos": "7",
-          "team": "Badminton Roskilde 1",
-          "teamID": "124386",
-          "isUs": false,
-          "played": "4",
-          "won": "0",
-          "score": "7-25",
-          "sets": "21-53",
-          "points": "0"
-        }
-      ],
-      "leagueGroupID": "19079",
-      "ageGroupID": "3",
-      "leagueGroupTeamID": "124385",
-      "bpArgs": {
-        "seasonID": "2026",
-        "leagueGroupID": "19079",
-        "ageGroupID": "3",
-        "regionID": "10",
-        "leagueGroupTeamID": "124385",
-        "clubID": "1151",
-        "playerID": ""
-      },
-      "url": "https://badmintonplayer.dk/DBF/HoldTurnering/Stilling/#3,2026,19079,3,10,124385,,1151,",
-      "standingUrl": "https://badmintonplayer.dk/DBF/HoldTurnering/Stilling/#2,2026,19079,3,10,,,1151,",
-      "matches": [
-        {
-          "date": "2026-10-25",
-          "time": "09:00",
-          "home": "Hørsholm 1",
-          "away": "Badminton Roskilde 1",
-          "isHome": true,
-          "opponent": "Badminton Roskilde 1",
-          "organiser": "Hørsholm",
-          "venue": "Hørsholm Badminton Hal 1-4",
-          "result": "6-2",
-          "points": "4-0",
-          "outcome": "V",
-          "walkover": "",
-          "played": true,
-          "matchID": "513400",
-          "url": "https://badmintonplayer.dk/DBF/HoldTurnering/Stilling/#5,2026,19079,3,10,,513400,1151,",
-          "games": [
-            {
-              "discipline": "1. D",
-              "home": [
-                {
-                  "id": "348495",
-                  "name": "Alexander Dahl Plougmann"
-                },
-                {
-                  "id": "350815",
-                  "name": "Cornelius Engen Peetz"
-                }
-              ],
-              "away": [
-                {
-                  "id": "358386",
-                  "name": "Jonathan Kryger"
-                },
-                {
-                  "id": "358281",
-                  "name": "Jonathan Mandrup"
-                }
-              ],
-              "sets": [
-                [
-                  15,
-                  10
-                ],
-                [
-                  15,
-                  11
-                ]
-              ],
-              "winner": "home",
-              "walkover": ""
-            },
-            {
-              "discipline": "4. D",
-              "home": [
-                {
-                  "id": "357024",
-                  "name": "Ella Baldvinsson Frewald"
-                },
-                {
-                  "id": "352440",
-                  "name": "Ethan Jing"
-                }
-              ],
-              "away": [
-                {
-                  "id": "365701",
-                  "name": "Sofie Frederiksen-Serup"
-                },
-                {
-                  "id": "366146",
-                  "name": "Ella Bjerrum Enevoldsen"
-                }
-              ],
-              "sets": [
-                [
-                  15,
-                  9
-                ],
-                [
-                  16,
-                  14
-                ]
-              ],
-              "winner": "home",
-              "walkover": ""
-            },
-            {
-              "discipline": "2. D",
-              "home": [
-                {
-                  "id": "348495",
-                  "name": "Alexander Dahl Plougmann"
-                },
-                {
-                  "id": "352440",
-                  "name": "Ethan Jing"
-                }
-              ],
-              "away": [
-                {
-                  "id": "358386",
-                  "name": "Jonathan Kryger"
-                },
-                {
-                  "id": "365701",
-                  "name": "Sofie Frederiksen-Serup"
-                }
-              ],
-              "sets": [
-                [
-                  15,
-                  6
-                ],
-                [
-                  15,
-                  6
-                ]
-              ],
-              "winner": "home",
-              "walkover": ""
-            },
-            {
-              "discipline": "3. D",
-              "home": [
-                {
-                  "id": "357024",
-                  "name": "Ella Baldvinsson Frewald"
-                },
-                {
-                  "id": "350815",
-                  "name": "Cornelius Engen Peetz"
-                }
-              ],
-              "away": [
-                {
-                  "id": "343963",
-                  "name": "Arthur Høiberg Kruse"
-                },
-                {
-                  "id": "366146",
-                  "name": "Ella Bjerrum Enevoldsen"
-                }
-              ],
-              "sets": [
-                [
-                  15,
-                  9
-                ],
-                [
-                  15,
-                  6
-                ]
-              ],
-              "winner": "home",
-              "walkover": ""
-            },
-            {
-              "discipline": "1. S",
-              "home": [
-                {
-                  "id": "348495",
-                  "name": "Alexander Dahl Plougmann"
-                }
-              ],
-              "away": [
-                {
-                  "id": "343963",
-                  "name": "Arthur Høiberg Kruse"
-                }
-              ],
-              "sets": [
-                [
-                  15,
-                  8
-                ],
-                [
-                  15,
-                  11
-                ]
-              ],
-              "winner": "home",
-              "walkover": ""
-            },
-            {
-              "discipline": "2. S",
-              "home": [
-                {
-                  "id": "350815",
-                  "name": "Cornelius Engen Peetz"
-                }
-              ],
-              "away": [
-                {
-                  "id": "358281",
-                  "name": "Jonathan Mandrup"
-                }
-              ],
-              "sets": [
-                [
-                  10,
-                  15
-                ],
-                [
-                  11,
-                  15
-                ]
-              ],
-              "winner": "away",
-              "walkover": ""
-            },
-            {
-              "discipline": "3. S",
-              "home": [
-                {
-                  "id": "357024",
-                  "name": "Ella Baldvinsson Frewald"
-                }
-              ],
-              "away": [
-                {
-                  "id": "358386",
-                  "name": "Jonathan Kryger"
-                }
-              ],
-              "sets": [
-                [
-                  15,
-                  17
-                ],
-                [
-                  13,
-                  15
-                ]
-              ],
-              "winner": "away",
-              "walkover": ""
-            },
-            {
-              "discipline": "4. S",
-              "home": [
-                {
-                  "id": "352440",
-                  "name": "Ethan Jing"
-                }
-              ],
-              "away": [
-                {
-                  "id": "365701",
-                  "name": "Sofie Frederiksen-Serup"
-                }
-              ],
-              "sets": [
-                [
-                  15,
-                  11
-                ],
-                [
-                  15,
-                  10
-                ]
-              ],
-              "winner": "home",
-              "walkover": ""
-            }
-          ],
-          "travel": {
-            "min": 0,
-            "km": 0,
-            "precision": "hal",
-            "lat": 55.8783,
-            "lon": 12.5167,
-            "query": "Hørsholm Badminton Hal, Hørsholm"
-          }
-        },
-        {
-          "date": "2026-10-25",
-          "time": "10:30",
-          "home": "Slangerup/Skibby 1",
-          "away": "Hørsholm 1",
-          "isHome": false,
-          "opponent": "Slangerup/Skibby 1",
-          "organiser": "Hørsholm",
-          "venue": "Hørsholm Badminton Hal 1-4",
-          "result": "3-5",
-          "points": "1-3",
-          "outcome": "V",
-          "walkover": "",
-          "played": true,
-          "matchID": "513402",
-          "url": "https://badmintonplayer.dk/DBF/HoldTurnering/Stilling/#5,2026,19079,3,10,,513402,1151,",
-          "games": [
-            {
-              "discipline": "1. D",
-              "home": [
-                {
-                  "id": "336204",
-                  "name": "Johan Skov Andersen"
-                },
-                {
-                  "id": "341815",
-                  "name": "Valdemar Birkjær"
-                }
-              ],
-              "away": [
-                {
-                  "id": "348495",
-                  "name": "Alexander Dahl Plougmann"
-                },
-                {
-                  "id": "350815",
-                  "name": "Cornelius Engen Peetz"
-                }
-              ],
-              "sets": [
-                [
-                  15,
-                  12
-                ],
-                [
-                  14,
-                  16
-                ],
-                [
-                  13,
-                  15
-                ]
-              ],
-              "winner": "away",
-              "walkover": ""
-            },
-            {
-              "discipline": "4. D",
-              "home": [
-                {
-                  "id": "359981",
-                  "name": "Aldin George"
-                },
-                {
-                  "id": "352925",
-                  "name": "Edwin Eldhose"
-                }
-              ],
-              "away": [
-                {
-                  "id": "352440",
-                  "name": "Ethan Jing"
-                },
-                {
-                  "id": "357024",
-                  "name": "Ella Baldvinsson Frewald"
-                }
-              ],
-              "sets": [
-                [
-                  15,
-                  13
-                ],
-                [
-                  15,
-                  5
-                ]
-              ],
-              "winner": "home",
-              "walkover": ""
-            },
-            {
-              "discipline": "2. D",
-              "home": [
-                {
-                  "id": "341815",
-                  "name": "Valdemar Birkjær"
-                },
-                {
-                  "id": "352925",
-                  "name": "Edwin Eldhose"
-                }
-              ],
-              "away": [
-                {
-                  "id": "357024",
-                  "name": "Ella Baldvinsson Frewald"
-                },
-                {
-                  "id": "350815",
-                  "name": "Cornelius Engen Peetz"
-                }
-              ],
-              "sets": [
-                [
-                  15,
-                  17
-                ],
-                [
-                  8,
-                  15
-                ]
-              ],
-              "winner": "away",
-              "walkover": ""
-            },
-            {
-              "discipline": "3. D",
-              "home": [
-                {
-                  "id": "359981",
-                  "name": "Aldin George"
-                },
-                {
-                  "id": "336204",
-                  "name": "Johan Skov Andersen"
-                }
-              ],
-              "away": [
-                {
-                  "id": "348495",
-                  "name": "Alexander Dahl Plougmann"
-                },
-                {
-                  "id": "352440",
-                  "name": "Ethan Jing"
-                }
-              ],
-              "sets": [
-                [
-                  18,
-                  16
-                ],
-                [
-                  7,
-                  15
-                ],
-                [
-                  20,
-                  18
-                ]
-              ],
-              "winner": "home",
-              "walkover": ""
-            },
-            {
-              "discipline": "1. S",
-              "home": [
-                {
-                  "id": "336204",
-                  "name": "Johan Skov Andersen"
-                }
-              ],
-              "away": [
-                {
-                  "id": "348495",
-                  "name": "Alexander Dahl Plougmann"
-                }
-              ],
-              "sets": [
-                [
-                  8,
-                  15
-                ],
-                [
-                  15,
-                  12
-                ],
-                [
-                  17,
-                  19
-                ]
-              ],
-              "winner": "away",
-              "walkover": ""
-            },
-            {
-              "discipline": "2. S",
-              "home": [
-                {
-                  "id": "341815",
-                  "name": "Valdemar Birkjær"
-                }
-              ],
-              "away": [
-                {
-                  "id": "350815",
-                  "name": "Cornelius Engen Peetz"
-                }
-              ],
-              "sets": [
-                [
-                  15,
-                  3
-                ],
-                [
-                  14,
-                  16
-                ],
-                [
-                  13,
-                  15
-                ]
-              ],
-              "winner": "away",
-              "walkover": ""
-            },
-            {
-              "discipline": "3. S",
-              "home": [
-                {
-                  "id": "352925",
-                  "name": "Edwin Eldhose"
-                }
-              ],
-              "away": [
-                {
-                  "id": "357024",
-                  "name": "Ella Baldvinsson Frewald"
-                }
-              ],
-              "sets": [
-                [
-                  15,
-                  9
-                ],
-                [
-                  15,
-                  8
-                ]
-              ],
-              "winner": "home",
-              "walkover": ""
-            },
-            {
-              "discipline": "4. S",
-              "home": [
-                {
-                  "id": "359981",
-                  "name": "Aldin George"
-                }
-              ],
-              "away": [
-                {
-                  "id": "352440",
-                  "name": "Ethan Jing"
-                }
-              ],
-              "sets": [
-                [
-                  13,
-                  15
-                ],
-                [
-                  12,
-                  15
-                ]
-              ],
-              "winner": "away",
-              "walkover": ""
-            }
-          ],
-          "travel": {
-            "min": 0,
-            "km": 0,
-            "precision": "hal",
-            "lat": 55.8783,
-            "lon": 12.5167,
-            "query": "Hørsholm Badminton Hal, Hørsholm"
-          }
-        },
-        {
-          "date": "2026-11-14",
-          "time": "09:00",
-          "home": "Hillerød 2",
-          "away": "Hørsholm 1",
-          "isHome": false,
-          "opponent": "Hillerød 2",
-          "organiser": "Hillerød",
-          "venue": "Hillerød Badmintonklub 1-4",
-          "result": "3-5",
-          "points": "1-3",
-          "outcome": "V",
-          "walkover": "",
-          "played": true,
-          "matchID": "513407",
-          "url": "https://badmintonplayer.dk/DBF/HoldTurnering/Stilling/#5,2026,19079,3,10,,513407,1151,",
-          "games": [
-            {
-              "discipline": "1. D",
-              "home": [
-                {
-                  "id": "359975",
-                  "name": "Oskar Florang Dessau"
-                },
-                {
-                  "id": "356261",
-                  "name": "Lucas Petersen"
-                }
-              ],
-              "away": [
-                {
-                  "id": "348495",
-                  "name": "Alexander Dahl Plougmann"
-                },
-                {
-                  "id": "358845",
-                  "name": "Thor Evan Seitzberg"
-                }
-              ],
-              "sets": [
-                [
-                  12,
-                  15
-                ],
-                [
-                  12,
-                  15
-                ]
-              ],
-              "winner": "away",
-              "walkover": ""
-            },
-            {
-              "discipline": "4. D",
-              "home": [
-                {
-                  "id": "360060",
-                  "name": "Valde Puck Nørby"
-                },
-                {
-                  "id": "353119",
-                  "name": "Carl Østergaard"
-                }
-              ],
-              "away": [
-                {
-                  "id": "357024",
-                  "name": "Ella Baldvinsson Frewald"
-                },
-                {
-                  "id": "348494",
-                  "name": "Mathilde Dahl Plougmann"
-                }
-              ],
-              "sets": [
-                [
-                  12,
-                  15
-                ],
-                [
-                  14,
-                  16
-                ]
-              ],
-              "winner": "away",
-              "walkover": ""
-            },
-            {
-              "discipline": "2. D",
-              "home": [
-                {
-                  "id": "356261",
-                  "name": "Lucas Petersen"
-                },
-                {
-                  "id": "353119",
-                  "name": "Carl Østergaard"
-                }
-              ],
-              "away": [
-                {
-                  "id": "348495",
-                  "name": "Alexander Dahl Plougmann"
-                },
-                {
-                  "id": "357024",
-                  "name": "Ella Baldvinsson Frewald"
-                }
-              ],
-              "sets": [
-                [
-                  15,
-                  11
-                ],
-                [
-                  15,
-                  9
-                ]
-              ],
-              "winner": "home",
-              "walkover": ""
-            },
-            {
-              "discipline": "3. D",
-              "home": [
-                {
-                  "id": "360060",
-                  "name": "Valde Puck Nørby"
-                },
-                {
-                  "id": "359975",
-                  "name": "Oskar Florang Dessau"
-                }
-              ],
-              "away": [
-                {
-                  "id": "348494",
-                  "name": "Mathilde Dahl Plougmann"
-                },
-                {
-                  "id": "358845",
-                  "name": "Thor Evan Seitzberg"
-                }
-              ],
-              "sets": [
-                [
-                  6,
-                  15
-                ],
-                [
-                  7,
-                  15
-                ]
-              ],
-              "winner": "away",
-              "walkover": ""
-            },
-            {
-              "discipline": "1. S",
-              "home": [
-                {
-                  "id": "356261",
-                  "name": "Lucas Petersen"
-                }
-              ],
-              "away": [
-                {
-                  "id": "348494",
-                  "name": "Mathilde Dahl Plougmann"
-                }
-              ],
-              "sets": [
-                [
-                  15,
-                  11
-                ],
-                [
-                  15,
-                  6
-                ]
-              ],
-              "winner": "home",
-              "walkover": ""
-            },
-            {
-              "discipline": "2. S",
-              "home": [
-                {
-                  "id": "359975",
-                  "name": "Oskar Florang Dessau"
-                }
-              ],
-              "away": [
-                {
-                  "id": "348495",
-                  "name": "Alexander Dahl Plougmann"
-                }
-              ],
-              "sets": [
-                [
-                  4,
-                  15
-                ],
-                [
-                  9,
-                  15
-                ]
-              ],
-              "winner": "away",
-              "walkover": ""
-            },
-            {
-              "discipline": "3. S",
-              "home": [
-                {
-                  "id": "353119",
-                  "name": "Carl Østergaard"
-                }
-              ],
-              "away": [
-                {
-                  "id": "358845",
-                  "name": "Thor Evan Seitzberg"
-                }
-              ],
-              "sets": [
-                [
-                  7,
-                  15
-                ],
-                [
-                  15,
-                  10
-                ],
-                [
-                  6,
-                  15
-                ]
-              ],
-              "winner": "away",
-              "walkover": ""
-            },
-            {
-              "discipline": "4. S",
-              "home": [
-                {
-                  "id": "360060",
-                  "name": "Valde Puck Nørby"
-                }
-              ],
-              "away": [
-                {
-                  "id": "357024",
-                  "name": "Ella Baldvinsson Frewald"
-                }
-              ],
-              "sets": [
-                [
-                  15,
-                  12
-                ],
-                [
-                  15,
-                  7
-                ]
-              ],
-              "winner": "home",
-              "walkover": ""
-            }
-          ],
-          "travel": {
-            "min": 23,
-            "km": 19,
-            "precision": "hal",
-            "lat": 55.9204,
-            "lon": 12.2997,
-            "query": "Hillerød Badmintonklub, Hillerød"
-          }
-        },
-        {
-          "date": "2026-11-14",
-          "time": "10:30",
-          "home": "Hørsholm 1",
-          "away": "Humlebæk 1",
-          "isHome": true,
-          "opponent": "Humlebæk 1",
-          "organiser": "Hillerød",
-          "venue": "Hillerød Badmintonklub 1-4",
-          "result": "1-7",
-          "points": "0-4",
-          "outcome": "T",
-          "walkover": "",
-          "played": true,
-          "matchID": "513409",
-          "url": "https://badmintonplayer.dk/DBF/HoldTurnering/Stilling/#5,2026,19079,3,10,,513409,1151,",
-          "games": [
-            {
-              "discipline": "1. D",
-              "home": [
-                {
-                  "id": "348494",
-                  "name": "Mathilde Dahl Plougmann"
-                },
-                {
-                  "id": "348495",
-                  "name": "Alexander Dahl Plougmann"
-                }
-              ],
-              "away": [
-                {
-                  "id": "356803",
-                  "name": "Liam Tosun Brydensholt"
-                },
-                {
-                  "id": "352867",
-                  "name": "Milo Reipurth"
-                }
-              ],
-              "sets": [
-                [
-                  15,
-                  11
-                ],
-                [
-                  15,
-                  13
-                ]
-              ],
-              "winner": "home",
-              "walkover": ""
-            },
-            {
-              "discipline": "4. D",
-              "home": [
-                {
-                  "id": "357024",
-                  "name": "Ella Baldvinsson Frewald"
-                },
-                {
-                  "id": "358845",
-                  "name": "Thor Evan Seitzberg"
-                }
-              ],
-              "away": [
-                {
-                  "id": "355961",
-                  "name": "Peilin Artsilarat"
-                },
-                {
-                  "id": "357080",
-                  "name": "Alex Markovas"
-                }
-              ],
-              "sets": [
-                [
-                  8,
-                  15
-                ],
-                [
-                  8,
-                  15
-                ]
-              ],
-              "winner": "away",
-              "walkover": ""
-            },
-            {
-              "discipline": "2. D",
-              "home": [
-                {
-                  "id": "348495",
-                  "name": "Alexander Dahl Plougmann"
-                },
-                {
-                  "id": "358845",
-                  "name": "Thor Evan Seitzberg"
-                }
-              ],
-              "away": [
-                {
-                  "id": "355961",
-                  "name": "Peilin Artsilarat"
-                },
-                {
-                  "id": "357018",
-                  "name": "Bjørg Hartvig"
-                }
-              ],
-              "sets": [
-                [
-                  7,
-                  15
-                ],
-                [
-                  15,
-                  17
-                ]
-              ],
-              "winner": "away",
-              "walkover": ""
-            },
-            {
-              "discipline": "3. D",
-              "home": [
-                {
-                  "id": "348494",
-                  "name": "Mathilde Dahl Plougmann"
-                },
-                {
-                  "id": "357024",
-                  "name": "Ella Baldvinsson Frewald"
-                }
-              ],
-              "away": [
-                {
-                  "id": "352867",
-                  "name": "Milo Reipurth"
-                },
-                {
-                  "id": "357080",
-                  "name": "Alex Markovas"
-                }
-              ],
-              "sets": [
-                [
-                  12,
-                  15
-                ],
-                [
-                  9,
-                  15
-                ]
-              ],
-              "winner": "away",
-              "walkover": ""
-            },
-            {
-              "discipline": "1. S",
-              "home": [
-                {
-                  "id": "348495",
-                  "name": "Alexander Dahl Plougmann"
-                }
-              ],
-              "away": [
-                {
-                  "id": "356803",
-                  "name": "Liam Tosun Brydensholt"
-                }
-              ],
-              "sets": [
-                [
-                  18,
-                  20
-                ],
-                [
-                  10,
-                  15
-                ]
-              ],
-              "winner": "away",
-              "walkover": ""
-            },
-            {
-              "discipline": "2. S",
-              "home": [
-                {
-                  "id": "348494",
-                  "name": "Mathilde Dahl Plougmann"
-                }
-              ],
-              "away": [
-                {
-                  "id": "355961",
-                  "name": "Peilin Artsilarat"
-                }
-              ],
-              "sets": [
-                [
-                  12,
-                  15
-                ],
-                [
-                  7,
-                  15
-                ]
-              ],
-              "winner": "away",
-              "walkover": ""
-            },
-            {
-              "discipline": "3. S",
-              "home": [
-                {
-                  "id": "358845",
-                  "name": "Thor Evan Seitzberg"
-                }
-              ],
-              "away": [
-                {
-                  "id": "357018",
-                  "name": "Bjørg Hartvig"
-                }
-              ],
-              "sets": [
-                [
-                  11,
-                  15
-                ],
-                [
-                  13,
-                  15
-                ]
-              ],
-              "winner": "away",
-              "walkover": ""
-            },
-            {
-              "discipline": "4. S",
-              "home": [
-                {
-                  "id": "357024",
-                  "name": "Ella Baldvinsson Frewald"
-                }
-              ],
-              "away": [
-                {
-                  "id": "357080",
-                  "name": "Alex Markovas"
-                }
-              ],
-              "sets": [
-                [
-                  15,
-                  17
-                ],
-                [
-                  10,
-                  15
-                ]
-              ],
-              "winner": "away",
-              "walkover": ""
-            }
-          ],
-          "travel": {
-            "min": 23,
-            "km": 19,
-            "precision": "hal",
-            "lat": 55.9204,
-            "lon": 12.2997,
-            "query": "Hillerød Badmintonklub, Hillerød"
-          }
-        },
-        {
-          "date": "2027-01-16",
-          "time": "11:00",
-          "home": "Lillerød 1",
-          "away": "Hørsholm 1",
-          "isHome": false,
-          "opponent": "Lillerød 1",
-          "organiser": "Badminton Roskilde",
-          "venue": "HBH Hallen 4-6",
-          "result": null,
-          "points": null,
-          "outcome": null,
-          "walkover": "",
-          "played": false,
-          "matchID": "513412",
-          "url": "https://badmintonplayer.dk/DBF/HoldTurnering/Stilling/#5,2026,19079,3,10,,513412,1151,",
-          "games": [],
-          "travel": {
-            "min": 44,
-            "km": 52,
-            "precision": "by",
-            "lat": 55.6433,
-            "lon": 12.0819,
-            "query": "HBH Hallen, Roskilde"
-          }
-        },
-        {
-          "date": "2027-01-16",
-          "time": "12:30",
-          "home": "Hørsholm 1",
-          "away": "Badminton Roskilde 2",
-          "isHome": true,
-          "opponent": "Badminton Roskilde 2",
-          "organiser": "Badminton Roskilde",
-          "venue": "HBH Hallen 4-6",
-          "result": null,
-          "points": null,
-          "outcome": null,
-          "walkover": "",
-          "played": false,
-          "matchID": "513413",
-          "url": "https://badmintonplayer.dk/DBF/HoldTurnering/Stilling/#5,2026,19079,3,10,,513413,1151,",
-          "games": [],
-          "travel": {
-            "min": 44,
-            "km": 52,
-            "precision": "by",
-            "lat": 55.6433,
-            "lon": 12.0819,
-            "query": "HBH Hallen, Roskilde"
-          }
-        },
-        {
-          "date": "2027-02-07",
-          "time": "10:15",
-          "home": "Humlebæk 1",
-          "away": "Hørsholm 1",
-          "isHome": false,
-          "opponent": "Humlebæk 1",
-          "organiser": "Slangerup/Skibby",
-          "venue": "Slangerup Idræts- og Kulturcenter 1-2",
-          "result": null,
-          "points": null,
-          "outcome": null,
-          "walkover": "",
-          "played": false,
-          "matchID": "513719",
-          "url": "https://badmintonplayer.dk/DBF/HoldTurnering/Stilling/#5,2026,19079,3,10,,513719,1151,",
-          "games": [],
-          "travel": {
-            "min": 32,
-            "km": 27,
-            "precision": "by",
-            "lat": 55.8456,
-            "lon": 12.1744,
-            "query": "Slangerup Idræts- og Kulturcenter, Slangerup"
-          }
-        },
-        {
-          "date": "2027-02-07",
-          "time": "11:30",
-          "home": "Hørsholm 1",
-          "away": "Slangerup/Skibby 1",
-          "isHome": true,
-          "opponent": "Slangerup/Skibby 1",
-          "organiser": "Slangerup/Skibby",
-          "venue": "Slangerup Idræts- og Kulturcenter 3-6",
-          "result": null,
-          "points": null,
-          "outcome": null,
-          "walkover": "",
-          "played": false,
-          "matchID": "513720",
-          "url": "https://badmintonplayer.dk/DBF/HoldTurnering/Stilling/#5,2026,19079,3,10,,513720,1151,",
-          "games": [],
-          "travel": {
-            "min": 32,
-            "km": 27,
-            "precision": "by",
-            "lat": 55.8456,
-            "lon": 12.1744,
-            "query": "Slangerup Idræts- og Kulturcenter, Slangerup"
-          }
-        },
-        {
-          "date": "2027-03-07",
-          "time": "09:00",
-          "home": "Hørsholm 1",
-          "away": "Hillerød 2",
-          "isHome": true,
-          "opponent": "Hillerød 2",
-          "organiser": "Hillerød",
-          "venue": "Hillerød Badmintonklub 3-5",
-          "result": null,
-          "points": null,
-          "outcome": null,
-          "walkover": "",
-          "played": false,
-          "matchID": "513725",
-          "url": "https://badmintonplayer.dk/DBF/HoldTurnering/Stilling/#5,2026,19079,3,10,,513725,1151,",
-          "games": [],
-          "travel": {
-            "min": 23,
-            "km": 19,
-            "precision": "hal",
-            "lat": 55.9204,
-            "lon": 12.2997,
-            "query": "Hillerød Badmintonklub, Hillerød"
-          }
-        },
-        {
-          "date": "2027-03-07",
-          "time": "10:30",
-          "home": "Badminton Roskilde 2",
-          "away": "Hørsholm 1",
-          "isHome": false,
-          "opponent": "Badminton Roskilde 2",
-          "organiser": "Hillerød",
-          "venue": "Hillerød Badmintonklub 3-5",
-          "result": null,
-          "points": null,
-          "outcome": null,
-          "walkover": "",
-          "played": false,
-          "matchID": "513726",
-          "url": "https://badmintonplayer.dk/DBF/HoldTurnering/Stilling/#5,2026,19079,3,10,,513726,1151,",
-          "games": [],
-          "travel": {
-            "min": 23,
-            "km": 19,
-            "precision": "hal",
-            "lat": 55.9204,
-            "lon": 12.2997,
-            "query": "Hillerød Badmintonklub, Hillerød"
-          }
-        },
-        {
-          "date": "2027-03-21",
-          "time": "09:00",
-          "home": "Badminton Roskilde 1",
-          "away": "Hørsholm 1",
-          "isHome": false,
-          "opponent": "Badminton Roskilde 1",
-          "organiser": "Hørsholm",
-          "venue": "Hørsholm Badminton Hal 1-4",
-          "result": null,
-          "points": null,
-          "outcome": null,
-          "walkover": "",
-          "played": false,
-          "matchID": "513734",
-          "url": "https://badmintonplayer.dk/DBF/HoldTurnering/Stilling/#5,2026,19079,3,10,,513734,1151,",
-          "games": [],
-          "travel": {
-            "min": 0,
-            "km": 0,
-            "precision": "hal",
-            "lat": 55.8783,
-            "lon": 12.5167,
-            "query": "Hørsholm Badminton Hal, Hørsholm"
-          }
-        },
-        {
-          "date": "2027-03-21",
-          "time": "10:30",
-          "home": "Hørsholm 1",
-          "away": "Lillerød 1",
-          "isHome": true,
-          "opponent": "Lillerød 1",
-          "organiser": "Hørsholm",
-          "venue": "Hørsholm Badminton Hal 1-4",
-          "result": null,
-          "points": null,
-          "outcome": null,
-          "walkover": "",
-          "played": false,
-          "matchID": "513732",
-          "url": "https://badmintonplayer.dk/DBF/HoldTurnering/Stilling/#5,2026,19079,3,10,,513732,1151,",
-          "games": [],
-          "travel": {
-            "min": 0,
-            "km": 0,
-            "precision": "hal",
-            "lat": 55.8783,
-            "lon": 12.5167,
-            "query": "Hørsholm Badminton Hal, Hørsholm"
-          }
-        }
-      ],
-      "players": [
-        {
-          "id": "348495",
-          "name": "Alexander Dahl Plougmann",
-          "games": 12,
-          "won": 8,
-          "disciplines": [
-            "D",
-            "S"
-          ],
-          "url": "https://badmintonplayer.dk/DBF/Spiller/VisSpiller/#348495"
-        },
-        {
-          "id": "357024",
-          "name": "Ella Baldvinsson Frewald",
-          "games": 12,
-          "won": 4,
-          "disciplines": [
-            "D",
-            "S"
-          ],
-          "url": "https://badmintonplayer.dk/DBF/Spiller/VisSpiller/#357024"
-        },
-        {
-          "id": "350815",
-          "name": "Cornelius Engen Peetz",
-          "games": 6,
-          "won": 5,
-          "disciplines": [
-            "D",
-            "S"
-          ],
-          "url": "https://badmintonplayer.dk/DBF/Spiller/VisSpiller/#350815"
-        },
-        {
-          "id": "352440",
-          "name": "Ethan Jing",
-          "games": 6,
-          "won": 4,
-          "disciplines": [
-            "D",
-            "S"
-          ],
-          "url": "https://badmintonplayer.dk/DBF/Spiller/VisSpiller/#352440"
-        },
-        {
-          "id": "348494",
-          "name": "Mathilde Dahl Plougmann",
-          "games": 6,
-          "won": 3,
-          "disciplines": [
-            "D",
-            "S"
-          ],
-          "url": "https://badmintonplayer.dk/DBF/Spiller/VisSpiller/#348494"
-        },
-        {
-          "id": "358845",
-          "name": "Thor Evan Seitzberg",
-          "games": 6,
-          "won": 3,
-          "disciplines": [
-            "D",
-            "S"
-          ],
-          "url": "https://badmintonplayer.dk/DBF/Spiller/VisSpiller/#358845"
         }
       ]
     },
