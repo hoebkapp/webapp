@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T17:15:15+00:00",
+ "updated": "2026-12-07T17:30:16+00:00",
  "status": [
   {
    "e": "m:507825",
@@ -1157,6 +1157,20 @@
    "ts": "2026-12-07T10:27:17.570Z"
   },
   {
+   "e": "t:2026-12-09:Ungdom:Elite 2",
+   "p": "335593",
+   "n": "Oliver Vedsted Nørrelund",
+   "s": "ja",
+   "ts": "2026-12-07T17:18:59.687Z"
+  },
+  {
+   "e": "t:2026-12-09:Ungdom:Elite 4",
+   "p": "335593",
+   "n": "Oliver Vedsted Nørrelund",
+   "s": "ja",
+   "ts": "2026-12-07T17:19:01.067Z"
+  },
+  {
    "e": "t:2026-12-09:Voksenfjer",
    "p": "n:daniel-lee-skriver",
    "n": "Daniel Lee Skriver",
@@ -1169,6 +1183,13 @@
    "n": "Line Lindquist",
    "s": "ja",
    "ts": "2026-12-07T10:27:03.694Z"
+  },
+  {
+   "e": "t:2026-12-10:Ungdom:Øvede 3",
+   "p": "335593",
+   "n": "Oliver Vedsted Nørrelund",
+   "s": "ja",
+   "ts": "2026-12-07T17:19:19.901Z"
   },
   {
    "e": "t:2026-12-11:Ungdom:Bredde 3",
@@ -1199,6 +1220,13 @@
    "ts": "2026-11-19T06:37:28.411Z"
   },
   {
+   "e": "t:2026-12-14:Ungdom:Elite 3",
+   "p": "335593",
+   "n": "Oliver Vedsted Nørrelund",
+   "s": "ja",
+   "ts": "2026-12-07T17:19:38.994Z"
+  },
+  {
    "e": "t:2026-12-15:Senior",
    "p": "46015",
    "n": "Line Lindquist",
@@ -1206,11 +1234,39 @@
    "ts": "2026-12-07T10:27:09.120Z"
   },
   {
+   "e": "t:2026-12-15:Ungdom:Øvede 3",
+   "p": "335593",
+   "n": "Oliver Vedsted Nørrelund",
+   "s": "ja",
+   "ts": "2026-12-07T17:20:05.170Z"
+  },
+  {
+   "e": "t:2026-12-16:Ungdom:Elite 2",
+   "p": "335593",
+   "n": "Oliver Vedsted Nørrelund",
+   "s": "ja",
+   "ts": "2026-12-07T17:20:18.368Z"
+  },
+  {
+   "e": "t:2026-12-16:Ungdom:Elite 4",
+   "p": "335593",
+   "n": "Oliver Vedsted Nørrelund",
+   "s": "ja",
+   "ts": "2026-12-07T17:20:18.550Z"
+  },
+  {
    "e": "t:2026-12-17:Senior",
    "p": "46015",
    "n": "Line Lindquist",
    "s": "ja",
    "ts": "2026-12-07T10:27:10.084Z"
+  },
+  {
+   "e": "t:2026-12-17:Ungdom:Øvede 3",
+   "p": "335593",
+   "n": "Oliver Vedsted Nørrelund",
+   "s": "ja",
+   "ts": "2026-12-07T17:20:34.371Z"
   },
   {
    "e": "t:2026-12-18:Ungdom:Bredde 3",
