@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T23:16:31+00:00",
+  "updated": "2026-12-07T05:21:02+00:00",
   "season": "2026",
   "clubID": "1151",
   "source": "badmintonplayer.dk",
@@ -5247,6 +5247,17 @@
       "standing": [
         {
           "pos": "1",
+          "team": "Hillerød 6",
+          "teamID": "122602",
+          "isUs": false,
+          "played": "4",
+          "won": "4",
+          "score": "27-5",
+          "sets": "55-12",
+          "points": "8"
+        },
+        {
+          "pos": "2",
           "team": "Herlev/Hjorten 5",
           "teamID": "122598",
           "isUs": false,
@@ -5255,17 +5266,6 @@
           "score": "24-8",
           "sets": "50-20",
           "points": "8"
-        },
-        {
-          "pos": "2",
-          "team": "Hillerød 6",
-          "teamID": "122602",
-          "isUs": false,
-          "played": "3",
-          "won": "3",
-          "score": "21-3",
-          "sets": "43-6",
-          "points": "6"
         },
         {
           "pos": "3",
@@ -5316,10 +5316,10 @@
           "team": "Brøndby Strand 2",
           "teamID": "122597",
           "isUs": false,
-          "played": "4",
+          "played": "5",
           "won": "0",
-          "score": "4-28",
-          "sets": "15-57",
+          "score": "6-34",
+          "sets": "21-69",
           "points": "0"
         },
         {
