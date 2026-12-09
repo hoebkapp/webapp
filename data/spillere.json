@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T20:23:19+00:00",
+ "updated": "2026-12-09T05:21:01+00:00",
  "season": "2026",
  "clubRanking": [
   {
@@ -1644,14 +1644,14 @@
       "category": "U17 D",
       "points": "1261",
       "matches": "15",
-      "placement": "7512"
+      "placement": "7499"
      },
      {
       "list": "Double",
       "category": "U17 D",
       "points": "1248",
       "matches": "4",
-      "placement": "13953"
+      "placement": "13944"
      },
      {
       "list": "Mix",
@@ -1841,14 +1841,14 @@
       "category": "U13 A",
       "points": "1397",
       "matches": "55",
-      "placement": "6086"
+      "placement": "6081"
      },
      {
       "list": "Double",
       "category": "U13 A",
       "points": "1453",
       "matches": "65",
-      "placement": "10980"
+      "placement": "10978"
      }
     ],
     "license": "Ingen"
@@ -1881,7 +1881,7 @@
       "category": "U13 D",
       "points": "1141",
       "matches": "5",
-      "placement": "10546"
+      "placement": "10522"
      }
     ],
     "license": "Ingen"
@@ -2193,7 +2193,7 @@
       "category": "U15 M",
       "points": "2041",
       "matches": "83",
-      "placement": "2778"
+      "placement": "2776"
      },
      {
       "list": "Double",
@@ -2207,7 +2207,7 @@
       "category": "U15 M",
       "points": "1642",
       "matches": "29",
-      "placement": "4165"
+      "placement": "4154"
      }
     ],
     "license": "Ingen"
@@ -2305,14 +2305,14 @@
       "category": "U17 D",
       "points": "1200",
       "matches": "6",
-      "placement": "8645"
+      "placement": "8641"
      },
      {
       "list": "Double",
       "category": "U17 D",
       "points": "1200",
       "matches": "6",
-      "placement": "14964"
+      "placement": "14965"
      }
     ],
     "license": "Ingen"
@@ -2756,14 +2756,14 @@
       "category": "U11 A-B",
       "points": "1503",
       "matches": "52",
-      "placement": "5274"
+      "placement": "5269"
      },
      {
       "list": "Double",
       "category": "U11 A-B",
       "points": "1468",
       "matches": "43",
-      "placement": "10801"
+      "placement": "10800"
      }
     ],
     "license": "Ingen"
@@ -2869,7 +2869,7 @@
       "category": "SEN D",
       "points": "1499",
       "matches": "4",
-      "placement": "10406"
+      "placement": "10402"
      },
      {
       "list": "Mix",
@@ -3013,14 +3013,14 @@
       "category": "U19 B",
       "points": "1461",
       "matches": "4",
-      "placement": "10894"
+      "placement": "10897"
      },
      {
       "list": "Mix",
       "category": "U19 B",
       "points": "1489",
       "matches": "4",
-      "placement": "5010"
+      "placement": "5003"
      }
     ],
     "license": "Ingen"
@@ -3676,14 +3676,14 @@
       "category": "SEN C-D",
       "points": "1833",
       "matches": "40",
-      "placement": "6375"
+      "placement": "6372"
      },
      {
       "list": "Mix",
       "category": "SEN C-D",
       "points": "1560",
       "matches": "17",
-      "placement": "4546"
+      "placement": "4537"
      }
     ],
     "license": "Ingen"
@@ -4068,7 +4068,7 @@
       "category": "SEN M",
       "points": "3203",
       "matches": "16",
-      "placement": "252"
+      "placement": "253"
      }
     ],
     "license": "Ingen"
@@ -4349,14 +4349,14 @@
       "category": "SEN B",
       "points": "2335",
       "matches": "20",
-      "placement": "3422"
+      "placement": "3420"
      },
      {
       "list": "Mix",
       "category": "SEN B",
       "points": "2287",
       "matches": "7",
-      "placement": "1876"
+      "placement": "1878"
      }
     ],
     "license": "Ingen"
@@ -4911,7 +4911,7 @@
       "category": "SEN A",
       "points": "2935",
       "matches": "9",
-      "placement": "579"
+      "placement": "580"
      }
     ],
     "license": "Ingen"
@@ -5264,7 +5264,7 @@
       "category": "SEN A",
       "points": "2895",
       "matches": "14",
-      "placement": "845"
+      "placement": "844"
      },
      {
       "list": "Double",
@@ -5509,14 +5509,14 @@
       "category": "SEN C",
       "points": "2088",
       "matches": "4",
-      "placement": "2657"
+      "placement": "2655"
      },
      {
       "list": "Double",
       "category": "SEN C",
       "points": "1771",
       "matches": "4",
-      "placement": "6948"
+      "placement": "6949"
      }
     ],
     "license": "Ingen"
@@ -5638,7 +5638,7 @@
       "category": "SEN C",
       "points": "1971",
       "matches": "3",
-      "placement": "5369"
+      "placement": "5363"
      }
     ],
     "license": "Ingen"
@@ -6005,7 +6005,7 @@
       "category": "SEN D",
       "points": "1481",
       "matches": "6",
-      "placement": "10628"
+      "placement": "10634"
      },
      {
       "list": "Mix",
@@ -6214,7 +6214,7 @@
       "category": "U13 B",
       "points": "1305",
       "matches": "29",
-      "placement": "6960"
+      "placement": "6955"
      },
      {
       "list": "Double",
@@ -6598,21 +6598,21 @@
       "category": "U15 M",
       "points": "1877",
       "matches": "71",
-      "placement": "3302"
+      "placement": "3303"
      },
      {
       "list": "Double",
       "category": "U15 M",
       "points": "1894",
       "matches": "76",
-      "placement": "5908"
+      "placement": "5909"
      },
      {
       "list": "Mix",
       "category": "U15 M",
       "points": "1588",
       "matches": "9",
-      "placement": "4415"
+      "placement": "4407"
      }
     ],
     "license": "Ingen"
@@ -7055,14 +7055,14 @@
       "category": "U13 A",
       "points": "1555",
       "matches": "56",
-      "placement": "4950"
+      "placement": "4948"
      },
      {
       "list": "Double",
       "category": "U13 A",
       "points": "1505",
       "matches": "58",
-      "placement": "10320"
+      "placement": "10314"
      }
     ],
     "license": "Ingen"
@@ -7243,14 +7243,14 @@
       "category": "U11 D",
       "points": "1052",
       "matches": "4",
-      "placement": "13211"
+      "placement": "13174"
      },
      {
       "list": "Double",
       "category": "U11 D",
       "points": "902",
       "matches": "5",
-      "placement": "20391"
+      "placement": "20319"
      }
     ],
     "license": "Ingen"
@@ -7373,7 +7373,7 @@
       "category": "SEN C-D",
       "points": "1512",
       "matches": "8",
-      "placement": "10223"
+      "placement": "10217"
      },
      {
       "list": "Mix",
@@ -7680,21 +7680,21 @@
       "category": "U15 A",
       "points": "1910",
       "matches": "86",
-      "placement": "3187"
+      "placement": "3186"
      },
      {
       "list": "Double",
       "category": "U15 A",
       "points": "1526",
       "matches": "54",
-      "placement": "10049"
+      "placement": "10047"
      },
      {
       "list": "Mix",
       "category": "U15 A",
       "points": "1218",
       "matches": "5",
-      "placement": "6593"
+      "placement": "6581"
      }
     ],
     "license": "Ingen"
@@ -7727,14 +7727,14 @@
       "category": "SEN C",
       "points": "1862",
       "matches": "7",
-      "placement": "6129"
+      "placement": "6133"
      },
      {
       "list": "Mix",
       "category": "SEN C",
       "points": "1839",
       "matches": "3",
-      "placement": "3204"
+      "placement": "3198"
      }
     ],
     "license": "Ingen"
@@ -7893,14 +7893,14 @@
       "category": "SEN C-D",
       "points": "1732",
       "matches": "4",
-      "placement": "7448"
+      "placement": "7440"
      },
      {
       "list": "Mix",
       "category": "SEN C-D",
       "points": "1722",
       "matches": "2",
-      "placement": "3729"
+      "placement": "3723"
      }
     ],
     "license": "Ingen"
@@ -8331,14 +8331,14 @@
       "category": "SEN B",
       "points": "1818",
       "matches": "20",
-      "placement": "6485"
+      "placement": "6482"
      },
      {
       "list": "Mix",
       "category": "SEN B",
       "points": "1987",
       "matches": "11",
-      "placement": "2703"
+      "placement": "2702"
      }
     ],
     "license": "Ingen"
@@ -8760,14 +8760,14 @@
       "category": "SEN D",
       "points": "1438",
       "matches": "16",
-      "placement": "11155"
+      "placement": "11153"
      },
      {
       "list": "Mix",
       "category": "SEN D",
       "points": "1272",
       "matches": "8",
-      "placement": "6278"
+      "placement": "6269"
      }
     ],
     "license": "Ingen"
@@ -9192,14 +9192,14 @@
       "category": "SEN A",
       "points": "2550",
       "matches": "18",
-      "placement": "2525"
+      "placement": "2527"
      },
      {
       "list": "Mix",
       "category": "SEN A",
       "points": "2606",
       "matches": "2",
-      "placement": "1179"
+      "placement": "1181"
      }
     ],
     "license": "Ingen"
@@ -9525,14 +9525,14 @@
       "category": "U13 C",
       "points": "1240",
       "matches": "26",
-      "placement": "7980"
+      "placement": "7963"
      },
      {
       "list": "Double",
       "category": "U13 C",
       "points": "1287",
       "matches": "26",
-      "placement": "13084"
+      "placement": "13085"
      }
     ],
     "license": "Ingen"
@@ -9800,14 +9800,14 @@
       "category": "U15 C",
       "points": "1240",
       "matches": "9",
-      "placement": "7980"
+      "placement": "7963"
      },
      {
       "list": "Double",
       "category": "U15 C",
       "points": "1176",
       "matches": "8",
-      "placement": "15735"
+      "placement": "15725"
      },
      {
       "list": "Mix",
@@ -10209,7 +10209,7 @@
       "category": "SEN D",
       "points": "1692",
       "matches": "2",
-      "placement": "8124"
+      "placement": "8123"
      },
      {
       "list": "Mix",
@@ -10733,21 +10733,21 @@
       "category": "U19 B",
       "points": "1850",
       "matches": "11",
-      "placement": "3381"
+      "placement": "3379"
      },
      {
       "list": "Double",
       "category": "U19 B",
       "points": "1634",
       "matches": "14",
-      "placement": "8982"
+      "placement": "8976"
      },
      {
       "list": "Mix",
       "category": "U19 B",
       "points": "1779",
       "matches": "6",
-      "placement": "3446"
+      "placement": "3439"
      }
     ],
     "license": "Ingen"
@@ -10920,7 +10920,7 @@
       "category": "SEN D",
       "points": "1709",
       "matches": "6",
-      "placement": "7816"
+      "placement": "7814"
      }
     ],
     "license": "Ingen"
@@ -11000,14 +11000,14 @@
       "category": "SEN B",
       "points": "2345",
       "matches": "9",
-      "placement": "3389"
+      "placement": "3386"
      },
      {
       "list": "Mix",
       "category": "SEN B",
       "points": "2099",
       "matches": "9",
-      "placement": "2388"
+      "placement": "2387"
      }
     ],
     "license": "Ingen"
@@ -11236,14 +11236,14 @@
       "category": "SEN A",
       "points": "3102",
       "matches": "2",
-      "placement": "807"
+      "placement": "808"
      },
      {
       "list": "Mix",
       "category": "SEN A",
       "points": "3076",
       "matches": "2",
-      "placement": "385"
+      "placement": "386"
      }
     ],
     "license": "Ingen"
@@ -11624,7 +11624,7 @@
       "category": "SEN B",
       "points": "2415",
       "matches": "40",
-      "placement": "3070"
+      "placement": "3069"
      }
     ],
     "license": "Ingen"
@@ -11707,14 +11707,14 @@
       "category": "U17 C",
       "points": "1426",
       "matches": "7",
-      "placement": "5853"
+      "placement": "5847"
      },
      {
       "list": "Double",
       "category": "U17 C",
       "points": "1371",
       "matches": "7",
-      "placement": "11898"
+      "placement": "11895"
      }
     ],
     "license": "Ingen"
@@ -12211,7 +12211,7 @@
       "category": "U15 B",
       "points": "1621",
       "matches": "25",
-      "placement": "4549"
+      "placement": "4547"
      },
      {
       "list": "Double",
@@ -12385,14 +12385,14 @@
       "category": "U13 D",
       "points": "1045",
       "matches": "5",
-      "placement": "13612"
+      "placement": "13557"
      },
      {
       "list": "Double",
       "category": "U13 D",
       "points": "1035",
       "matches": "10",
-      "placement": "19782"
+      "placement": "19712"
      }
     ],
     "license": "Ingen"
@@ -12547,14 +12547,14 @@
       "category": "U13 A",
       "points": "1416",
       "matches": "40",
-      "placement": "5928"
+      "placement": "5920"
      },
      {
       "list": "Double",
       "category": "U13 A",
       "points": "1393",
       "matches": "26",
-      "placement": "11627"
+      "placement": "11623"
      }
     ],
     "license": "Ingen"
@@ -12981,14 +12981,14 @@
       "category": "U13 C",
       "points": "1190",
       "matches": "25",
-      "placement": "9071"
+      "placement": "9054"
      },
      {
       "list": "Double",
       "category": "U13 C",
       "points": "1315",
       "matches": "25",
-      "placement": "12651"
+      "placement": "12650"
      }
     ],
     "license": "Ingen"
@@ -13420,7 +13420,7 @@
       "category": "SEN D",
       "points": "1329",
       "matches": "14",
-      "placement": "5935"
+      "placement": "5923"
      }
     ],
     "license": "Ingen"
@@ -13827,14 +13827,14 @@
       "category": "U11 B",
       "points": "1180",
       "matches": "44",
-      "placement": "9278"
+      "placement": "9265"
      },
      {
       "list": "Double",
       "category": "U11 B",
       "points": "1326",
       "matches": "43",
-      "placement": "12503"
+      "placement": "12501"
      }
     ],
     "license": "Ingen"
@@ -14190,21 +14190,21 @@
       "category": "U15 A",
       "points": "1420",
       "matches": "16",
-      "placement": "5903"
+      "placement": "5895"
      },
      {
       "list": "Double",
       "category": "U15 A",
       "points": "1501",
       "matches": "60",
-      "placement": "10368"
+      "placement": "10363"
      },
      {
       "list": "Mix",
       "category": "U15 A",
       "points": "1472",
       "matches": "28",
-      "placement": "5127"
+      "placement": "5116"
      }
     ],
     "license": "Ingen"
@@ -14387,14 +14387,14 @@
       "category": "U13 A",
       "points": "1349",
       "matches": "50",
-      "placement": "6477"
+      "placement": "6467"
      },
      {
       "list": "Double",
       "category": "U13 A",
       "points": "1380",
       "matches": "37",
-      "placement": "11796"
+      "placement": "11792"
      }
     ],
     "license": "Ingen"
@@ -14760,14 +14760,14 @@
       "category": "U13 C",
       "points": "1116",
       "matches": "21",
-      "placement": "11187"
+      "placement": "11158"
      },
      {
       "list": "Double",
       "category": "U13 C",
       "points": "1215",
       "matches": "23",
-      "placement": "14586"
+      "placement": "14585"
      }
     ],
     "license": "Ingen"
@@ -15309,7 +15309,7 @@
       "category": "U19 B",
       "points": "1536",
       "matches": "6",
-      "placement": "9922"
+      "placement": "9919"
      },
      {
       "list": "Mix",
@@ -15662,14 +15662,14 @@
       "category": "U13 B",
       "points": "1314",
       "matches": "51",
-      "placement": "6856"
+      "placement": "6847"
      },
      {
       "list": "Double",
       "category": "U13 B",
       "points": "1268",
       "matches": "41",
-      "placement": "13413"
+      "placement": "13414"
      }
     ],
     "license": "Ingen"
@@ -16002,21 +16002,21 @@
       "category": "U19 A",
       "points": "1806",
       "matches": "18",
-      "placement": "3522"
+      "placement": "3521"
      },
      {
       "list": "Double",
       "category": "U19 A",
       "points": "1545",
       "matches": "16",
-      "placement": "9838"
+      "placement": "9835"
      },
      {
       "list": "Mix",
       "category": "U19 A",
       "points": "1312",
       "matches": "8",
-      "placement": "6044"
+      "placement": "6034"
      }
     ],
     "license": "Ingen"
@@ -16426,14 +16426,14 @@
       "category": "U11 C",
       "points": "1115",
       "matches": "17",
-      "placement": "11217"
+      "placement": "11189"
      },
      {
       "list": "Double",
       "category": "U11 C",
       "points": "1066",
       "matches": "9",
-      "placement": "19073"
+      "placement": "19021"
      }
     ],
     "license": "Ingen"
@@ -16632,14 +16632,14 @@
       "category": "SEN C",
       "points": "1553",
       "matches": "8",
-      "placement": "9754"
+      "placement": "9750"
      },
      {
       "list": "Mix",
       "category": "SEN C",
       "points": "1548",
       "matches": "4",
-      "placement": "4606"
+      "placement": "4597"
      }
     ],
     "license": "Ingen"
@@ -17301,14 +17301,14 @@
       "category": "SEN A",
       "points": "2303",
       "matches": "28",
-      "placement": "3556"
+      "placement": "3554"
      },
      {
       "list": "Mix",
       "category": "SEN A",
       "points": "2522",
       "matches": "28",
-      "placement": "1360"
+      "placement": "1362"
      }
     ],
     "license": "Ingen"
@@ -17784,14 +17784,14 @@
       "category": "SEN B-C",
       "points": "2120",
       "matches": "8",
-      "placement": "4478"
+      "placement": "4475"
      },
      {
       "list": "Mix",
       "category": "SEN B-C",
       "points": "2006",
       "matches": "4",
-      "placement": "2649"
+      "placement": "2648"
      }
     ],
     "license": "Ingen"
@@ -17963,7 +17963,7 @@
       "category": "U17 D",
       "points": "1246",
       "matches": "8",
-      "placement": "7877"
+      "placement": "7858"
      },
      {
       "list": "Double",
@@ -18284,7 +18284,7 @@
       "category": "SEN A",
       "points": "2418",
       "matches": "6",
-      "placement": "1581"
+      "placement": "1584"
      }
     ],
     "license": "Ingen"
@@ -18675,7 +18675,7 @@
       "category": "SEN C-D",
       "points": "1740",
       "matches": "12",
-      "placement": "7326"
+      "placement": "7318"
      },
      {
       "list": "Mix",
@@ -19829,14 +19829,14 @@
       "category": "SEN B",
       "points": "2058",
       "matches": "24",
-      "placement": "4841"
+      "placement": "4842"
      },
      {
       "list": "Mix",
       "category": "SEN B",
       "points": "1790",
       "matches": "13",
-      "placement": "3404"
+      "placement": "3398"
      }
     ],
     "license": "Ingen"
@@ -19894,7 +19894,7 @@
       "category": "SEN C-D",
       "points": "1507",
       "matches": "2",
-      "placement": "10303"
+      "placement": "10296"
      },
      {
       "list": "Mix",
@@ -19959,7 +19959,7 @@
       "category": "SEN D",
       "points": "1685",
       "matches": "2",
-      "placement": "8266"
+      "placement": "8263"
      },
      {
       "list": "Mix",
@@ -20310,14 +20310,14 @@
       "category": "SEN B",
       "points": "2313",
       "matches": "14",
-      "placement": "2096"
+      "placement": "2098"
      },
      {
       "list": "Double",
       "category": "SEN B",
       "points": "2240",
       "matches": "14",
-      "placement": "3869"
+      "placement": "3872"
      }
     ],
     "license": "Ingen"
@@ -20632,7 +20632,7 @@
       "category": "SEN B",
       "points": "2152",
       "matches": "5",
-      "placement": "2235"
+      "placement": "2233"
      }
     ],
     "license": "Ingen"
@@ -20765,7 +20765,7 @@
       "category": "SEN B",
       "points": "2323",
       "matches": "18",
-      "placement": "3474"
+      "placement": "3473"
      }
     ],
     "license": "Ingen"
@@ -20920,14 +20920,14 @@
       "category": "SEN A",
       "points": "2773",
       "matches": "14",
-      "placement": "1746"
+      "placement": "1747"
      },
      {
       "list": "Mix",
       "category": "SEN A",
       "points": "2788",
       "matches": "7",
-      "placement": "828"
+      "placement": "831"
      }
     ],
     "license": "Ingen"
@@ -21254,7 +21254,7 @@
       "category": "SEN C",
       "points": "1971",
       "matches": "17",
-      "placement": "5369"
+      "placement": "5363"
      },
      {
       "list": "Mix",
@@ -21384,14 +21384,14 @@
       "category": "U19 C",
       "points": "1319",
       "matches": "7",
-      "placement": "6791"
+      "placement": "6783"
      },
      {
       "list": "Double",
       "category": "U19 C",
       "points": "1258",
       "matches": "4",
-      "placement": "13612"
+      "placement": "13611"
      }
     ],
     "license": "Ingen"
@@ -21487,14 +21487,14 @@
       "category": "SEN D",
       "points": "1518",
       "matches": "6",
-      "placement": "5188"
+      "placement": "5186"
      },
      {
       "list": "Double",
       "category": "SEN D",
       "points": "1540",
       "matches": "6",
-      "placement": "9884"
+      "placement": "9881"
      }
     ],
     "license": "Ingen"
@@ -21694,14 +21694,14 @@
       "category": "SEN C-D",
       "points": "1739",
       "matches": "7",
-      "placement": "7346"
+      "placement": "7338"
      },
      {
       "list": "Mix",
       "category": "SEN C-D",
       "points": "1706",
       "matches": "2",
-      "placement": "3823"
+      "placement": "3815"
      }
     ],
     "license": "Ingen"
@@ -22193,7 +22193,7 @@
       "category": "SEN D",
       "points": "1187",
       "matches": "10",
-      "placement": "6792"
+      "placement": "6778"
      }
     ],
     "license": "Ingen"
@@ -22251,14 +22251,14 @@
       "category": "SEN B",
       "points": "1989",
       "matches": "1",
-      "placement": "2943"
+      "placement": "2941"
      },
      {
       "list": "Double",
       "category": "SEN B",
       "points": "2121",
       "matches": "1",
-      "placement": "4469"
+      "placement": "4466"
      },
      {
       "list": "Mix",
@@ -22570,21 +22570,21 @@
       "category": "U15 A",
       "points": "1779",
       "matches": "47",
-      "placement": "3625"
+      "placement": "3623"
      },
      {
       "list": "Double",
       "category": "U15 A",
       "points": "1810",
       "matches": "53",
-      "placement": "6556"
+      "placement": "6555"
      },
      {
       "list": "Mix",
       "category": "U15 A",
       "points": "1533",
       "matches": "4",
-      "placement": "4682"
+      "placement": "4671"
      }
     ],
     "license": "Ingen"
@@ -23284,14 +23284,14 @@
       "category": "SEN M-A",
       "points": "2613",
       "matches": "17",
-      "placement": "2263"
+      "placement": "2264"
      },
      {
       "list": "Mix",
       "category": "SEN M-A",
       "points": "2546",
       "matches": "17",
-      "placement": "1304"
+      "placement": "1306"
      }
     ],
     "license": "Ingen"
@@ -23650,7 +23650,7 @@
       "category": "SEN D",
       "points": "1685",
       "matches": "16",
-      "placement": "8266"
+      "placement": "8263"
      }
     ],
     "license": "Ingen"
@@ -24181,14 +24181,14 @@
       "category": "SEN D",
       "points": "1341",
       "matches": "26",
-      "placement": "12268"
+      "placement": "12267"
      },
      {
       "list": "Mix",
       "category": "SEN D",
       "points": "1146",
       "matches": "7",
-      "placement": "7051"
+      "placement": "7037"
      }
     ],
     "license": "Ingen"
@@ -24862,14 +24862,14 @@
       "category": "SEN A",
       "points": "2225",
       "matches": "1",
-      "placement": "3942"
+      "placement": "3943"
      },
      {
       "list": "Mix",
       "category": "SEN A",
       "points": "2317",
       "matches": "3",
-      "placement": "1805"
+      "placement": "1808"
      }
     ],
     "license": "Ingen"
@@ -24952,14 +24952,14 @@
       "category": "U13 D",
       "points": "1100",
       "matches": "5",
-      "placement": "11615"
+      "placement": "11592"
      },
      {
       "list": "Double",
       "category": "U13 D",
       "points": "1100",
       "matches": "5",
-      "placement": "17918"
+      "placement": "17904"
      }
     ],
     "license": "Ingen"
@@ -25795,21 +25795,21 @@
       "category": "SEN B-C",
       "points": "1761",
       "matches": "5",
-      "placement": "3714"
+      "placement": "3712"
      },
      {
       "list": "Double",
       "category": "SEN B-C",
       "points": "2136",
       "matches": "49",
-      "placement": "4391"
+      "placement": "4389"
      },
      {
       "list": "Mix",
       "category": "SEN B-C",
       "points": "1861",
       "matches": "10",
-      "placement": "3120"
+      "placement": "3115"
      }
     ],
     "license": "Ingen"
@@ -26387,14 +26387,14 @@
       "category": "U11 D",
       "points": "1040",
       "matches": "4",
-      "placement": "13701"
+      "placement": "13646"
      },
      {
       "list": "Double",
       "category": "U11 D",
       "points": "1078",
       "matches": "7",
-      "placement": "18763"
+      "placement": "18717"
      }
     ],
     "license": "Ingen"
@@ -26833,14 +26833,14 @@
       "category": "SEN B-C",
       "points": "2100",
       "matches": "40",
-      "placement": "4604"
+      "placement": "4603"
      },
      {
       "list": "Mix",
       "category": "SEN B-C",
       "points": "1912",
       "matches": "16",
-      "placement": "2970"
+      "placement": "2966"
      }
     ],
     "license": "Ingen"
@@ -27148,7 +27148,7 @@
       "category": "U15 M",
       "points": "2001",
       "matches": "90",
-      "placement": "2897"
+      "placement": "2895"
      },
      {
       "list": "Double",
@@ -27162,7 +27162,7 @@
       "category": "U15 M",
       "points": "1671",
       "matches": "24",
-      "placement": "4020"
+      "placement": "4013"
      }
     ],
     "license": "Ingen"
@@ -27517,14 +27517,14 @@
       "category": "U13 B",
       "points": "1324",
       "matches": "23",
-      "placement": "6726"
+      "placement": "6719"
      },
      {
       "list": "Double",
       "category": "U13 B",
       "points": "1341",
       "matches": "24",
-      "placement": "12268"
+      "placement": "12267"
      }
     ],
     "license": "Ingen"
@@ -27920,14 +27920,14 @@
       "category": "SEN A",
       "points": "2321",
       "matches": "1",
-      "placement": "3486"
+      "placement": "3484"
      },
      {
       "list": "Mix",
       "category": "SEN A",
       "points": "2511",
       "matches": "2",
-      "placement": "1381"
+      "placement": "1383"
      }
     ],
     "license": "Ingen"
@@ -28167,14 +28167,14 @@
       "category": "SEN C",
       "points": "1630",
       "matches": "7",
-      "placement": "9013"
+      "placement": "9006"
      },
      {
       "list": "Mix",
       "category": "SEN C",
       "points": "1695",
       "matches": "5",
-      "placement": "3898"
+      "placement": "3888"
      }
     ],
     "license": "Ingen"
@@ -28513,14 +28513,14 @@
       "category": "SEN A",
       "points": "2558",
       "matches": "14",
-      "placement": "2497"
+      "placement": "2495"
      },
      {
       "list": "Mix",
       "category": "SEN A",
       "points": "2541",
       "matches": "15",
-      "placement": "1311"
+      "placement": "1313"
      }
     ],
     "license": "Ingen"
@@ -28593,14 +28593,14 @@
       "category": "U17 D",
       "points": "1240",
       "matches": "18",
-      "placement": "7980"
+      "placement": "7963"
      },
      {
       "list": "Double",
       "category": "U17 D",
       "points": "1303",
       "matches": "6",
-      "placement": "12822"
+      "placement": "12818"
      }
     ],
     "license": "Ingen"
@@ -28781,14 +28781,14 @@
       "category": "U15 D",
       "points": "1138",
       "matches": "19",
-      "placement": "10607"
+      "placement": "10584"
      },
      {
       "list": "Double",
       "category": "U15 D",
       "points": "1234",
       "matches": "16",
-      "placement": "14208"
+      "placement": "14205"
      },
      {
       "list": "Mix",
@@ -29062,14 +29062,14 @@
       "category": "SEN B-C",
       "points": "2071",
       "matches": "24",
-      "placement": "4773"
+      "placement": "4770"
      },
      {
       "list": "Mix",
       "category": "SEN B-C",
       "points": "1968",
       "matches": "15",
-      "placement": "2778"
+      "placement": "2777"
      }
     ],
     "license": "Ingen"
@@ -29437,14 +29437,14 @@
       "category": "U13 B",
       "points": "1361",
       "matches": "39",
-      "placement": "6376"
+      "placement": "6371"
      },
      {
       "list": "Double",
       "category": "U13 B",
       "points": "1331",
       "matches": "32",
-      "placement": "12402"
+      "placement": "12405"
      }
     ],
     "license": "Ingen"
@@ -29897,21 +29897,21 @@
       "category": "U17 E",
       "points": "2308",
       "matches": "69",
-      "placement": "2107"
+      "placement": "2108"
      },
      {
       "list": "Double",
       "category": "U17 E",
       "points": "2089",
       "matches": "58",
-      "placement": "4662"
+      "placement": "4660"
      },
      {
       "list": "Mix",
       "category": "U17 E",
       "points": "1677",
       "matches": "25",
-      "placement": "3994"
+      "placement": "3986"
      }
     ],
     "license": ""
@@ -30242,14 +30242,14 @@
       "category": "U13 A",
       "points": "1362",
       "matches": "59",
-      "placement": "6368"
+      "placement": "6362"
      },
      {
       "list": "Double",
       "category": "U13 A",
       "points": "1365",
       "matches": "46",
-      "placement": "11969"
+      "placement": "11966"
      }
     ],
     "license": "Ingen"
@@ -30811,7 +30811,7 @@
       "category": "SEN D",
       "points": "1322",
       "matches": "12",
-      "placement": "5980"
+      "placement": "5969"
      }
     ],
     "license": "Ingen"
@@ -30891,14 +30891,14 @@
       "category": "U15 D",
       "points": "1150",
       "matches": "7",
-      "placement": "9990"
+      "placement": "9977"
      },
      {
       "list": "Double",
       "category": "U15 D",
       "points": "1166",
       "matches": "8",
-      "placement": "15966"
+      "placement": "15959"
      }
     ],
     "license": "Ingen"
@@ -31218,14 +31218,14 @@
       "category": "U11 C",
       "points": "1149",
       "matches": "9",
-      "placement": "10375"
+      "placement": "10350"
      },
      {
       "list": "Double",
       "category": "U11 C",
       "points": "1122",
       "matches": "5",
-      "placement": "17356"
+      "placement": "17338"
      }
     ],
     "license": "Ingen"
@@ -31617,14 +31617,14 @@
       "category": "U13 C",
       "points": "1247",
       "matches": "25",
-      "placement": "7860"
+      "placement": "7841"
      },
      {
       "list": "Double",
       "category": "U13 C",
       "points": "1254",
       "matches": "23",
-      "placement": "13682"
+      "placement": "13679"
      }
     ],
     "license": "Ingen"
@@ -32013,14 +32013,14 @@
       "category": "U15 C",
       "points": "1284",
       "matches": "30",
-      "placement": "7209"
+      "placement": "7199"
      },
      {
       "list": "Double",
       "category": "U15 C",
       "points": "1250",
       "matches": "19",
-      "placement": "13767"
+      "placement": "13762"
      },
      {
       "list": "Mix",
@@ -32150,14 +32150,14 @@
       "category": "SEN C-D",
       "points": "1844",
       "matches": "8",
-      "placement": "6278"
+      "placement": "6277"
      },
      {
       "list": "Mix",
       "category": "SEN C-D",
       "points": "1799",
       "matches": "3",
-      "placement": "3365"
+      "placement": "3360"
      }
     ],
     "license": "Ingen"
@@ -32212,14 +32212,14 @@
     "rankings": [
      {
       "list": "Double",
-      "category": "SEN D",
+      "category": "SEN",
       "points": "1689",
       "matches": "2",
-      "placement": "8188"
+      "placement": ""
      },
      {
       "list": "Mix",
-      "category": "SEN D",
+      "category": "SEN",
       "points": "1732",
       "matches": "1",
       "placement": ""
@@ -32916,21 +32916,21 @@
       "category": "U15 A",
       "points": "1670",
       "matches": "63",
-      "placement": "4260"
+      "placement": "4259"
      },
      {
       "list": "Double",
       "category": "U15 A",
       "points": "1550",
       "matches": "42",
-      "placement": "9786"
+      "placement": "9783"
      },
      {
       "list": "Mix",
       "category": "U15 A",
       "points": "1450",
       "matches": "11",
-      "placement": "5273"
+      "placement": "5263"
      }
     ],
     "license": "Ingen"
@@ -33149,14 +33149,14 @@
       "category": "SEN D",
       "points": "1677",
       "matches": "10",
-      "placement": "8399"
+      "placement": "8398"
      },
      {
       "list": "Mix",
       "category": "SEN D",
       "points": "1744",
       "matches": "5",
-      "placement": "3609"
+      "placement": "3603"
      }
     ],
     "license": "Ingen"
@@ -33214,14 +33214,14 @@
       "category": "U15 D",
       "points": "1155",
       "matches": "6",
-      "placement": "9871"
+      "placement": "9855"
      },
      {
       "list": "Double",
       "category": "U15 D",
       "points": "1166",
       "matches": "5",
-      "placement": "15966"
+      "placement": "15959"
      }
     ],
     "license": "Ingen"
@@ -33850,7 +33850,7 @@
       "category": "SEN A",
       "points": "2936",
       "matches": "7",
-      "placement": "576"
+      "placement": "577"
      }
     ],
     "license": "Ingen"
@@ -33933,14 +33933,14 @@
       "category": "SEN B",
       "points": "2063",
       "matches": "5",
-      "placement": "2721"
+      "placement": "2720"
      },
      {
       "list": "Double",
       "category": "SEN B",
       "points": "2078",
       "matches": "7",
-      "placement": "4728"
+      "placement": "4726"
      },
      {
       "list": "Mix",
@@ -34637,14 +34637,14 @@
       "category": "U15 B",
       "points": "1526",
       "matches": "74",
-      "placement": "5128"
+      "placement": "5125"
      },
      {
       "list": "Double",
       "category": "U15 B",
       "points": "1365",
       "matches": "40",
-      "placement": "11969"
+      "placement": "11966"
      },
      {
       "list": "Mix",
@@ -35073,7 +35073,7 @@
       "category": "U13 B",
       "points": "1312",
       "matches": "34",
-      "placement": "6879"
+      "placement": "6871"
      },
      {
       "list": "Double",
@@ -35397,14 +35397,14 @@
       "category": "SEN C",
       "points": "1909",
       "matches": "8",
-      "placement": "5809"
+      "placement": "5807"
      },
      {
       "list": "Mix",
       "category": "SEN C",
       "points": "1878",
       "matches": "4",
-      "placement": "3065"
+      "placement": "3062"
      }
     ],
     "license": "Ingen"
@@ -35612,14 +35612,14 @@
       "category": "U15 D",
       "points": "1150",
       "matches": "8",
-      "placement": "9990"
+      "placement": "9977"
      },
      {
       "list": "Double",
       "category": "U15 D",
       "points": "1182",
       "matches": "5",
-      "placement": "15583"
+      "placement": "15571"
      }
     ],
     "license": "Ingen"
@@ -36046,21 +36046,21 @@
       "category": "U15 B",
       "points": "1648",
       "matches": "55",
-      "placement": "4401"
+      "placement": "4398"
      },
      {
       "list": "Double",
       "category": "U15 B",
       "points": "1598",
       "matches": "48",
-      "placement": "9327"
+      "placement": "9323"
      },
      {
       "list": "Mix",
       "category": "U15 B",
       "points": "1330",
       "matches": "23",
-      "placement": "5925"
+      "placement": "5914"
      }
     ],
     "license": "Ingen"
@@ -36243,14 +36243,14 @@
       "category": "SEN B",
       "points": "2001",
       "matches": "1",
-      "placement": "2897"
+      "placement": "2895"
      },
      {
       "list": "Double",
       "category": "SEN B",
       "points": "2006",
       "matches": "8",
-      "placement": "5138"
+      "placement": "5136"
      },
      {
       "list": "Mix",
@@ -36534,14 +36534,14 @@
       "category": "U11 D",
       "points": "1078",
       "matches": "2",
-      "placement": "12531"
+      "placement": "12494"
      },
      {
       "list": "Double",
       "category": "U11 D",
       "points": "1064",
       "matches": "2",
-      "placement": "19108"
+      "placement": "19054"
      }
     ],
     "license": "Ingen"
@@ -36649,7 +36649,7 @@
       "category": "SEN C",
       "points": "1591",
       "matches": "7",
-      "placement": "9394"
+      "placement": "9387"
      }
     ],
     "license": "Ingen"
@@ -37438,7 +37438,7 @@
       "category": "SEN B-C",
       "points": "2121",
       "matches": "20",
-      "placement": "4469"
+      "placement": "4466"
      },
      {
       "list": "Mix",
@@ -37625,7 +37625,7 @@
       "category": "SEN D",
       "points": "1676",
       "matches": "2",
-      "placement": "8422"
+      "placement": "8421"
      }
     ],
     "license": "Ingen"
@@ -38128,7 +38128,7 @@
       "category": "SEN A",
       "points": "3065",
       "matches": "10",
-      "placement": "403"
+      "placement": "405"
      }
     ],
     "license": "Ingen"
@@ -38693,14 +38693,14 @@
       "category": "U13 B",
       "points": "1619",
       "matches": "78",
-      "placement": "4566"
+      "placement": "4564"
      },
      {
       "list": "Double",
       "category": "U13 B",
       "points": "1295",
       "matches": "33",
-      "placement": "12945"
+      "placement": "12944"
      }
     ],
     "license": "Ingen"
@@ -39058,14 +39058,14 @@
       "category": "U19 A",
       "points": "2151",
       "matches": "29",
-      "placement": "2517"
+      "placement": "2515"
      },
      {
       "list": "Double",
       "category": "U19 A",
       "points": "1737",
       "matches": "19",
-      "placement": "7375"
+      "placement": "7368"
      },
      {
       "list": "Mix",
@@ -39691,14 +39691,14 @@
       "category": "SEN A",
       "points": "2876",
       "matches": "11",
-      "placement": "1426"
+      "placement": "1427"
      },
      {
       "list": "Mix",
       "category": "SEN A",
       "points": "2875",
       "matches": "11",
-      "placement": "665"
+      "placement": "668"
      }
     ],
     "license": "Ingen"
@@ -40680,14 +40680,14 @@
       "category": "U13 C",
       "points": "1164",
       "matches": "13",
-      "placement": "9638"
+      "placement": "9621"
      },
      {
       "list": "Double",
       "category": "U13 C",
       "points": "1072",
       "matches": "13",
-      "placement": "18992"
+      "placement": "18941"
      }
     ],
     "license": "Ingen"
@@ -40884,21 +40884,21 @@
       "category": "SEN A",
       "points": "2616",
       "matches": "6",
-      "placement": "1420"
+      "placement": "1421"
      },
      {
       "list": "Double",
       "category": "SEN A",
       "points": "2650",
       "matches": "27",
-      "placement": "2139"
+      "placement": "2140"
      },
      {
       "list": "Mix",
       "category": "SEN A",
       "points": "2558",
       "matches": "5",
-      "placement": "1272"
+      "placement": "1273"
      }
     ],
     "license": "Ingen"
@@ -41334,14 +41334,14 @@
       "category": "SEN C",
       "points": "1660",
       "matches": "16",
-      "placement": "8669"
+      "placement": "8662"
      },
      {
       "list": "Mix",
       "category": "SEN C",
       "points": "1515",
       "matches": "8",
-      "placement": "4806"
+      "placement": "4799"
      }
     ],
     "license": "Ingen"
@@ -41901,14 +41901,14 @@
       "category": "SEN D",
       "points": "1415",
       "matches": "43",
-      "placement": "11399"
+      "placement": "11401"
      },
      {
       "list": "Mix",
       "category": "SEN D",
       "points": "1279",
       "matches": "15",
-      "placement": "6235"
+      "placement": "6227"
      }
     ],
     "license": "Ingen"
@@ -42764,14 +42764,14 @@
       "category": "SEN D",
       "points": "1511",
       "matches": "12",
-      "placement": "5240"
+      "placement": "5237"
      },
      {
       "list": "Double",
       "category": "SEN D",
       "points": "1588",
       "matches": "13",
-      "placement": "9427"
+      "placement": "9420"
      }
     ],
     "license": "Ingen"
@@ -43009,14 +43009,14 @@
       "category": "U11 C",
       "points": "1246",
       "matches": "27",
-      "placement": "7877"
+      "placement": "7858"
      },
      {
       "list": "Double",
       "category": "U11 C",
       "points": "1130",
       "matches": "13",
-      "placement": "17121"
+      "placement": "17106"
      }
     ],
     "license": "Ingen"
@@ -43329,14 +43329,14 @@
       "category": "SEN D",
       "points": "1707",
       "matches": "6",
-      "placement": "7854"
+      "placement": "7850"
      },
      {
       "list": "Mix",
       "category": "SEN D",
       "points": "1701",
       "matches": "3",
-      "placement": "3853"
+      "placement": "3844"
      }
     ],
     "license": "Ingen"
@@ -43482,14 +43482,14 @@
       "category": "SEN D",
       "points": "1469",
       "matches": "2",
-      "placement": "5514"
+      "placement": "5509"
      },
      {
       "list": "Double",
       "category": "SEN D",
       "points": "1338",
       "matches": "6",
-      "placement": "12308"
+      "placement": "12309"
      },
      {
       "list": "Mix",
@@ -43604,14 +43604,14 @@
       "category": "SEN C",
       "points": "1793",
       "matches": "8",
-      "placement": "3579"
+      "placement": "3576"
      },
      {
       "list": "Double",
       "category": "SEN C",
       "points": "2011",
       "matches": "14",
-      "placement": "5110"
+      "placement": "5107"
      },
      {
       "list": "Mix",
@@ -43834,14 +43834,14 @@
       "category": "U17 B",
       "points": "1686",
       "matches": "22",
-      "placement": "4160"
+      "placement": "4158"
      },
      {
       "list": "Double",
       "category": "U17 B",
       "points": "1581",
       "matches": "25",
-      "placement": "9498"
+      "placement": "9491"
      },
      {
       "list": "Mix",
@@ -43881,14 +43881,14 @@
       "category": "U15 C",
       "points": "1354",
       "matches": "8",
-      "placement": "6444"
+      "placement": "6434"
      },
      {
       "list": "Double",
       "category": "U15 C",
       "points": "1258",
       "matches": "8",
-      "placement": "13612"
+      "placement": "13611"
      }
     ],
     "license": "Ingen"
@@ -43971,14 +43971,14 @@
       "category": "U13 D",
       "points": "1100",
       "matches": "4",
-      "placement": "11615"
+      "placement": "11592"
      },
      {
       "list": "Double",
       "category": "U13 D",
       "points": "1100",
       "matches": "4",
-      "placement": "17918"
+      "placement": "17904"
      }
     ],
     "license": "Ingen"
@@ -44293,14 +44293,14 @@
       "category": "U13 C",
       "points": "1229",
       "matches": "19",
-      "placement": "8146"
+      "placement": "8129"
      },
      {
       "list": "Double",
       "category": "U13 C",
       "points": "1145",
       "matches": "10",
-      "placement": "16809"
+      "placement": "16787"
      }
     ],
     "license": "Ingen"
@@ -44566,14 +44566,14 @@
       "category": "SEN C-D",
       "points": "1723",
       "matches": "10",
-      "placement": "7596"
+      "placement": "7589"
      },
      {
       "list": "Mix",
       "category": "SEN C-D",
       "points": "1749",
       "matches": "5",
-      "placement": "3588"
+      "placement": "3580"
      }
     ],
     "license": "Ingen"
@@ -44671,14 +44671,14 @@
       "category": "U17 D",
       "points": "1200",
       "matches": "8",
-      "placement": "8645"
+      "placement": "8641"
      },
      {
       "list": "Double",
       "category": "U17 D",
       "points": "1216",
       "matches": "7",
-      "placement": "14561"
+      "placement": "14560"
      },
      {
       "list": "Mix",
@@ -44971,14 +44971,14 @@
       "category": "U13 C",
       "points": "1155",
       "matches": "18",
-      "placement": "9871"
+      "placement": "9855"
      },
      {
       "list": "Double",
       "category": "U13 C",
       "points": "1145",
       "matches": "10",
-      "placement": "16809"
+      "placement": "16787"
      }
     ],
     "license": "Ingen"
@@ -45184,14 +45184,14 @@
       "category": "U15 C",
       "points": "1227",
       "matches": "11",
-      "placement": "8176"
+      "placement": "8161"
      },
      {
       "list": "Double",
       "category": "U15 C",
       "points": "1374",
       "matches": "28",
-      "placement": "11865"
+      "placement": "11860"
      },
      {
       "list": "Mix",
@@ -45325,14 +45325,14 @@
       "category": "U13 D",
       "points": "1046",
       "matches": "7",
-      "placement": "13586"
+      "placement": "13532"
      },
      {
       "list": "Double",
       "category": "U13 D",
       "points": "1035",
       "matches": "9",
-      "placement": "19782"
+      "placement": "19712"
      }
     ],
     "license": "Ingen"
@@ -45541,14 +45541,14 @@
       "category": "U11 D",
       "points": "1054",
       "matches": "2",
-      "placement": "13169"
+      "placement": "13131"
      },
      {
       "list": "Double",
       "category": "U11 D",
       "points": "1092",
       "matches": "4",
-      "placement": "18496"
+      "placement": "18457"
      }
     ],
     "license": "Ingen"
