@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-09T17:45:12+00:00",
+ "updated": "2026-12-09T20:30:14+00:00",
  "scriptVersion": "2026-11-29.4",
  "latest": {
-  "players": 109,
-  "emails": 101,
-  "loggedIn": 151,
-  "active7": 48,
-  "active30": 105,
+  "players": 110,
+  "emails": 102,
+  "loggedIn": 152,
+  "active7": 50,
+  "active30": 106,
   "followers": 28,
   "teamFollows": 34,
   "tourFollows": 1,
@@ -15,7 +15,7 @@
   "mailOff": 2,
   "leaders": 11,
   "admins": 8,
-  "parents": 63
+  "parents": 64
  },
  "history": [
   {
@@ -772,11 +772,11 @@
    "date": "2026-12-08"
   },
   {
-   "players": 109,
-   "emails": 101,
-   "loggedIn": 151,
-   "active7": 48,
-   "active30": 105,
+   "players": 110,
+   "emails": 102,
+   "loggedIn": 152,
+   "active7": 50,
+   "active30": 106,
    "followers": 28,
    "teamFollows": 34,
    "tourFollows": 1,
@@ -785,7 +785,7 @@
    "mailOff": 2,
    "leaders": 11,
    "admins": 8,
-   "parents": 63,
+   "parents": 64,
    "date": "2026-12-09"
   }
  ]
