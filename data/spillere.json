@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T05:21:01+00:00",
+ "updated": "2026-12-09T19:19:57+00:00",
  "season": "2026",
  "clubRanking": [
   {
@@ -200,20 +200,6 @@
   },
   {
    "rank": 15,
-   "id": "364606",
-   "name": "Torbjørn Petersson",
-   "teams": [
-    "MOT 4+4 Serie 3-4"
-   ],
-   "played": 3,
-   "won": 3,
-   "winPct": 100,
-   "pointsFor": 132,
-   "avgPoints": 44.0,
-   "avgDiff": 3.0
-  },
-  {
-   "rank": 16,
    "id": "7157",
    "name": "Per Viuff Christensen",
    "teams": [
@@ -227,7 +213,7 @@
    "avgDiff": 0
   },
   {
-   "rank": 17,
+   "rank": 16,
    "id": "46015",
    "name": "Line Lindquist",
    "teams": [
@@ -241,7 +227,7 @@
    "avgDiff": 0
   },
   {
-   "rank": 18,
+   "rank": 17,
    "id": "13008",
    "name": "Anders Frewald",
    "teams": [
@@ -255,7 +241,7 @@
    "avgDiff": 12.5
   },
   {
-   "rank": 19,
+   "rank": 18,
    "id": "328467",
    "name": "Mathilde Baldvinsson Frewald",
    "teams": [
@@ -270,7 +256,7 @@
    "avgDiff": 11.0
   },
   {
-   "rank": 20,
+   "rank": 19,
    "id": "348191",
    "name": "Manfred Bjørn Kirk",
    "teams": [
@@ -284,7 +270,7 @@
    "avgDiff": 13.1
   },
   {
-   "rank": 21,
+   "rank": 20,
    "id": "362187",
    "name": "Max van Daalen",
    "teams": [
@@ -298,7 +284,7 @@
    "avgDiff": 9.1
   },
   {
-   "rank": 22,
+   "rank": 21,
    "id": "12881",
    "name": "Katrine Schou Andersen",
    "teams": [
@@ -312,7 +298,7 @@
    "avgDiff": 9.2
   },
   {
-   "rank": 23,
+   "rank": 22,
    "id": "12992",
    "name": "Henriette Stang Hellen",
    "teams": [
@@ -327,7 +313,7 @@
    "avgDiff": 6.1
   },
   {
-   "rank": 24,
+   "rank": 23,
    "id": "334106",
    "name": "Malthe Larsen",
    "teams": [
@@ -341,7 +327,7 @@
    "avgDiff": 8.3
   },
   {
-   "rank": 25,
+   "rank": 24,
    "id": "38545",
    "name": "Shankar Ralhan",
    "teams": [
@@ -355,7 +341,7 @@
    "avgDiff": 8.4
   },
   {
-   "rank": 26,
+   "rank": 25,
    "id": "324944",
    "name": "August Drescher",
    "teams": [
@@ -369,7 +355,7 @@
    "avgDiff": 10.4
   },
   {
-   "rank": 27,
+   "rank": 26,
    "id": "320930",
    "name": "Julius Tolsøe",
    "teams": [
@@ -383,7 +369,7 @@
    "avgDiff": 10.0
   },
   {
-   "rank": 28,
+   "rank": 27,
    "id": "9643",
    "name": "Kim Eriksen",
    "teams": [
@@ -398,7 +384,7 @@
    "avgDiff": 7.0
   },
   {
-   "rank": 29,
+   "rank": 28,
    "id": "362880",
    "name": "Jonas Gaudesen",
    "teams": [
@@ -410,6 +396,20 @@
    "pointsFor": 164,
    "avgPoints": 32.8,
    "avgDiff": 8.2
+  },
+  {
+   "rank": 29,
+   "id": "364606",
+   "name": "Torbjørn Petersson",
+   "teams": [
+    "MOT 4+4 Serie 3-4"
+   ],
+   "played": 6,
+   "won": 5,
+   "winPct": 83,
+   "pointsFor": 242,
+   "avgPoints": 40.3,
+   "avgDiff": 6.5
   },
   {
    "rank": 30,
@@ -541,34 +541,20 @@
   },
   {
    "rank": 39,
-   "id": "348034",
-   "name": "Dorte Glintborg",
+   "id": "309153",
+   "name": "Mark saejueng",
    "teams": [
     "MOT 4+4 Serie 3-4"
    ],
-   "played": 6,
-   "won": 4,
-   "winPct": 67,
-   "pointsFor": 148,
-   "avgPoints": 29.6,
-   "avgDiff": 6.8
+   "played": 10,
+   "won": 7,
+   "winPct": 70,
+   "pointsFor": 309,
+   "avgPoints": 30.9,
+   "avgDiff": 4.8
   },
   {
    "rank": 40,
-   "id": "337294",
-   "name": "Julie Bille Rannes",
-   "teams": [
-    "MOT 4+4 Serie 3-4"
-   ],
-   "played": 6,
-   "won": 4,
-   "winPct": 67,
-   "pointsFor": 187,
-   "avgPoints": 37.4,
-   "avgDiff": 7.6
-  },
-  {
-   "rank": 41,
    "id": "352440",
    "name": "Ethan Jing",
    "teams": [
@@ -582,21 +568,21 @@
    "avgDiff": 5.3
   },
   {
-   "rank": 42,
-   "id": "250193",
-   "name": "Hans Christian Blomberg",
+   "rank": 41,
+   "id": "337294",
+   "name": "Julie Bille Rannes",
    "teams": [
     "MOT 4+4 Serie 3-4"
    ],
-   "played": 6,
-   "won": 4,
+   "played": 9,
+   "won": 6,
    "winPct": 67,
-   "pointsFor": 157,
-   "avgPoints": 26.2,
-   "avgDiff": 5.5
+   "pointsFor": 277,
+   "avgPoints": 34.6,
+   "avgDiff": 4.5
   },
   {
-   "rank": 43,
+   "rank": 42,
    "id": "367929",
    "name": "liam yuliang zhang",
    "teams": [
@@ -610,7 +596,7 @@
    "avgDiff": 5.2
   },
   {
-   "rank": 44,
+   "rank": 43,
    "id": "251767",
    "name": "Christian Skytt",
    "teams": [
@@ -622,6 +608,20 @@
    "pointsFor": 379,
    "avgPoints": 31.6,
    "avgDiff": 3.1
+  },
+  {
+   "rank": 44,
+   "id": "250193",
+   "name": "Hans Christian Blomberg",
+   "teams": [
+    "MOT 4+4 Serie 3-4"
+   ],
+   "played": 9,
+   "won": 6,
+   "winPct": 67,
+   "pointsFor": 247,
+   "avgPoints": 27.4,
+   "avgDiff": 3.3
   },
   {
    "rank": 45,
@@ -653,20 +653,6 @@
   },
   {
    "rank": 47,
-   "id": "358565",
-   "name": "Vincent Ziyu Ding",
-   "teams": [
-    "MOT 4+4 Serie 3-4"
-   ],
-   "played": 6,
-   "won": 4,
-   "winPct": 67,
-   "pointsFor": 194,
-   "avgPoints": 32.3,
-   "avgDiff": 0.5
-  },
-  {
-   "rank": 48,
    "id": "13123",
    "name": "Camilla Strøm",
    "teams": [
@@ -678,6 +664,20 @@
    "pointsFor": 283,
    "avgPoints": 28.3,
    "avgDiff": 1.7
+  },
+  {
+   "rank": 48,
+   "id": "368914",
+   "name": "Inga Stein Burgaard",
+   "teams": [
+    "MOT 4+4 Serie 3-4"
+   ],
+   "played": 3,
+   "won": 2,
+   "winPct": 67,
+   "pointsFor": 104,
+   "avgPoints": 34.7,
+   "avgDiff": -0.7
   },
   {
    "rank": 49,
@@ -796,20 +796,6 @@
   },
   {
    "rank": 57,
-   "id": "309153",
-   "name": "Mark saejueng",
-   "teams": [
-    "MOT 4+4 Serie 3-4"
-   ],
-   "played": 7,
-   "won": 4,
-   "winPct": 57,
-   "pointsFor": 193,
-   "avgPoints": 27.6,
-   "avgDiff": 1.9
-  },
-  {
-   "rank": 58,
    "id": "158737",
    "name": "Michael Schutt Nielsen",
    "teams": [
@@ -824,19 +810,32 @@
    "avgDiff": 2.2
   },
   {
-   "rank": 59,
-   "id": "339514",
-   "name": "Sutthita Høybye",
+   "rank": 58,
+   "id": "348034",
+   "name": "Dorte Glintborg",
    "teams": [
-    "MOT 4+4 Elite/Mester",
     "MOT 4+4 Serie 3-4"
    ],
-   "played": 15,
-   "won": 8,
-   "winPct": 53,
-   "pointsFor": 362,
-   "avgPoints": 24.1,
-   "avgDiff": -0.3
+   "played": 9,
+   "won": 5,
+   "winPct": 56,
+   "pointsFor": 226,
+   "avgPoints": 28.2,
+   "avgDiff": 2.5
+  },
+  {
+   "rank": 59,
+   "id": "358565",
+   "name": "Vincent Ziyu Ding",
+   "teams": [
+    "MOT 4+4 Serie 3-4"
+   ],
+   "played": 9,
+   "won": 5,
+   "winPct": 56,
+   "pointsFor": 289,
+   "avgPoints": 32.1,
+   "avgDiff": 0.1
   },
   {
    "rank": 60,
@@ -912,6 +911,21 @@
   },
   {
    "rank": 65,
+   "id": "339514",
+   "name": "Sutthita Høybye",
+   "teams": [
+    "MOT 4+4 Serie 3-4",
+    "MOT 4+4 Elite/Mester"
+   ],
+   "played": 18,
+   "won": 9,
+   "winPct": 50,
+   "pointsFor": 437,
+   "avgPoints": 24.3,
+   "avgDiff": -1.2
+  },
+  {
+   "rank": 66,
    "id": "358845",
    "name": "Thor Evan Seitzberg",
    "teams": [
@@ -925,7 +939,7 @@
    "avgDiff": 0.8
   },
   {
-   "rank": 66,
+   "rank": 67,
    "id": "357320",
    "name": "Sebastian Feodor Nilsson",
    "teams": [
@@ -939,7 +953,7 @@
    "avgDiff": -6.3
   },
   {
-   "rank": 67,
+   "rank": 68,
    "id": "346993",
    "name": "Mikkel Christian Korsholm",
    "teams": [
@@ -953,7 +967,7 @@
    "avgDiff": -0.2
   },
   {
-   "rank": 68,
+   "rank": 69,
    "id": "358591",
    "name": "Bertil Emil Bæhrenz Peetz",
    "teams": [
@@ -967,7 +981,7 @@
    "avgDiff": -6.2
   },
   {
-   "rank": 69,
+   "rank": 70,
    "id": "335593",
    "name": "Oliver Vedsted Nørrelund",
    "teams": [
@@ -981,7 +995,7 @@
    "avgDiff": 4.0
   },
   {
-   "rank": 70,
+   "rank": 71,
    "id": "352483",
    "name": "Birk Lund Dujardin",
    "teams": [
@@ -996,7 +1010,7 @@
    "avgDiff": 5.7
   },
   {
-   "rank": 71,
+   "rank": 72,
    "id": "310855",
    "name": "Emil Tvedergaard Blöndal",
    "teams": [
@@ -1010,7 +1024,7 @@
    "avgDiff": -1.3
   },
   {
-   "rank": 72,
+   "rank": 73,
    "id": "308293",
    "name": "Henrik Lund Frandsen",
    "teams": [
@@ -1024,7 +1038,7 @@
    "avgDiff": -3.2
   },
   {
-   "rank": 73,
+   "rank": 74,
    "id": "352443",
    "name": "Anton Kromann-Bach",
    "teams": [
@@ -1038,7 +1052,7 @@
    "avgDiff": -1.8
   },
   {
-   "rank": 74,
+   "rank": 75,
    "id": "318476",
    "name": "Valdemar Bæhrenz Peetz",
    "teams": [
@@ -1053,7 +1067,7 @@
    "avgDiff": -3.2
   },
   {
-   "rank": 75,
+   "rank": 76,
    "id": "92804",
    "name": "Jack Søgaard",
    "teams": [
@@ -1068,7 +1082,7 @@
    "avgDiff": -1.5
   },
   {
-   "rank": 76,
+   "rank": 77,
    "id": "366570",
    "name": "Malthe Hommel",
    "teams": [
@@ -1082,7 +1096,7 @@
    "avgDiff": -5.7
   },
   {
-   "rank": 77,
+   "rank": 78,
    "id": "337844",
    "name": "Ellen Krogh-Larsen",
    "teams": [
@@ -1096,7 +1110,7 @@
    "avgDiff": -2.3
   },
   {
-   "rank": 78,
+   "rank": 79,
    "id": "362341",
    "name": "Villas Alexander Worm",
    "teams": [
@@ -1110,7 +1124,7 @@
    "avgDiff": -2.7
   },
   {
-   "rank": 79,
+   "rank": 80,
    "id": "339513",
    "name": "Camilla Engel Post",
    "teams": [
@@ -1124,12 +1138,12 @@
    "avgDiff": -4.2
   },
   {
-   "rank": 80,
+   "rank": 81,
    "id": "361298",
    "name": "Stine Lund Nielsen",
    "teams": [
-    "MOT 4+4 Elite/Mester",
-    "MOT 4+4 Serie 3-4"
+    "MOT 4+4 Serie 3-4",
+    "MOT 4+4 Elite/Mester"
    ],
    "played": 12,
    "won": 4,
@@ -1139,7 +1153,7 @@
    "avgDiff": -2.9
   },
   {
-   "rank": 81,
+   "rank": 82,
    "id": "314546",
    "name": "Andreas Tønnesen",
    "teams": [
@@ -1153,7 +1167,7 @@
    "avgDiff": -1.3
   },
   {
-   "rank": 82,
+   "rank": 83,
    "id": "357024",
    "name": "Ella Baldvinsson Frewald",
    "teams": [
@@ -1167,7 +1181,7 @@
    "avgDiff": -3.6
   },
   {
-   "rank": 83,
+   "rank": 84,
    "id": "364056",
    "name": "Mikkel Honoré Hansen",
    "teams": [
@@ -1181,7 +1195,7 @@
    "avgDiff": -5.5
   },
   {
-   "rank": 84,
+   "rank": 85,
    "id": "348494",
    "name": "Mathilde Dahl Plougmann",
    "teams": [
@@ -1196,7 +1210,7 @@
    "avgDiff": -6.6
   },
   {
-   "rank": 85,
+   "rank": 86,
    "id": "24376",
    "name": "Christian Skovgaard",
    "teams": [
@@ -1210,7 +1224,7 @@
    "avgDiff": -3.8
   },
   {
-   "rank": 86,
+   "rank": 87,
    "id": "357481",
    "name": "Nikolaj Feodor Nilsson",
    "teams": [
@@ -1224,7 +1238,7 @@
    "avgDiff": -2.4
   },
   {
-   "rank": 87,
+   "rank": 88,
    "id": "346992",
    "name": "Carl Grønfeldt",
    "teams": [
@@ -1238,12 +1252,12 @@
    "avgDiff": -7.7
   },
   {
-   "rank": 88,
+   "rank": 89,
    "id": "339512",
    "name": "Anders Franck Berger Christensen",
    "teams": [
-    "MOT 4+4 Elite/Mester",
-    "MOT 4+4 Serie 3-4"
+    "MOT 4+4 Serie 3-4",
+    "MOT 4+4 Elite/Mester"
    ],
    "played": 18,
    "won": 4,
@@ -1253,7 +1267,7 @@
    "avgDiff": -6.8
   },
   {
-   "rank": 89,
+   "rank": 90,
    "id": "341039",
    "name": "Ole Friis",
    "teams": [
@@ -1267,7 +1281,7 @@
    "avgDiff": -6.8
   },
   {
-   "rank": 90,
+   "rank": 91,
    "id": "365636",
    "name": "Bertram Stenbæk Bro",
    "teams": [
@@ -1281,7 +1295,7 @@
    "avgDiff": -10.0
   },
   {
-   "rank": 91,
+   "rank": 92,
    "id": "330871",
    "name": "Peter Østergaard",
    "teams": [
@@ -1295,12 +1309,12 @@
    "avgDiff": -3.7
   },
   {
-   "rank": 92,
+   "rank": 93,
    "id": "337891",
    "name": "Ina Finlander",
    "teams": [
-    "MOT 4+4 Elite/Mester",
-    "MOT 4+4 Serie 3-4"
+    "MOT 4+4 Serie 3-4",
+    "MOT 4+4 Elite/Mester"
    ],
    "played": 17,
    "won": 3,
@@ -1310,7 +1324,7 @@
    "avgDiff": -6.0
   },
   {
-   "rank": 93,
+   "rank": 94,
    "id": "245961",
    "name": "Jesper Østergaard",
    "teams": [
@@ -1324,7 +1338,7 @@
    "avgDiff": -5.8
   },
   {
-   "rank": 94,
+   "rank": 95,
    "id": "268924",
    "name": "Marianne Seydel Jørgensen",
    "teams": [
@@ -1338,7 +1352,7 @@
    "avgDiff": -5.3
   },
   {
-   "rank": 95,
+   "rank": 96,
    "id": "330795",
    "name": "Brit Johannessen",
    "teams": [
@@ -1352,7 +1366,7 @@
    "avgDiff": -7.6
   },
   {
-   "rank": 96,
+   "rank": 97,
    "id": "330569",
    "name": "Anders Johannessen",
    "teams": [
@@ -1367,7 +1381,7 @@
    "avgDiff": -6.5
   },
   {
-   "rank": 97,
+   "rank": 98,
    "id": "345764",
    "name": "Emilie Drescher",
    "teams": [
@@ -1381,12 +1395,12 @@
    "avgDiff": -12.6
   },
   {
-   "rank": 98,
+   "rank": 99,
    "id": "344356",
    "name": "Malthe Kiilerich",
    "teams": [
-    "MOT 4+4 Elite/Mester",
-    "MOT 4+4 Serie 3-4"
+    "MOT 4+4 Serie 3-4",
+    "MOT 4+4 Elite/Mester"
    ],
    "played": 14,
    "won": 1,
@@ -1396,7 +1410,7 @@
    "avgDiff": -10.4
   },
   {
-   "rank": 99,
+   "rank": 100,
    "id": "277780",
    "name": "Mathilde Peetz",
    "teams": [
@@ -1411,7 +1425,7 @@
    "avgDiff": -12.0
   },
   {
-   "rank": 100,
+   "rank": 101,
    "id": "362351",
    "name": "Clara Høgh Staufeldt",
    "teams": [
@@ -1425,7 +1439,7 @@
    "avgDiff": -10.3
   },
   {
-   "rank": 101,
+   "rank": 102,
    "id": "362167",
    "name": "William Løvenholdt Petersen",
    "teams": [
@@ -1439,7 +1453,7 @@
    "avgDiff": -5.7
   },
   {
-   "rank": 102,
+   "rank": 103,
    "id": "362348",
    "name": "Zahra Gita Deb",
    "teams": [
@@ -1453,7 +1467,7 @@
    "avgDiff": -11.3
   },
   {
-   "rank": 103,
+   "rank": 104,
    "id": "362602",
    "name": "Marvin Nørmark",
    "teams": [
@@ -1467,7 +1481,7 @@
    "avgDiff": -10.4
   },
   {
-   "rank": 104,
+   "rank": 105,
    "id": "352441",
    "name": "Nolan Jing",
    "teams": [
@@ -1481,7 +1495,7 @@
    "avgDiff": -13.5
   },
   {
-   "rank": 105,
+   "rank": 106,
    "id": "364196",
    "name": "Fie B. Kobberup",
    "teams": [
@@ -1495,7 +1509,7 @@
    "avgDiff": -10.3
   },
   {
-   "rank": 106,
+   "rank": 107,
    "id": "336560",
    "name": "Tue Krogh-Larsen",
    "teams": [
@@ -1509,7 +1523,7 @@
    "avgDiff": -13.0
   },
   {
-   "rank": 107,
+   "rank": 108,
    "id": "352356",
    "name": "Carl Emil Jensen",
    "teams": [
@@ -1523,7 +1537,7 @@
    "avgDiff": -13.6
   },
   {
-   "rank": 108,
+   "rank": 109,
    "id": "335592",
    "name": "William Vedsted Nørrelund",
    "teams": [
@@ -1537,7 +1551,7 @@
    "avgDiff": -14.0
   },
   {
-   "rank": 109,
+   "rank": 110,
    "id": "367264",
    "name": "Pulin Dhar",
    "teams": [
@@ -1651,7 +1665,7 @@
       "category": "U17 D",
       "points": "1248",
       "matches": "4",
-      "placement": "13944"
+      "placement": "13938"
      },
      {
       "list": "Mix",
@@ -1848,7 +1862,7 @@
       "category": "U13 A",
       "points": "1453",
       "matches": "65",
-      "placement": "10978"
+      "placement": "10972"
      }
     ],
     "license": "Ingen"
@@ -1881,7 +1895,7 @@
       "category": "U13 D",
       "points": "1141",
       "matches": "5",
-      "placement": "10522"
+      "placement": "10523"
      }
     ],
     "license": "Ingen"
@@ -2200,14 +2214,14 @@
       "category": "U15 M",
       "points": "1905",
       "matches": "83",
-      "placement": "5842"
+      "placement": "5839"
      },
      {
       "list": "Mix",
       "category": "U15 M",
       "points": "1642",
       "matches": "29",
-      "placement": "4154"
+      "placement": "4150"
      }
     ],
     "license": "Ingen"
@@ -2305,14 +2319,14 @@
       "category": "U17 D",
       "points": "1200",
       "matches": "6",
-      "placement": "8641"
+      "placement": "8640"
      },
      {
       "list": "Double",
       "category": "U17 D",
       "points": "1200",
       "matches": "6",
-      "placement": "14965"
+      "placement": "14962"
      }
     ],
     "license": "Ingen"
@@ -2763,7 +2777,7 @@
       "category": "U11 A-B",
       "points": "1468",
       "matches": "43",
-      "placement": "10800"
+      "placement": "10794"
      }
     ],
     "license": "Ingen"
@@ -2869,7 +2883,7 @@
       "category": "SEN D",
       "points": "1499",
       "matches": "4",
-      "placement": "10402"
+      "placement": "10396"
      },
      {
       "list": "Mix",
@@ -3013,14 +3027,14 @@
       "category": "U19 B",
       "points": "1461",
       "matches": "4",
-      "placement": "10897"
+      "placement": "10891"
      },
      {
       "list": "Mix",
       "category": "U19 B",
       "points": "1489",
       "matches": "4",
-      "placement": "5003"
+      "placement": "4999"
      }
     ],
     "license": "Ingen"
@@ -3127,8 +3141,8 @@
    "id": "339512",
    "name": "Anders Franck Berger Christensen",
    "teams": [
-    "MOT 4+4 Elite/Mester",
-    "MOT 4+4 Serie 3-4"
+    "MOT 4+4 Serie 3-4",
+    "MOT 4+4 Elite/Mester"
    ],
    "adult": true,
    "games": [
@@ -3676,14 +3690,14 @@
       "category": "SEN C-D",
       "points": "1833",
       "matches": "40",
-      "placement": "6372"
+      "placement": "6369"
      },
      {
       "list": "Mix",
       "category": "SEN C-D",
       "points": "1560",
       "matches": "17",
-      "placement": "4537"
+      "placement": "4533"
      }
     ],
     "license": "Ingen"
@@ -4054,7 +4068,7 @@
       "category": "SEN M",
       "points": "3136",
       "matches": "12",
-      "placement": "467"
+      "placement": "466"
      },
      {
       "list": "Double",
@@ -4068,7 +4082,7 @@
       "category": "SEN M",
       "points": "3203",
       "matches": "16",
-      "placement": "253"
+      "placement": "252"
      }
     ],
     "license": "Ingen"
@@ -4349,14 +4363,14 @@
       "category": "SEN B",
       "points": "2335",
       "matches": "20",
-      "placement": "3420"
+      "placement": "3418"
      },
      {
       "list": "Mix",
       "category": "SEN B",
       "points": "2287",
       "matches": "7",
-      "placement": "1878"
+      "placement": "1876"
      }
     ],
     "license": "Ingen"
@@ -4897,21 +4911,21 @@
       "category": "SEN A",
       "points": "3123",
       "matches": "6",
-      "placement": "485"
+      "placement": "484"
      },
      {
       "list": "Double",
       "category": "SEN A",
       "points": "3091",
       "matches": "19",
-      "placement": "847"
+      "placement": "845"
      },
      {
       "list": "Mix",
       "category": "SEN A",
       "points": "2935",
       "matches": "9",
-      "placement": "580"
+      "placement": "579"
      }
     ],
     "license": "Ingen"
@@ -5264,14 +5278,14 @@
       "category": "SEN A",
       "points": "2895",
       "matches": "14",
-      "placement": "844"
+      "placement": "843"
      },
      {
       "list": "Double",
       "category": "SEN A",
       "points": "2903",
       "matches": "14",
-      "placement": "1341"
+      "placement": "1339"
      }
     ],
     "license": "Ingen"
@@ -5516,7 +5530,7 @@
       "category": "SEN C",
       "points": "1771",
       "matches": "4",
-      "placement": "6949"
+      "placement": "6946"
      }
     ],
     "license": "Ingen"
@@ -5638,7 +5652,7 @@
       "category": "SEN C",
       "points": "1971",
       "matches": "3",
-      "placement": "5363"
+      "placement": "5360"
      }
     ],
     "license": "Ingen"
@@ -6005,7 +6019,7 @@
       "category": "SEN D",
       "points": "1481",
       "matches": "6",
-      "placement": "10634"
+      "placement": "10628"
      },
      {
       "list": "Mix",
@@ -6214,14 +6228,14 @@
       "category": "U13 B",
       "points": "1305",
       "matches": "29",
-      "placement": "6955"
+      "placement": "6954"
      },
      {
       "list": "Double",
       "category": "U13 B",
       "points": "1232",
       "matches": "25",
-      "placement": "14239"
+      "placement": "14235"
      }
     ],
     "license": "Ingen"
@@ -6605,14 +6619,14 @@
       "category": "U15 M",
       "points": "1894",
       "matches": "76",
-      "placement": "5909"
+      "placement": "5906"
      },
      {
       "list": "Mix",
       "category": "U15 M",
       "points": "1588",
       "matches": "9",
-      "placement": "4407"
+      "placement": "4403"
      }
     ],
     "license": "Ingen"
@@ -7062,7 +7076,7 @@
       "category": "U13 A",
       "points": "1505",
       "matches": "58",
-      "placement": "10314"
+      "placement": "10308"
      }
     ],
     "license": "Ingen"
@@ -7243,14 +7257,14 @@
       "category": "U11 D",
       "points": "1052",
       "matches": "4",
-      "placement": "13174"
+      "placement": "13176"
      },
      {
       "list": "Double",
       "category": "U11 D",
       "points": "902",
       "matches": "5",
-      "placement": "20319"
+      "placement": "20313"
      }
     ],
     "license": "Ingen"
@@ -7373,7 +7387,7 @@
       "category": "SEN C-D",
       "points": "1512",
       "matches": "8",
-      "placement": "10217"
+      "placement": "10211"
      },
      {
       "list": "Mix",
@@ -7687,14 +7701,14 @@
       "category": "U15 A",
       "points": "1526",
       "matches": "54",
-      "placement": "10047"
+      "placement": "10041"
      },
      {
       "list": "Mix",
       "category": "U15 A",
       "points": "1218",
       "matches": "5",
-      "placement": "6581"
+      "placement": "6576"
      }
     ],
     "license": "Ingen"
@@ -7727,14 +7741,14 @@
       "category": "SEN C",
       "points": "1862",
       "matches": "7",
-      "placement": "6133"
+      "placement": "6130"
      },
      {
       "list": "Mix",
       "category": "SEN C",
       "points": "1839",
       "matches": "3",
-      "placement": "3198"
+      "placement": "3194"
      }
     ],
     "license": "Ingen"
@@ -7893,14 +7907,14 @@
       "category": "SEN C-D",
       "points": "1732",
       "matches": "4",
-      "placement": "7440"
+      "placement": "7435"
      },
      {
       "list": "Mix",
       "category": "SEN C-D",
       "points": "1722",
       "matches": "2",
-      "placement": "3723"
+      "placement": "3719"
      }
     ],
     "license": "Ingen"
@@ -8331,14 +8345,14 @@
       "category": "SEN B",
       "points": "1818",
       "matches": "20",
-      "placement": "6482"
+      "placement": "6479"
      },
      {
       "list": "Mix",
       "category": "SEN B",
       "points": "1987",
       "matches": "11",
-      "placement": "2702"
+      "placement": "2699"
      }
     ],
     "license": "Ingen"
@@ -8760,14 +8774,14 @@
       "category": "SEN D",
       "points": "1438",
       "matches": "16",
-      "placement": "11153"
+      "placement": "11149"
      },
      {
       "list": "Mix",
       "category": "SEN D",
       "points": "1272",
       "matches": "8",
-      "placement": "6269"
+      "placement": "6265"
      }
     ],
     "license": "Ingen"
@@ -9185,21 +9199,21 @@
       "category": "SEN A",
       "points": "2601",
       "matches": "15",
-      "placement": "1446"
+      "placement": "1445"
      },
      {
       "list": "Double",
       "category": "SEN A",
       "points": "2550",
       "matches": "18",
-      "placement": "2527"
+      "placement": "2525"
      },
      {
       "list": "Mix",
       "category": "SEN A",
       "points": "2606",
       "matches": "2",
-      "placement": "1181"
+      "placement": "1179"
      }
     ],
     "license": "Ingen"
@@ -9525,14 +9539,14 @@
       "category": "U13 C",
       "points": "1240",
       "matches": "26",
-      "placement": "7963"
+      "placement": "7964"
      },
      {
       "list": "Double",
       "category": "U13 C",
       "points": "1287",
       "matches": "26",
-      "placement": "13085"
+      "placement": "13082"
      }
     ],
     "license": "Ingen"
@@ -9800,14 +9814,14 @@
       "category": "U15 C",
       "points": "1240",
       "matches": "9",
-      "placement": "7963"
+      "placement": "7964"
      },
      {
       "list": "Double",
       "category": "U15 C",
       "points": "1176",
       "matches": "8",
-      "placement": "15725"
+      "placement": "15722"
      },
      {
       "list": "Mix",
@@ -10209,7 +10223,7 @@
       "category": "SEN D",
       "points": "1692",
       "matches": "2",
-      "placement": "8123"
+      "placement": "8118"
      },
      {
       "list": "Mix",
@@ -10740,14 +10754,14 @@
       "category": "U19 B",
       "points": "1634",
       "matches": "14",
-      "placement": "8976"
+      "placement": "8970"
      },
      {
       "list": "Mix",
       "category": "U19 B",
       "points": "1779",
       "matches": "6",
-      "placement": "3439"
+      "placement": "3435"
      }
     ],
     "license": "Ingen"
@@ -10920,7 +10934,7 @@
       "category": "SEN D",
       "points": "1709",
       "matches": "6",
-      "placement": "7814"
+      "placement": "7809"
      }
     ],
     "license": "Ingen"
@@ -11000,14 +11014,14 @@
       "category": "SEN B",
       "points": "2345",
       "matches": "9",
-      "placement": "3386"
+      "placement": "3384"
      },
      {
       "list": "Mix",
       "category": "SEN B",
       "points": "2099",
       "matches": "9",
-      "placement": "2387"
+      "placement": "2385"
      }
     ],
     "license": "Ingen"
@@ -11236,14 +11250,14 @@
       "category": "SEN A",
       "points": "3102",
       "matches": "2",
-      "placement": "808"
+      "placement": "806"
      },
      {
       "list": "Mix",
       "category": "SEN A",
       "points": "3076",
       "matches": "2",
-      "placement": "386"
+      "placement": "385"
      }
     ],
     "license": "Ingen"
@@ -11624,7 +11638,7 @@
       "category": "SEN B",
       "points": "2415",
       "matches": "40",
-      "placement": "3069"
+      "placement": "3067"
      }
     ],
     "license": "Ingen"
@@ -11707,14 +11721,14 @@
       "category": "U17 C",
       "points": "1426",
       "matches": "7",
-      "placement": "5847"
+      "placement": "5848"
      },
      {
       "list": "Double",
       "category": "U17 C",
       "points": "1371",
       "matches": "7",
-      "placement": "11895"
+      "placement": "11889"
      }
     ],
     "license": "Ingen"
@@ -12218,7 +12232,7 @@
       "category": "U15 B",
       "points": "1412",
       "matches": "17",
-      "placement": "11432"
+      "placement": "11426"
      },
      {
       "list": "Mix",
@@ -12385,14 +12399,14 @@
       "category": "U13 D",
       "points": "1045",
       "matches": "5",
-      "placement": "13557"
+      "placement": "13559"
      },
      {
       "list": "Double",
       "category": "U13 D",
       "points": "1035",
       "matches": "10",
-      "placement": "19712"
+      "placement": "19706"
      }
     ],
     "license": "Ingen"
@@ -12554,7 +12568,7 @@
       "category": "U13 A",
       "points": "1393",
       "matches": "26",
-      "placement": "11623"
+      "placement": "11617"
      }
     ],
     "license": "Ingen"
@@ -12981,14 +12995,14 @@
       "category": "U13 C",
       "points": "1190",
       "matches": "25",
-      "placement": "9054"
+      "placement": "9056"
      },
      {
       "list": "Double",
       "category": "U13 C",
       "points": "1315",
       "matches": "25",
-      "placement": "12650"
+      "placement": "12645"
      }
     ],
     "license": "Ingen"
@@ -13228,6 +13242,90 @@
    "adult": true,
    "games": [
     {
+     "date": "2026-11-29",
+     "team": "MOT 4+4 Serie 3-4",
+     "teamName": "Hørsholm 3",
+     "opponentTeam": "Frederikssund 5",
+     "matchID": "510523",
+     "discipline": "1. MD",
+     "partner": [
+      "Mark saejueng"
+     ],
+     "opponents": [
+      "Rikke Kristine Fyllgraf Andersen"
+     ],
+     "sets": [
+      [
+       15,
+       4
+      ],
+      [
+       10,
+       15
+      ],
+      [
+       15,
+       13
+      ]
+     ],
+     "won": true,
+     "walkover": ""
+    },
+    {
+     "date": "2026-11-29",
+     "team": "MOT 4+4 Serie 3-4",
+     "teamName": "Hørsholm 3",
+     "opponentTeam": "Frederikssund 5",
+     "matchID": "510523",
+     "discipline": "2. DD",
+     "partner": [
+      "Inga Stein Burgaard"
+     ],
+     "opponents": [
+      "Karina Toft Horsleben",
+      "Eva Søbæk Christiansen"
+     ],
+     "sets": [
+      [
+       12,
+       15
+      ],
+      [
+       11,
+       15
+      ]
+     ],
+     "won": false,
+     "walkover": ""
+    },
+    {
+     "date": "2026-11-29",
+     "team": "MOT 4+4 Serie 3-4",
+     "teamName": "Hørsholm 3",
+     "opponentTeam": "Frederikssund 5",
+     "matchID": "510523",
+     "discipline": "3. DD",
+     "partner": [
+      "Sutthita Høybye"
+     ],
+     "opponents": [
+      "Rikke Kristine Fyllgraf Andersen",
+      "Karina Toft Horsleben"
+     ],
+     "sets": [
+      [
+       11,
+       15
+      ],
+      [
+       4,
+       15
+      ]
+     ],
+     "won": false,
+     "walkover": ""
+    },
+    {
      "date": "2026-11-22",
      "team": "MOT 4+4 Serie 3-4",
      "teamName": "Hørsholm 3",
@@ -13383,23 +13481,23 @@
      "walkover": "V"
     }
    ],
-   "played": 6,
-   "won": 4,
-   "lost": 2,
-   "winPct": 67,
-   "pointsFor": 148,
-   "pointsAgainst": 114,
-   "avgPoints": 29.6,
-   "avgDiff": 6.8,
-   "setsWon": 8,
-   "setsLost": 3,
+   "played": 9,
+   "won": 5,
+   "lost": 4,
+   "winPct": 56,
+   "pointsFor": 226,
+   "pointsAgainst": 206,
+   "avgPoints": 28.2,
+   "avgDiff": 2.5,
+   "setsWon": 10,
+   "setsLost": 8,
    "byDiscipline": {
     "MD": {
-     "played": 2,
-     "won": 2
+     "played": 3,
+     "won": 3
     },
     "DD": {
-     "played": 4,
+     "played": 6,
      "won": 2
     }
    },
@@ -13413,14 +13511,14 @@
       "category": "SEN D",
       "points": "1443",
       "matches": "30",
-      "placement": "11104"
+      "placement": "11098"
      },
      {
       "list": "Mix",
       "category": "SEN D",
       "points": "1329",
       "matches": "14",
-      "placement": "5923"
+      "placement": "5919"
      }
     ],
     "license": "Ingen"
@@ -13834,7 +13932,7 @@
       "category": "U11 B",
       "points": "1326",
       "matches": "43",
-      "placement": "12501"
+      "placement": "12495"
      }
     ],
     "license": "Ingen"
@@ -14197,14 +14295,14 @@
       "category": "U15 A",
       "points": "1501",
       "matches": "60",
-      "placement": "10363"
+      "placement": "10357"
      },
      {
       "list": "Mix",
       "category": "U15 A",
       "points": "1472",
       "matches": "28",
-      "placement": "5116"
+      "placement": "5112"
      }
     ],
     "license": "Ingen"
@@ -14387,14 +14485,14 @@
       "category": "U13 A",
       "points": "1349",
       "matches": "50",
-      "placement": "6467"
+      "placement": "6468"
      },
      {
       "list": "Double",
       "category": "U13 A",
       "points": "1380",
       "matches": "37",
-      "placement": "11792"
+      "placement": "11786"
      }
     ],
     "license": "Ingen"
@@ -14760,14 +14858,14 @@
       "category": "U13 C",
       "points": "1116",
       "matches": "21",
-      "placement": "11158"
+      "placement": "11159"
      },
      {
       "list": "Double",
       "category": "U13 C",
       "points": "1215",
       "matches": "23",
-      "placement": "14585"
+      "placement": "14582"
      }
     ],
     "license": "Ingen"
@@ -15309,7 +15407,7 @@
       "category": "U19 B",
       "points": "1536",
       "matches": "6",
-      "placement": "9919"
+      "placement": "9913"
      },
      {
       "list": "Mix",
@@ -15669,7 +15767,7 @@
       "category": "U13 B",
       "points": "1268",
       "matches": "41",
-      "placement": "13414"
+      "placement": "13408"
      }
     ],
     "license": "Ingen"
@@ -16002,21 +16100,21 @@
       "category": "U19 A",
       "points": "1806",
       "matches": "18",
-      "placement": "3521"
+      "placement": "3520"
      },
      {
       "list": "Double",
       "category": "U19 A",
       "points": "1545",
       "matches": "16",
-      "placement": "9835"
+      "placement": "9829"
      },
      {
       "list": "Mix",
       "category": "U19 A",
       "points": "1312",
       "matches": "8",
-      "placement": "6034"
+      "placement": "6030"
      }
     ],
     "license": "Ingen"
@@ -16426,14 +16524,14 @@
       "category": "U11 C",
       "points": "1115",
       "matches": "17",
-      "placement": "11189"
+      "placement": "11190"
      },
      {
       "list": "Double",
       "category": "U11 C",
       "points": "1066",
       "matches": "9",
-      "placement": "19021"
+      "placement": "19017"
      }
     ],
     "license": "Ingen"
@@ -16632,14 +16730,14 @@
       "category": "SEN C",
       "points": "1553",
       "matches": "8",
-      "placement": "9750"
+      "placement": "9744"
      },
      {
       "list": "Mix",
       "category": "SEN C",
       "points": "1548",
       "matches": "4",
-      "placement": "4597"
+      "placement": "4593"
      }
     ],
     "license": "Ingen"
@@ -17301,14 +17399,14 @@
       "category": "SEN A",
       "points": "2303",
       "matches": "28",
-      "placement": "3554"
+      "placement": "3552"
      },
      {
       "list": "Mix",
       "category": "SEN A",
       "points": "2522",
       "matches": "28",
-      "placement": "1362"
+      "placement": "1360"
      }
     ],
     "license": "Ingen"
@@ -17592,6 +17690,89 @@
    "adult": true,
    "games": [
     {
+     "date": "2026-11-29",
+     "team": "MOT 4+4 Serie 3-4",
+     "teamName": "Hørsholm 3",
+     "opponentTeam": "Frederikssund 5",
+     "matchID": "510523",
+     "discipline": "3. MD",
+     "partner": [
+      "Julie Bille Rannes"
+     ],
+     "opponents": [
+      "Jannik Noe-Nygaard",
+      "Karina Toft Horsleben"
+     ],
+     "sets": [
+      [
+       15,
+       10
+      ],
+      [
+       15,
+       12
+      ]
+     ],
+     "won": true,
+     "walkover": ""
+    },
+    {
+     "date": "2026-11-29",
+     "team": "MOT 4+4 Serie 3-4",
+     "teamName": "Hørsholm 3",
+     "opponentTeam": "Frederikssund 5",
+     "matchID": "510523",
+     "discipline": "1. HD",
+     "partner": [
+      "Mark saejueng"
+     ],
+     "opponents": [
+      "Henrik Brogaard"
+     ],
+     "sets": [
+      [
+       15,
+       17
+      ],
+      [
+       16,
+       14
+      ],
+      [
+       15,
+       10
+      ]
+     ],
+     "won": true,
+     "walkover": ""
+    },
+    {
+     "date": "2026-11-29",
+     "team": "MOT 4+4 Serie 3-4",
+     "teamName": "Hørsholm 3",
+     "opponentTeam": "Frederikssund 5",
+     "matchID": "510523",
+     "discipline": "3. HD",
+     "partner": [
+      "Vincent Ziyu Ding"
+     ],
+     "opponents": [
+      "Jannik Noe-Nygaard"
+     ],
+     "sets": [
+      [
+       4,
+       15
+      ],
+      [
+       10,
+       15
+      ]
+     ],
+     "won": false,
+     "walkover": ""
+    },
+    {
      "date": "2026-11-22",
      "team": "MOT 4+4 Serie 3-4",
      "teamName": "Hørsholm 3",
@@ -17754,24 +17935,24 @@
      "walkover": ""
     }
    ],
-   "played": 6,
-   "won": 4,
-   "lost": 2,
+   "played": 9,
+   "won": 6,
+   "lost": 3,
    "winPct": 67,
-   "pointsFor": 157,
-   "pointsAgainst": 124,
-   "avgPoints": 26.2,
-   "avgDiff": 5.5,
-   "setsWon": 8,
-   "setsLost": 4,
+   "pointsFor": 247,
+   "pointsAgainst": 217,
+   "avgPoints": 27.4,
+   "avgDiff": 3.3,
+   "setsWon": 12,
+   "setsLost": 7,
    "byDiscipline": {
     "MD": {
-     "played": 2,
-     "won": 2
+     "played": 3,
+     "won": 3
     },
     "HD": {
-     "played": 4,
-     "won": 2
+     "played": 6,
+     "won": 3
     }
    },
    "clubMember": true,
@@ -17784,14 +17965,14 @@
       "category": "SEN B-C",
       "points": "2120",
       "matches": "8",
-      "placement": "4475"
+      "placement": "4473"
      },
      {
       "list": "Mix",
       "category": "SEN B-C",
       "points": "2006",
       "matches": "4",
-      "placement": "2648"
+      "placement": "2645"
      }
     ],
     "license": "Ingen"
@@ -17970,7 +18151,7 @@
       "category": "U17 D",
       "points": "1232",
       "matches": "3",
-      "placement": "14239"
+      "placement": "14235"
      }
     ],
     "license": "Ingen"
@@ -18270,21 +18451,21 @@
       "category": "SEN A",
       "points": "2487",
       "matches": "8",
-      "placement": "1706"
+      "placement": "1705"
      },
      {
       "list": "Double",
       "category": "SEN A",
       "points": "2491",
       "matches": "15",
-      "placement": "2758"
+      "placement": "2756"
      },
      {
       "list": "Mix",
       "category": "SEN A",
       "points": "2418",
       "matches": "6",
-      "placement": "1584"
+      "placement": "1582"
      }
     ],
     "license": "Ingen"
@@ -18668,14 +18849,14 @@
       "category": "SEN C-D",
       "points": "1769",
       "matches": "8",
-      "placement": "3671"
+      "placement": "3670"
      },
      {
       "list": "Double",
       "category": "SEN C-D",
       "points": "1740",
       "matches": "12",
-      "placement": "7318"
+      "placement": "7313"
      },
      {
       "list": "Mix",
@@ -18715,7 +18896,7 @@
       "category": "SEN C-D",
       "points": "1762",
       "matches": "3",
-      "placement": "7064"
+      "placement": "7060"
      }
     ],
     "license": "Ingen"
@@ -19103,7 +19284,7 @@
       "category": "SEN M",
       "points": "3372",
       "matches": "21",
-      "placement": "207"
+      "placement": "206"
      },
      {
       "list": "Double",
@@ -19299,8 +19480,8 @@
    "id": "337891",
    "name": "Ina Finlander",
    "teams": [
-    "MOT 4+4 Elite/Mester",
-    "MOT 4+4 Serie 3-4"
+    "MOT 4+4 Serie 3-4",
+    "MOT 4+4 Elite/Mester"
    ],
    "adult": true,
    "games": [
@@ -19829,14 +20010,14 @@
       "category": "SEN B",
       "points": "2058",
       "matches": "24",
-      "placement": "4842"
+      "placement": "4839"
      },
      {
       "list": "Mix",
       "category": "SEN B",
       "points": "1790",
       "matches": "13",
-      "placement": "3398"
+      "placement": "3394"
      }
     ],
     "license": "Ingen"
@@ -19845,20 +20026,121 @@
   {
    "id": "368914",
    "name": "Inga Stein Burgaard",
-   "teams": [],
-   "adult": false,
-   "games": [],
-   "played": 0,
-   "won": 0,
-   "lost": 0,
-   "winPct": 0,
-   "pointsFor": 0,
-   "pointsAgainst": 0,
-   "avgPoints": 0,
-   "avgDiff": 0,
-   "setsWon": 0,
-   "setsLost": 0,
-   "byDiscipline": {},
+   "teams": [
+    "MOT 4+4 Serie 3-4"
+   ],
+   "adult": true,
+   "games": [
+    {
+     "date": "2026-11-29",
+     "team": "MOT 4+4 Serie 3-4",
+     "teamName": "Hørsholm 3",
+     "opponentTeam": "Frederikssund 5",
+     "matchID": "510523",
+     "discipline": "4. MD",
+     "partner": [
+      "Torbjørn Petersson"
+     ],
+     "opponents": [
+      "Anders Søndergaard Hjorth",
+      "Eva Søbæk Christiansen"
+     ],
+     "sets": [
+      [
+       10,
+       15
+      ],
+      [
+       15,
+       11
+      ],
+      [
+       15,
+       10
+      ]
+     ],
+     "won": true,
+     "walkover": ""
+    },
+    {
+     "date": "2026-11-29",
+     "team": "MOT 4+4 Serie 3-4",
+     "teamName": "Hørsholm 3",
+     "opponentTeam": "Frederikssund 5",
+     "matchID": "510523",
+     "discipline": "2. DD",
+     "partner": [
+      "Dorte Glintborg"
+     ],
+     "opponents": [
+      "Karina Toft Horsleben",
+      "Eva Søbæk Christiansen"
+     ],
+     "sets": [
+      [
+       12,
+       15
+      ],
+      [
+       11,
+       15
+      ]
+     ],
+     "won": false,
+     "walkover": ""
+    },
+    {
+     "date": "2026-11-29",
+     "team": "MOT 4+4 Serie 3-4",
+     "teamName": "Hørsholm 3",
+     "opponentTeam": "Frederikssund 5",
+     "matchID": "510523",
+     "discipline": "4. DD",
+     "partner": [
+      "Julie Bille Rannes"
+     ],
+     "opponents": [
+      "Eva Søbæk Christiansen",
+      "Lena Rosenfeldt Anderson"
+     ],
+     "sets": [
+      [
+       11,
+       15
+      ],
+      [
+       15,
+       12
+      ],
+      [
+       15,
+       13
+      ]
+     ],
+     "won": true,
+     "walkover": ""
+    }
+   ],
+   "played": 3,
+   "won": 2,
+   "lost": 1,
+   "winPct": 67,
+   "pointsFor": 104,
+   "pointsAgainst": 106,
+   "avgPoints": 34.7,
+   "avgDiff": -0.7,
+   "setsWon": 4,
+   "setsLost": 4,
+   "byDiscipline": {
+    "MD": {
+     "played": 1,
+     "won": 1
+    },
+    "DD": {
+     "played": 2,
+     "won": 1
+    }
+   },
    "clubMember": true,
    "gender": "K",
    "profile": {
@@ -19894,7 +20176,7 @@
       "category": "SEN C-D",
       "points": "1507",
       "matches": "2",
-      "placement": "10296"
+      "placement": "10290"
      },
      {
       "list": "Mix",
@@ -19959,7 +20241,7 @@
       "category": "SEN D",
       "points": "1685",
       "matches": "2",
-      "placement": "8263"
+      "placement": "8258"
      },
      {
       "list": "Mix",
@@ -20310,14 +20592,14 @@
       "category": "SEN B",
       "points": "2313",
       "matches": "14",
-      "placement": "2098"
+      "placement": "2097"
      },
      {
       "list": "Double",
       "category": "SEN B",
       "points": "2240",
       "matches": "14",
-      "placement": "3872"
+      "placement": "3870"
      }
     ],
     "license": "Ingen"
@@ -20625,14 +20907,14 @@
       "category": "SEN B",
       "points": "2297",
       "matches": "10",
-      "placement": "3591"
+      "placement": "3589"
      },
      {
       "list": "Mix",
       "category": "SEN B",
       "points": "2152",
       "matches": "5",
-      "placement": "2233"
+      "placement": "2231"
      }
     ],
     "license": "Ingen"
@@ -20765,7 +21047,7 @@
       "category": "SEN B",
       "points": "2323",
       "matches": "18",
-      "placement": "3473"
+      "placement": "3471"
      }
     ],
     "license": "Ingen"
@@ -20920,14 +21202,14 @@
       "category": "SEN A",
       "points": "2773",
       "matches": "14",
-      "placement": "1747"
+      "placement": "1745"
      },
      {
       "list": "Mix",
       "category": "SEN A",
       "points": "2788",
       "matches": "7",
-      "placement": "831"
+      "placement": "829"
      }
     ],
     "license": "Ingen"
@@ -21254,7 +21536,7 @@
       "category": "SEN C",
       "points": "1971",
       "matches": "17",
-      "placement": "5363"
+      "placement": "5360"
      },
      {
       "list": "Mix",
@@ -21384,14 +21666,14 @@
       "category": "U19 C",
       "points": "1319",
       "matches": "7",
-      "placement": "6783"
+      "placement": "6784"
      },
      {
       "list": "Double",
       "category": "U19 C",
       "points": "1258",
       "matches": "4",
-      "placement": "13611"
+      "placement": "13605"
      }
     ],
     "license": "Ingen"
@@ -21494,7 +21776,7 @@
       "category": "SEN D",
       "points": "1540",
       "matches": "6",
-      "placement": "9881"
+      "placement": "9875"
      }
     ],
     "license": "Ingen"
@@ -21694,14 +21976,14 @@
       "category": "SEN C-D",
       "points": "1739",
       "matches": "7",
-      "placement": "7338"
+      "placement": "7333"
      },
      {
       "list": "Mix",
       "category": "SEN C-D",
       "points": "1706",
       "matches": "2",
-      "placement": "3815"
+      "placement": "3811"
      }
     ],
     "license": "Ingen"
@@ -21993,6 +22275,91 @@
    "adult": true,
    "games": [
     {
+     "date": "2026-11-29",
+     "team": "MOT 4+4 Serie 3-4",
+     "teamName": "Hørsholm 3",
+     "opponentTeam": "Frederikssund 5",
+     "matchID": "510523",
+     "discipline": "3. MD",
+     "partner": [
+      "Hans Christian Blomberg"
+     ],
+     "opponents": [
+      "Jannik Noe-Nygaard",
+      "Karina Toft Horsleben"
+     ],
+     "sets": [
+      [
+       15,
+       10
+      ],
+      [
+       15,
+       12
+      ]
+     ],
+     "won": true,
+     "walkover": ""
+    },
+    {
+     "date": "2026-11-29",
+     "team": "MOT 4+4 Serie 3-4",
+     "teamName": "Hørsholm 3",
+     "opponentTeam": "Frederikssund 5",
+     "matchID": "510523",
+     "discipline": "1. DD",
+     "partner": [
+      "Sutthita Høybye"
+     ],
+     "opponents": [
+      "Rikke Kristine Fyllgraf Andersen",
+      "Lena Rosenfeldt Anderson"
+     ],
+     "sets": [
+      [
+       10,
+       15
+      ],
+      [
+       9,
+       15
+      ]
+     ],
+     "won": false,
+     "walkover": ""
+    },
+    {
+     "date": "2026-11-29",
+     "team": "MOT 4+4 Serie 3-4",
+     "teamName": "Hørsholm 3",
+     "opponentTeam": "Frederikssund 5",
+     "matchID": "510523",
+     "discipline": "4. DD",
+     "partner": [
+      "Inga Stein Burgaard"
+     ],
+     "opponents": [
+      "Eva Søbæk Christiansen",
+      "Lena Rosenfeldt Anderson"
+     ],
+     "sets": [
+      [
+       11,
+       15
+      ],
+      [
+       15,
+       12
+      ],
+      [
+       15,
+       13
+      ]
+     ],
+     "won": true,
+     "walkover": ""
+    },
+    {
      "date": "2026-11-22",
      "team": "MOT 4+4 Serie 3-4",
      "teamName": "Hørsholm 3",
@@ -22156,24 +22523,24 @@
      "walkover": ""
     }
    ],
-   "played": 6,
-   "won": 4,
-   "lost": 2,
+   "played": 9,
+   "won": 6,
+   "lost": 3,
    "winPct": 67,
-   "pointsFor": 187,
-   "pointsAgainst": 149,
-   "avgPoints": 37.4,
-   "avgDiff": 7.6,
-   "setsWon": 9,
-   "setsLost": 4,
+   "pointsFor": 277,
+   "pointsAgainst": 241,
+   "avgPoints": 34.6,
+   "avgDiff": 4.5,
+   "setsWon": 13,
+   "setsLost": 7,
    "byDiscipline": {
     "MD": {
-     "played": 2,
-     "won": 2
+     "played": 3,
+     "won": 3
     },
     "DD": {
-     "played": 4,
-     "won": 2
+     "played": 6,
+     "won": 3
     }
    },
    "clubMember": true,
@@ -22186,14 +22553,14 @@
       "category": "SEN D",
       "points": "1456",
       "matches": "33",
-      "placement": "10948"
+      "placement": "10942"
      },
      {
       "list": "Mix",
       "category": "SEN D",
       "points": "1187",
       "matches": "10",
-      "placement": "6778"
+      "placement": "6773"
      }
     ],
     "license": "Ingen"
@@ -22258,7 +22625,7 @@
       "category": "SEN B",
       "points": "2121",
       "matches": "1",
-      "placement": "4466"
+      "placement": "4464"
      },
      {
       "list": "Mix",
@@ -22570,21 +22937,21 @@
       "category": "U15 A",
       "points": "1779",
       "matches": "47",
-      "placement": "3623"
+      "placement": "3622"
      },
      {
       "list": "Double",
       "category": "U15 A",
       "points": "1810",
       "matches": "53",
-      "placement": "6555"
+      "placement": "6552"
      },
      {
       "list": "Mix",
       "category": "U15 A",
       "points": "1533",
       "matches": "4",
-      "placement": "4671"
+      "placement": "4667"
      }
     ],
     "license": "Ingen"
@@ -23284,14 +23651,14 @@
       "category": "SEN M-A",
       "points": "2613",
       "matches": "17",
-      "placement": "2264"
+      "placement": "2262"
      },
      {
       "list": "Mix",
       "category": "SEN M-A",
       "points": "2546",
       "matches": "17",
-      "placement": "1306"
+      "placement": "1304"
      }
     ],
     "license": "Ingen"
@@ -23650,7 +24017,7 @@
       "category": "SEN D",
       "points": "1685",
       "matches": "16",
-      "placement": "8263"
+      "placement": "8258"
      }
     ],
     "license": "Ingen"
@@ -24098,7 +24465,7 @@
       "category": "SEN A-B",
       "points": "2580",
       "matches": "36",
-      "placement": "2394"
+      "placement": "2391"
      }
     ],
     "license": "Ingen"
@@ -24181,14 +24548,14 @@
       "category": "SEN D",
       "points": "1341",
       "matches": "26",
-      "placement": "12267"
+      "placement": "12261"
      },
      {
       "list": "Mix",
       "category": "SEN D",
       "points": "1146",
       "matches": "7",
-      "placement": "7037"
+      "placement": "7033"
      }
     ],
     "license": "Ingen"
@@ -24862,14 +25229,14 @@
       "category": "SEN A",
       "points": "2225",
       "matches": "1",
-      "placement": "3943"
+      "placement": "3941"
      },
      {
       "list": "Mix",
       "category": "SEN A",
       "points": "2317",
       "matches": "3",
-      "placement": "1808"
+      "placement": "1806"
      }
     ],
     "license": "Ingen"
@@ -24952,14 +25319,14 @@
       "category": "U13 D",
       "points": "1100",
       "matches": "5",
-      "placement": "11592"
+      "placement": "11594"
      },
      {
       "list": "Double",
       "category": "U13 D",
       "points": "1100",
       "matches": "5",
-      "placement": "17904"
+      "placement": "17899"
      }
     ],
     "license": "Ingen"
@@ -25795,21 +26162,21 @@
       "category": "SEN B-C",
       "points": "1761",
       "matches": "5",
-      "placement": "3712"
+      "placement": "3711"
      },
      {
       "list": "Double",
       "category": "SEN B-C",
       "points": "2136",
       "matches": "49",
-      "placement": "4389"
+      "placement": "4387"
      },
      {
       "list": "Mix",
       "category": "SEN B-C",
       "points": "1861",
       "matches": "10",
-      "placement": "3115"
+      "placement": "3111"
      }
     ],
     "license": "Ingen"
@@ -26394,7 +26761,7 @@
       "category": "U11 D",
       "points": "1078",
       "matches": "7",
-      "placement": "18717"
+      "placement": "18714"
      }
     ],
     "license": "Ingen"
@@ -26404,8 +26771,8 @@
    "id": "344356",
    "name": "Malthe Kiilerich",
    "teams": [
-    "MOT 4+4 Elite/Mester",
-    "MOT 4+4 Serie 3-4"
+    "MOT 4+4 Serie 3-4",
+    "MOT 4+4 Elite/Mester"
    ],
    "adult": true,
    "games": [
@@ -26833,14 +27200,14 @@
       "category": "SEN B-C",
       "points": "2100",
       "matches": "40",
-      "placement": "4603"
+      "placement": "4601"
      },
      {
       "list": "Mix",
       "category": "SEN B-C",
       "points": "1912",
       "matches": "16",
-      "placement": "2966"
+      "placement": "2962"
      }
     ],
     "license": "Ingen"
@@ -27155,14 +27522,14 @@
       "category": "U15 M",
       "points": "1897",
       "matches": "81",
-      "placement": "5893"
+      "placement": "5890"
      },
      {
       "list": "Mix",
       "category": "U15 M",
       "points": "1671",
       "matches": "24",
-      "placement": "4013"
+      "placement": "4009"
      }
     ],
     "license": "Ingen"
@@ -27517,14 +27884,14 @@
       "category": "U13 B",
       "points": "1324",
       "matches": "23",
-      "placement": "6719"
+      "placement": "6720"
      },
      {
       "list": "Double",
       "category": "U13 B",
       "points": "1341",
       "matches": "24",
-      "placement": "12267"
+      "placement": "12261"
      }
     ],
     "license": "Ingen"
@@ -27920,14 +28287,14 @@
       "category": "SEN A",
       "points": "2321",
       "matches": "1",
-      "placement": "3484"
+      "placement": "3482"
      },
      {
       "list": "Mix",
       "category": "SEN A",
       "points": "2511",
       "matches": "2",
-      "placement": "1383"
+      "placement": "1381"
      }
     ],
     "license": "Ingen"
@@ -28167,14 +28534,14 @@
       "category": "SEN C",
       "points": "1630",
       "matches": "7",
-      "placement": "9006"
+      "placement": "9000"
      },
      {
       "list": "Mix",
       "category": "SEN C",
       "points": "1695",
       "matches": "5",
-      "placement": "3888"
+      "placement": "3884"
      }
     ],
     "license": "Ingen"
@@ -28513,14 +28880,14 @@
       "category": "SEN A",
       "points": "2558",
       "matches": "14",
-      "placement": "2495"
+      "placement": "2493"
      },
      {
       "list": "Mix",
       "category": "SEN A",
       "points": "2541",
       "matches": "15",
-      "placement": "1313"
+      "placement": "1311"
      }
     ],
     "license": "Ingen"
@@ -28593,14 +28960,14 @@
       "category": "U17 D",
       "points": "1240",
       "matches": "18",
-      "placement": "7963"
+      "placement": "7964"
      },
      {
       "list": "Double",
       "category": "U17 D",
       "points": "1303",
       "matches": "6",
-      "placement": "12818"
+      "placement": "12812"
      }
     ],
     "license": "Ingen"
@@ -28781,14 +29148,14 @@
       "category": "U15 D",
       "points": "1138",
       "matches": "19",
-      "placement": "10584"
+      "placement": "10585"
      },
      {
       "list": "Double",
       "category": "U15 D",
       "points": "1234",
       "matches": "16",
-      "placement": "14205"
+      "placement": "14201"
      },
      {
       "list": "Mix",
@@ -28834,6 +29201,93 @@
    ],
    "adult": true,
    "games": [
+    {
+     "date": "2026-11-29",
+     "team": "MOT 4+4 Serie 3-4",
+     "teamName": "Hørsholm 3",
+     "opponentTeam": "Frederikssund 5",
+     "matchID": "510523",
+     "discipline": "1. MD",
+     "partner": [
+      "Dorte Glintborg"
+     ],
+     "opponents": [
+      "Rikke Kristine Fyllgraf Andersen"
+     ],
+     "sets": [
+      [
+       15,
+       4
+      ],
+      [
+       10,
+       15
+      ],
+      [
+       15,
+       13
+      ]
+     ],
+     "won": true,
+     "walkover": ""
+    },
+    {
+     "date": "2026-11-29",
+     "team": "MOT 4+4 Serie 3-4",
+     "teamName": "Hørsholm 3",
+     "opponentTeam": "Frederikssund 5",
+     "matchID": "510523",
+     "discipline": "1. HD",
+     "partner": [
+      "Hans Christian Blomberg"
+     ],
+     "opponents": [
+      "Henrik Brogaard"
+     ],
+     "sets": [
+      [
+       15,
+       17
+      ],
+      [
+       16,
+       14
+      ],
+      [
+       15,
+       10
+      ]
+     ],
+     "won": true,
+     "walkover": ""
+    },
+    {
+     "date": "2026-11-29",
+     "team": "MOT 4+4 Serie 3-4",
+     "teamName": "Hørsholm 3",
+     "opponentTeam": "Frederikssund 5",
+     "matchID": "510523",
+     "discipline": "4. HD",
+     "partner": [
+      "Torbjørn Petersson"
+     ],
+     "opponents": [
+      "Anders Søndergaard Hjorth",
+      "Henrik Brogaard"
+     ],
+     "sets": [
+      [
+       15,
+       3
+      ],
+      [
+       15,
+       5
+      ]
+     ],
+     "won": true,
+     "walkover": ""
+    },
     {
      "date": "2026-11-22",
      "team": "MOT 4+4 Serie 3-4",
@@ -29032,24 +29486,24 @@
      "walkover": ""
     }
    ],
-   "played": 7,
-   "won": 4,
+   "played": 10,
+   "won": 7,
    "lost": 3,
-   "winPct": 57,
-   "pointsFor": 193,
-   "pointsAgainst": 180,
-   "avgPoints": 27.6,
-   "avgDiff": 1.9,
-   "setsWon": 8,
-   "setsLost": 8,
+   "winPct": 70,
+   "pointsFor": 309,
+   "pointsAgainst": 261,
+   "avgPoints": 30.9,
+   "avgDiff": 4.8,
+   "setsWon": 14,
+   "setsLost": 10,
    "byDiscipline": {
     "MD": {
-     "played": 3,
-     "won": 1
+     "played": 4,
+     "won": 2
     },
     "HD": {
-     "played": 4,
-     "won": 3
+     "played": 6,
+     "won": 5
     }
    },
    "clubMember": true,
@@ -29062,14 +29516,14 @@
       "category": "SEN B-C",
       "points": "2071",
       "matches": "24",
-      "placement": "4770"
+      "placement": "4767"
      },
      {
       "list": "Mix",
       "category": "SEN B-C",
       "points": "1968",
       "matches": "15",
-      "placement": "2777"
+      "placement": "2773"
      }
     ],
     "license": "Ingen"
@@ -29444,7 +29898,7 @@
       "category": "U13 B",
       "points": "1331",
       "matches": "32",
-      "placement": "12405"
+      "placement": "12399"
      }
     ],
     "license": "Ingen"
@@ -29897,21 +30351,21 @@
       "category": "U17 E",
       "points": "2308",
       "matches": "69",
-      "placement": "2108"
+      "placement": "2107"
      },
      {
       "list": "Double",
       "category": "U17 E",
       "points": "2089",
       "matches": "58",
-      "placement": "4660"
+      "placement": "4657"
      },
      {
       "list": "Mix",
       "category": "U17 E",
       "points": "1677",
       "matches": "25",
-      "placement": "3986"
+      "placement": "3982"
      }
     ],
     "license": ""
@@ -30249,7 +30703,7 @@
       "category": "U13 A",
       "points": "1365",
       "matches": "46",
-      "placement": "11966"
+      "placement": "11961"
      }
     ],
     "license": "Ingen"
@@ -30804,14 +31258,14 @@
       "category": "SEN D",
       "points": "1495",
       "matches": "26",
-      "placement": "10452"
+      "placement": "10447"
      },
      {
       "list": "Mix",
       "category": "SEN D",
       "points": "1322",
       "matches": "12",
-      "placement": "5969"
+      "placement": "5965"
      }
     ],
     "license": "Ingen"
@@ -30891,14 +31345,14 @@
       "category": "U15 D",
       "points": "1150",
       "matches": "7",
-      "placement": "9977"
+      "placement": "9978"
      },
      {
       "list": "Double",
       "category": "U15 D",
       "points": "1166",
       "matches": "8",
-      "placement": "15959"
+      "placement": "15954"
      }
     ],
     "license": "Ingen"
@@ -31218,14 +31672,14 @@
       "category": "U11 C",
       "points": "1149",
       "matches": "9",
-      "placement": "10350"
+      "placement": "10352"
      },
      {
       "list": "Double",
       "category": "U11 C",
       "points": "1122",
       "matches": "5",
-      "placement": "17338"
+      "placement": "17335"
      }
     ],
     "license": "Ingen"
@@ -31624,7 +32078,7 @@
       "category": "U13 C",
       "points": "1254",
       "matches": "23",
-      "placement": "13679"
+      "placement": "13673"
      }
     ],
     "license": "Ingen"
@@ -32013,14 +32467,14 @@
       "category": "U15 C",
       "points": "1284",
       "matches": "30",
-      "placement": "7199"
+      "placement": "7200"
      },
      {
       "list": "Double",
       "category": "U15 C",
       "points": "1250",
       "matches": "19",
-      "placement": "13762"
+      "placement": "13756"
      },
      {
       "list": "Mix",
@@ -32150,14 +32604,14 @@
       "category": "SEN C-D",
       "points": "1844",
       "matches": "8",
-      "placement": "6277"
+      "placement": "6274"
      },
      {
       "list": "Mix",
       "category": "SEN C-D",
       "points": "1799",
       "matches": "3",
-      "placement": "3360"
+      "placement": "3356"
      }
     ],
     "license": "Ingen"
@@ -32577,7 +33031,7 @@
       "category": "SEN A",
       "points": "2628",
       "matches": "18",
-      "placement": "2212"
+      "placement": "2210"
      }
     ],
     "license": "Ingen"
@@ -32916,21 +33370,21 @@
       "category": "U15 A",
       "points": "1670",
       "matches": "63",
-      "placement": "4259"
+      "placement": "4258"
      },
      {
       "list": "Double",
       "category": "U15 A",
       "points": "1550",
       "matches": "42",
-      "placement": "9783"
+      "placement": "9777"
      },
      {
       "list": "Mix",
       "category": "U15 A",
       "points": "1450",
       "matches": "11",
-      "placement": "5263"
+      "placement": "5259"
      }
     ],
     "license": "Ingen"
@@ -33149,14 +33603,14 @@
       "category": "SEN D",
       "points": "1677",
       "matches": "10",
-      "placement": "8398"
+      "placement": "8393"
      },
      {
       "list": "Mix",
       "category": "SEN D",
       "points": "1744",
       "matches": "5",
-      "placement": "3603"
+      "placement": "3599"
      }
     ],
     "license": "Ingen"
@@ -33221,7 +33675,7 @@
       "category": "U15 D",
       "points": "1166",
       "matches": "5",
-      "placement": "15959"
+      "placement": "15954"
      }
     ],
     "license": "Ingen"
@@ -33836,21 +34290,21 @@
       "category": "SEN A",
       "points": "3106",
       "matches": "20",
-      "placement": "508"
+      "placement": "507"
      },
      {
       "list": "Double",
       "category": "SEN A",
       "points": "3138",
       "matches": "29",
-      "placement": "720"
+      "placement": "718"
      },
      {
       "list": "Mix",
       "category": "SEN A",
       "points": "2936",
       "matches": "7",
-      "placement": "577"
+      "placement": "576"
      }
     ],
     "license": "Ingen"
@@ -33940,7 +34394,7 @@
       "category": "SEN B",
       "points": "2078",
       "matches": "7",
-      "placement": "4726"
+      "placement": "4723"
      },
      {
       "list": "Mix",
@@ -34644,7 +35098,7 @@
       "category": "U15 B",
       "points": "1365",
       "matches": "40",
-      "placement": "11966"
+      "placement": "11961"
      },
      {
       "list": "Mix",
@@ -35080,7 +35534,7 @@
       "category": "U13 B",
       "points": "1213",
       "matches": "22",
-      "placement": "14640"
+      "placement": "14637"
      }
     ],
     "license": "Ingen"
@@ -35397,14 +35851,14 @@
       "category": "SEN C",
       "points": "1909",
       "matches": "8",
-      "placement": "5807"
+      "placement": "5804"
      },
      {
       "list": "Mix",
       "category": "SEN C",
       "points": "1878",
       "matches": "4",
-      "placement": "3062"
+      "placement": "3058"
      }
     ],
     "license": "Ingen"
@@ -35612,14 +36066,14 @@
       "category": "U15 D",
       "points": "1150",
       "matches": "8",
-      "placement": "9977"
+      "placement": "9978"
      },
      {
       "list": "Double",
       "category": "U15 D",
       "points": "1182",
       "matches": "5",
-      "placement": "15571"
+      "placement": "15570"
      }
     ],
     "license": "Ingen"
@@ -36046,21 +36500,21 @@
       "category": "U15 B",
       "points": "1648",
       "matches": "55",
-      "placement": "4398"
+      "placement": "4397"
      },
      {
       "list": "Double",
       "category": "U15 B",
       "points": "1598",
       "matches": "48",
-      "placement": "9323"
+      "placement": "9317"
      },
      {
       "list": "Mix",
       "category": "U15 B",
       "points": "1330",
       "matches": "23",
-      "placement": "5914"
+      "placement": "5910"
      }
     ],
     "license": "Ingen"
@@ -36250,7 +36704,7 @@
       "category": "SEN B",
       "points": "2006",
       "matches": "8",
-      "placement": "5136"
+      "placement": "5133"
      },
      {
       "list": "Mix",
@@ -36534,14 +36988,14 @@
       "category": "U11 D",
       "points": "1078",
       "matches": "2",
-      "placement": "12494"
+      "placement": "12493"
      },
      {
       "list": "Double",
       "category": "U11 D",
       "points": "1064",
       "matches": "2",
-      "placement": "19054"
+      "placement": "19049"
      }
     ],
     "license": "Ingen"
@@ -36649,7 +37103,7 @@
       "category": "SEN C",
       "points": "1591",
       "matches": "7",
-      "placement": "9387"
+      "placement": "9381"
      }
     ],
     "license": "Ingen"
@@ -36785,7 +37239,7 @@
       "category": "SEN B",
       "points": "2206",
       "matches": "23",
-      "placement": "4036"
+      "placement": "4034"
      }
     ],
     "license": "Ingen"
@@ -37438,14 +37892,14 @@
       "category": "SEN B-C",
       "points": "2121",
       "matches": "20",
-      "placement": "4466"
+      "placement": "4464"
      },
      {
       "list": "Mix",
       "category": "SEN B-C",
       "points": "2091",
       "matches": "9",
-      "placement": "2416"
+      "placement": "2414"
      }
     ],
     "license": "Ingen"
@@ -37625,7 +38079,7 @@
       "category": "SEN D",
       "points": "1676",
       "matches": "2",
-      "placement": "8421"
+      "placement": "8416"
      }
     ],
     "license": "Ingen"
@@ -38121,14 +38575,14 @@
       "category": "SEN A",
       "points": "3093",
       "matches": "11",
-      "placement": "840"
+      "placement": "838"
      },
      {
       "list": "Mix",
       "category": "SEN A",
       "points": "3065",
       "matches": "10",
-      "placement": "405"
+      "placement": "404"
      }
     ],
     "license": "Ingen"
@@ -38700,7 +39154,7 @@
       "category": "U13 B",
       "points": "1295",
       "matches": "33",
-      "placement": "12944"
+      "placement": "12940"
      }
     ],
     "license": "Ingen"
@@ -39065,7 +39519,7 @@
       "category": "U19 A",
       "points": "1737",
       "matches": "19",
-      "placement": "7368"
+      "placement": "7363"
      },
      {
       "list": "Mix",
@@ -39365,14 +39819,14 @@
       "category": "SEN A",
       "points": "2434",
       "matches": "4",
-      "placement": "1825"
+      "placement": "1824"
      },
      {
       "list": "Double",
       "category": "SEN A",
       "points": "2760",
       "matches": "4",
-      "placement": "1790"
+      "placement": "1788"
      },
      {
       "list": "Mix",
@@ -39691,14 +40145,14 @@
       "category": "SEN A",
       "points": "2876",
       "matches": "11",
-      "placement": "1427"
+      "placement": "1425"
      },
      {
       "list": "Mix",
       "category": "SEN A",
       "points": "2875",
       "matches": "11",
-      "placement": "668"
+      "placement": "666"
      }
     ],
     "license": "Ingen"
@@ -40091,21 +40545,21 @@
       "category": "SEN M-A",
       "points": "2478",
       "matches": "11",
-      "placement": "1720"
+      "placement": "1719"
      },
      {
       "list": "Double",
       "category": "SEN M-A",
       "points": "2634",
       "matches": "24",
-      "placement": "2187"
+      "placement": "2185"
      },
      {
       "list": "Mix",
       "category": "SEN M-A",
       "points": "2695",
       "matches": "13",
-      "placement": "1019"
+      "placement": "1017"
      }
     ],
     "license": "Ingen"
@@ -40687,7 +41141,7 @@
       "category": "U13 C",
       "points": "1072",
       "matches": "13",
-      "placement": "18941"
+      "placement": "18937"
      }
     ],
     "license": "Ingen"
@@ -40884,21 +41338,21 @@
       "category": "SEN A",
       "points": "2616",
       "matches": "6",
-      "placement": "1421"
+      "placement": "1420"
      },
      {
       "list": "Double",
       "category": "SEN A",
       "points": "2650",
       "matches": "27",
-      "placement": "2140"
+      "placement": "2138"
      },
      {
       "list": "Mix",
       "category": "SEN A",
       "points": "2558",
       "matches": "5",
-      "placement": "1273"
+      "placement": "1271"
      }
     ],
     "license": "Ingen"
@@ -40958,8 +41412,8 @@
    "id": "361298",
    "name": "Stine Lund Nielsen",
    "teams": [
-    "MOT 4+4 Elite/Mester",
-    "MOT 4+4 Serie 3-4"
+    "MOT 4+4 Serie 3-4",
+    "MOT 4+4 Elite/Mester"
    ],
    "adult": true,
    "games": [
@@ -41334,14 +41788,14 @@
       "category": "SEN C",
       "points": "1660",
       "matches": "16",
-      "placement": "8662"
+      "placement": "8657"
      },
      {
       "list": "Mix",
       "category": "SEN C",
       "points": "1515",
       "matches": "8",
-      "placement": "4799"
+      "placement": "4795"
      }
     ],
     "license": "Ingen"
@@ -41456,11 +41910,96 @@
    "id": "339514",
    "name": "Sutthita Høybye",
    "teams": [
-    "MOT 4+4 Elite/Mester",
-    "MOT 4+4 Serie 3-4"
+    "MOT 4+4 Serie 3-4",
+    "MOT 4+4 Elite/Mester"
    ],
    "adult": true,
    "games": [
+    {
+     "date": "2026-11-29",
+     "team": "MOT 4+4 Serie 3-4",
+     "teamName": "Hørsholm 3",
+     "opponentTeam": "Frederikssund 5",
+     "matchID": "510523",
+     "discipline": "2. MD",
+     "partner": [
+      "Vincent Ziyu Ding"
+     ],
+     "opponents": [
+      "Henrik Brogaard",
+      "Lena Rosenfeldt Anderson"
+     ],
+     "sets": [
+      [
+       11,
+       15
+      ],
+      [
+       15,
+       6
+      ],
+      [
+       15,
+       10
+      ]
+     ],
+     "won": true,
+     "walkover": ""
+    },
+    {
+     "date": "2026-11-29",
+     "team": "MOT 4+4 Serie 3-4",
+     "teamName": "Hørsholm 3",
+     "opponentTeam": "Frederikssund 5",
+     "matchID": "510523",
+     "discipline": "1. DD",
+     "partner": [
+      "Julie Bille Rannes"
+     ],
+     "opponents": [
+      "Rikke Kristine Fyllgraf Andersen",
+      "Lena Rosenfeldt Anderson"
+     ],
+     "sets": [
+      [
+       10,
+       15
+      ],
+      [
+       9,
+       15
+      ]
+     ],
+     "won": false,
+     "walkover": ""
+    },
+    {
+     "date": "2026-11-29",
+     "team": "MOT 4+4 Serie 3-4",
+     "teamName": "Hørsholm 3",
+     "opponentTeam": "Frederikssund 5",
+     "matchID": "510523",
+     "discipline": "3. DD",
+     "partner": [
+      "Dorte Glintborg"
+     ],
+     "opponents": [
+      "Rikke Kristine Fyllgraf Andersen",
+      "Karina Toft Horsleben"
+     ],
+     "sets": [
+      [
+       11,
+       15
+      ],
+      [
+       4,
+       15
+      ]
+     ],
+     "won": false,
+     "walkover": ""
+    },
     {
      "date": "2026-11-22",
      "team": "MOT 4+4 Serie 3-4",
@@ -41871,23 +42410,23 @@
      "walkover": ""
     }
    ],
-   "played": 15,
-   "won": 8,
-   "lost": 7,
-   "winPct": 53,
-   "pointsFor": 362,
-   "pointsAgainst": 367,
-   "avgPoints": 24.1,
-   "avgDiff": -0.3,
-   "setsWon": 16,
-   "setsLost": 15,
+   "played": 18,
+   "won": 9,
+   "lost": 9,
+   "winPct": 50,
+   "pointsFor": 437,
+   "pointsAgainst": 458,
+   "avgPoints": 24.3,
+   "avgDiff": -1.2,
+   "setsWon": 18,
+   "setsLost": 20,
    "byDiscipline": {
     "MD": {
-     "played": 5,
-     "won": 4
+     "played": 6,
+     "won": 5
     },
     "DD": {
-     "played": 10,
+     "played": 12,
      "won": 4
     }
    },
@@ -41901,14 +42440,14 @@
       "category": "SEN D",
       "points": "1415",
       "matches": "43",
-      "placement": "11401"
+      "placement": "11395"
      },
      {
       "list": "Mix",
       "category": "SEN D",
       "points": "1279",
       "matches": "15",
-      "placement": "6227"
+      "placement": "6223"
      }
     ],
     "license": "Ingen"
@@ -42771,7 +43310,7 @@
       "category": "SEN D",
       "points": "1588",
       "matches": "13",
-      "placement": "9420"
+      "placement": "9414"
      }
     ],
     "license": "Ingen"
@@ -43016,7 +43555,7 @@
       "category": "U11 C",
       "points": "1130",
       "matches": "13",
-      "placement": "17106"
+      "placement": "17103"
      }
     ],
     "license": "Ingen"
@@ -43206,6 +43745,95 @@
    "adult": true,
    "games": [
     {
+     "date": "2026-11-29",
+     "team": "MOT 4+4 Serie 3-4",
+     "teamName": "Hørsholm 3",
+     "opponentTeam": "Frederikssund 5",
+     "matchID": "510523",
+     "discipline": "4. MD",
+     "partner": [
+      "Inga Stein Burgaard"
+     ],
+     "opponents": [
+      "Anders Søndergaard Hjorth",
+      "Eva Søbæk Christiansen"
+     ],
+     "sets": [
+      [
+       10,
+       15
+      ],
+      [
+       15,
+       11
+      ],
+      [
+       15,
+       10
+      ]
+     ],
+     "won": true,
+     "walkover": ""
+    },
+    {
+     "date": "2026-11-29",
+     "team": "MOT 4+4 Serie 3-4",
+     "teamName": "Hørsholm 3",
+     "opponentTeam": "Frederikssund 5",
+     "matchID": "510523",
+     "discipline": "2. HD",
+     "partner": [
+      "Vincent Ziyu Ding"
+     ],
+     "opponents": [
+      "Jannik Noe-Nygaard",
+      "Anders Søndergaard Hjorth"
+     ],
+     "sets": [
+      [
+       13,
+       15
+      ],
+      [
+       15,
+       6
+      ],
+      [
+       12,
+       15
+      ]
+     ],
+     "won": false,
+     "walkover": ""
+    },
+    {
+     "date": "2026-11-29",
+     "team": "MOT 4+4 Serie 3-4",
+     "teamName": "Hørsholm 3",
+     "opponentTeam": "Frederikssund 5",
+     "matchID": "510523",
+     "discipline": "4. HD",
+     "partner": [
+      "Mark saejueng"
+     ],
+     "opponents": [
+      "Anders Søndergaard Hjorth",
+      "Henrik Brogaard"
+     ],
+     "sets": [
+      [
+       15,
+       3
+      ],
+      [
+       15,
+       5
+      ]
+     ],
+     "won": true,
+     "walkover": ""
+    },
+    {
      "date": "2026-10-04",
      "team": "MOT 4+4 Serie 3-4",
      "teamName": "Hørsholm 3",
@@ -43299,24 +43927,24 @@
      "walkover": ""
     }
    ],
-   "played": 3,
-   "won": 3,
-   "lost": 0,
-   "winPct": 100,
-   "pointsFor": 132,
-   "pointsAgainst": 123,
-   "avgPoints": 44.0,
-   "avgDiff": 3.0,
-   "setsWon": 6,
-   "setsLost": 3,
+   "played": 6,
+   "won": 5,
+   "lost": 1,
+   "winPct": 83,
+   "pointsFor": 242,
+   "pointsAgainst": 203,
+   "avgPoints": 40.3,
+   "avgDiff": 6.5,
+   "setsWon": 11,
+   "setsLost": 6,
    "byDiscipline": {
     "MD": {
-     "played": 1,
-     "won": 1
-    },
-    "HD": {
      "played": 2,
      "won": 2
+    },
+    "HD": {
+     "played": 4,
+     "won": 3
     }
    },
    "clubMember": true,
@@ -43329,14 +43957,14 @@
       "category": "SEN D",
       "points": "1707",
       "matches": "6",
-      "placement": "7850"
+      "placement": "7845"
      },
      {
       "list": "Mix",
       "category": "SEN D",
       "points": "1701",
       "matches": "3",
-      "placement": "3844"
+      "placement": "3840"
      }
     ],
     "license": "Ingen"
@@ -43489,7 +44117,7 @@
       "category": "SEN D",
       "points": "1338",
       "matches": "6",
-      "placement": "12309"
+      "placement": "12303"
      },
      {
       "list": "Mix",
@@ -43604,14 +44232,14 @@
       "category": "SEN C",
       "points": "1793",
       "matches": "8",
-      "placement": "3576"
+      "placement": "3575"
      },
      {
       "list": "Double",
       "category": "SEN C",
       "points": "2011",
       "matches": "14",
-      "placement": "5107"
+      "placement": "5104"
      },
      {
       "list": "Mix",
@@ -43834,14 +44462,14 @@
       "category": "U17 B",
       "points": "1686",
       "matches": "22",
-      "placement": "4158"
+      "placement": "4157"
      },
      {
       "list": "Double",
       "category": "U17 B",
       "points": "1581",
       "matches": "25",
-      "placement": "9491"
+      "placement": "9485"
      },
      {
       "list": "Mix",
@@ -43888,7 +44516,7 @@
       "category": "U15 C",
       "points": "1258",
       "matches": "8",
-      "placement": "13611"
+      "placement": "13605"
      }
     ],
     "license": "Ingen"
@@ -43971,14 +44599,14 @@
       "category": "U13 D",
       "points": "1100",
       "matches": "4",
-      "placement": "11592"
+      "placement": "11594"
      },
      {
       "list": "Double",
       "category": "U13 D",
       "points": "1100",
       "matches": "4",
-      "placement": "17904"
+      "placement": "17899"
      }
     ],
     "license": "Ingen"
@@ -44300,7 +44928,7 @@
       "category": "U13 C",
       "points": "1145",
       "matches": "10",
-      "placement": "16787"
+      "placement": "16784"
      }
     ],
     "license": "Ingen"
@@ -44361,6 +44989,94 @@
    ],
    "adult": true,
    "games": [
+    {
+     "date": "2026-11-29",
+     "team": "MOT 4+4 Serie 3-4",
+     "teamName": "Hørsholm 3",
+     "opponentTeam": "Frederikssund 5",
+     "matchID": "510523",
+     "discipline": "2. MD",
+     "partner": [
+      "Sutthita Høybye"
+     ],
+     "opponents": [
+      "Henrik Brogaard",
+      "Lena Rosenfeldt Anderson"
+     ],
+     "sets": [
+      [
+       11,
+       15
+      ],
+      [
+       15,
+       6
+      ],
+      [
+       15,
+       10
+      ]
+     ],
+     "won": true,
+     "walkover": ""
+    },
+    {
+     "date": "2026-11-29",
+     "team": "MOT 4+4 Serie 3-4",
+     "teamName": "Hørsholm 3",
+     "opponentTeam": "Frederikssund 5",
+     "matchID": "510523",
+     "discipline": "2. HD",
+     "partner": [
+      "Torbjørn Petersson"
+     ],
+     "opponents": [
+      "Jannik Noe-Nygaard",
+      "Anders Søndergaard Hjorth"
+     ],
+     "sets": [
+      [
+       13,
+       15
+      ],
+      [
+       15,
+       6
+      ],
+      [
+       12,
+       15
+      ]
+     ],
+     "won": false,
+     "walkover": ""
+    },
+    {
+     "date": "2026-11-29",
+     "team": "MOT 4+4 Serie 3-4",
+     "teamName": "Hørsholm 3",
+     "opponentTeam": "Frederikssund 5",
+     "matchID": "510523",
+     "discipline": "3. HD",
+     "partner": [
+      "Hans Christian Blomberg"
+     ],
+     "opponents": [
+      "Jannik Noe-Nygaard"
+     ],
+     "sets": [
+      [
+       4,
+       15
+      ],
+      [
+       10,
+       15
+      ]
+     ],
+     "won": false,
+     "walkover": ""
+    },
     {
      "date": "2026-11-22",
      "team": "MOT 4+4 Serie 3-4",
@@ -44536,23 +45252,23 @@
      "walkover": ""
     }
    ],
-   "played": 6,
-   "won": 4,
-   "lost": 2,
-   "winPct": 67,
-   "pointsFor": 194,
-   "pointsAgainst": 191,
-   "avgPoints": 32.3,
-   "avgDiff": 0.5,
-   "setsWon": 8,
-   "setsLost": 7,
+   "played": 9,
+   "won": 5,
+   "lost": 4,
+   "winPct": 56,
+   "pointsFor": 289,
+   "pointsAgainst": 288,
+   "avgPoints": 32.1,
+   "avgDiff": 0.1,
+   "setsWon": 11,
+   "setsLost": 12,
    "byDiscipline": {
     "MD": {
-     "played": 2,
-     "won": 2
+     "played": 3,
+     "won": 3
     },
     "HD": {
-     "played": 4,
+     "played": 6,
      "won": 2
     }
    },
@@ -44566,14 +45282,14 @@
       "category": "SEN C-D",
       "points": "1723",
       "matches": "10",
-      "placement": "7589"
+      "placement": "7584"
      },
      {
       "list": "Mix",
       "category": "SEN C-D",
       "points": "1749",
       "matches": "5",
-      "placement": "3580"
+      "placement": "3576"
      }
     ],
     "license": "Ingen"
@@ -44671,14 +45387,14 @@
       "category": "U17 D",
       "points": "1200",
       "matches": "8",
-      "placement": "8641"
+      "placement": "8640"
      },
      {
       "list": "Double",
       "category": "U17 D",
       "points": "1216",
       "matches": "7",
-      "placement": "14560"
+      "placement": "14557"
      },
      {
       "list": "Mix",
@@ -44978,7 +45694,7 @@
       "category": "U13 C",
       "points": "1145",
       "matches": "10",
-      "placement": "16787"
+      "placement": "16784"
      }
     ],
     "license": "Ingen"
@@ -45184,14 +45900,14 @@
       "category": "U15 C",
       "points": "1227",
       "matches": "11",
-      "placement": "8161"
+      "placement": "8162"
      },
      {
       "list": "Double",
       "category": "U15 C",
       "points": "1374",
       "matches": "28",
-      "placement": "11860"
+      "placement": "11854"
      },
      {
       "list": "Mix",
@@ -45325,14 +46041,14 @@
       "category": "U13 D",
       "points": "1046",
       "matches": "7",
-      "placement": "13532"
+      "placement": "13533"
      },
      {
       "list": "Double",
       "category": "U13 D",
       "points": "1035",
       "matches": "9",
-      "placement": "19712"
+      "placement": "19706"
      }
     ],
     "license": "Ingen"
@@ -45541,14 +46257,14 @@
       "category": "U11 D",
       "points": "1054",
       "matches": "2",
-      "placement": "13131"
+      "placement": "13133"
      },
      {
       "list": "Double",
       "category": "U11 D",
       "points": "1092",
       "matches": "4",
-      "placement": "18457"
+      "placement": "18453"
      }
     ],
     "license": "Ingen"
