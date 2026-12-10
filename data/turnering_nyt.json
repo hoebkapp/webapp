@@ -108,6 +108,10 @@
   ],
   "122061": [
    {
+    "d": "2026-12-10",
+    "t": "Resultaterne er klar"
+   },
+   {
     "d": "2026-12-06",
     "t": "Nye rækker: U17/U19 Bxtra"
    },
@@ -1228,6 +1232,10 @@
   ],
   "123645": [
    {
+    "d": "2026-12-10",
+    "t": "Resultaterne er klar"
+   },
+   {
     "d": "2026-11-16",
     "t": "Deltagerlisten er offentliggjort"
    },
@@ -1241,6 +1249,10 @@
    }
   ],
   "121353": [
+   {
+    "d": "2026-12-10",
+    "t": "Resultaterne er klar"
+   },
    {
     "d": "2026-11-16",
     "t": "Deltagerlisten er offentliggjort"
@@ -1433,6 +1445,10 @@
    }
   ],
   "123705": [
+   {
+    "d": "2026-12-10",
+    "t": "Resultaterne er klar"
+   },
    {
     "d": "2026-12-04",
     "t": "Tilmeldingsfristen er ændret til ons 9. dec (var ons 2. dec)"
@@ -1860,5 +1876,5 @@
   "x456c6b3ee4": "118959",
   "x3d9185f66b": "123656"
  },
- "updated": "2026-12-09T20:21:17+00:00"
+ "updated": "2026-12-10T05:22:33+00:00"
 }
