@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T20:21:56+00:00",
+ "updated": "2026-12-10T21:16:58+00:00",
  "season": "2026",
  "clubRanking": [
   {
@@ -45896,12 +45896,7 @@
    "setsLost": 0,
    "byDiscipline": {},
    "clubMember": true,
-   "gender": "M",
-   "profile": {
-    "level": "",
-    "rankings": [],
-    "license": "Ingen"
-   }
+   "gender": "M"
   },
   {
    "id": "327973",
