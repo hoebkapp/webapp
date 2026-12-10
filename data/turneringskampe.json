@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T19:25:52Z",
+ "updated": "2026-12-10T21:20:30Z",
  "club": "1151",
  "tournaments": [
   {
@@ -10,7 +10,7 @@
    "deadline": "2026-11-26",
    "links": [
     "deltagere",
-    "invitation"
+    "resultater"
    ],
    "classes": [
     [
@@ -46,11 +46,497 @@
      "U17/U19 X"
     ]
    ],
-   "url": "",
+   "url": "https://www.badmintonplayer.dk/DBF/Turnering/VisResultater/#122061,",
    "regUrl": "https://www.badmintonplayer.dk/DBF/Turnering/DeltagerListe/122061",
-   "program": false,
-   "players": [],
-   "matches": [],
+   "program": true,
+   "players": [
+    {
+     "id": "338817",
+     "name": "Adam Trampe",
+     "cls": "U17/U19 D"
+    },
+    {
+     "id": "346996",
+     "name": "Rasmus Toft Madsen",
+     "cls": "U17/U19 D"
+    }
+   ],
+   "matches": [
+    {
+     "ev": "Herresingle",
+     "round": "Pulje 5",
+     "no": "",
+     "time": "",
+     "when": "",
+     "a": [
+      {
+       "id": "338817",
+       "name": "Adam Trampe",
+       "club": "Hørsholm",
+       "us": true
+      }
+     ],
+     "b": [
+      {
+       "id": "365939",
+       "name": "Frederik Hansen",
+       "club": "Vedersø Idrætsefterskole",
+       "us": false
+      }
+     ],
+     "result": "11/15,15/13,15/5",
+     "win": "a",
+     "cls": "U17/U19 D"
+    },
+    {
+     "ev": "Herresingle",
+     "round": "Pulje 5",
+     "no": "",
+     "time": "",
+     "when": "",
+     "a": [
+      {
+       "id": "338817",
+       "name": "Adam Trampe",
+       "club": "Hørsholm",
+       "us": true
+      }
+     ],
+     "b": [
+      {
+       "id": "367293",
+       "name": "Mikkel Riise Pyndt",
+       "club": "Gørlev Idrætsefterskole",
+       "us": false
+      }
+     ],
+     "result": "15/3,15/4",
+     "win": "a",
+     "cls": "U17/U19 D"
+    },
+    {
+     "ev": "Herresingle",
+     "round": "Pulje 5",
+     "no": "",
+     "time": "",
+     "when": "",
+     "a": [
+      {
+       "id": "338985",
+       "name": "Christian Buus Treebak",
+       "club": "Højbjerg",
+       "us": false
+      }
+     ],
+     "b": [
+      {
+       "id": "338817",
+       "name": "Adam Trampe",
+       "club": "Hørsholm",
+       "us": true
+      }
+     ],
+     "result": "19/17,15/10",
+     "win": "a",
+     "cls": "U17/U19 D"
+    },
+    {
+     "ev": "Herresingle",
+     "round": "Pulje 5",
+     "no": "",
+     "time": "",
+     "when": "",
+     "a": [
+      {
+       "id": "338817",
+       "name": "Adam Trampe",
+       "club": "Hørsholm",
+       "us": true
+      }
+     ],
+     "b": [
+      {
+       "id": "323657",
+       "name": "Andreas Koch Nissen",
+       "club": "Sundeved Efterskole",
+       "us": false
+      }
+     ],
+     "result": "15/11,15/9",
+     "win": "a",
+     "cls": "U17/U19 D"
+    },
+    {
+     "ev": "Herredouble",
+     "round": "Semifinaler",
+     "no": "2482",
+     "time": "",
+     "when": "",
+     "a": [
+      {
+       "id": "338985",
+       "name": "Christian Buus Treebak",
+       "club": "Højbjerg",
+       "us": false
+      },
+      {
+       "id": "365903",
+       "name": "Conrad Nonbo",
+       "club": "Brøruphus Efterskole",
+       "us": false
+      }
+     ],
+     "b": [
+      {
+       "id": "328442",
+       "name": "Frederik Agertoug",
+       "club": "Birkerød BK13",
+       "us": false
+      },
+      {
+       "id": "338817",
+       "name": "Adam Trampe",
+       "club": "Hørsholm",
+       "us": true
+      }
+     ],
+     "result": "15/10,15/6",
+     "win": "a",
+     "cls": "U17/U19 D"
+    },
+    {
+     "ev": "Herredouble",
+     "round": "Pulje 1",
+     "no": "",
+     "time": "",
+     "when": "",
+     "a": [
+      {
+       "id": "336523",
+       "name": "Magnus Bach Søndergaard",
+       "club": "Vedersø Idrætsefterskole",
+       "us": false
+      },
+      {
+       "id": "329821",
+       "name": "Jonathan Kolind Christensen",
+       "club": "Vedersø Idrætsefterskole",
+       "us": false
+      }
+     ],
+     "b": [
+      {
+       "id": "368799",
+       "name": "Julius Havn",
+       "club": "Grønsund",
+       "us": false
+      },
+      {
+       "id": "346996",
+       "name": "Rasmus Toft Madsen",
+       "club": "Hørsholm",
+       "us": true
+      }
+     ],
+     "result": "15/7,15/9",
+     "win": "a",
+     "cls": "U17/U19 D"
+    },
+    {
+     "ev": "Herredouble",
+     "round": "Pulje 1",
+     "no": "",
+     "time": "",
+     "when": "",
+     "a": [
+      {
+       "id": "368799",
+       "name": "Julius Havn",
+       "club": "Grønsund",
+       "us": false
+      },
+      {
+       "id": "346996",
+       "name": "Rasmus Toft Madsen",
+       "club": "Hørsholm",
+       "us": true
+      }
+     ],
+     "b": [
+      {
+       "id": "365893",
+       "name": "Lucas Schneider",
+       "club": "Sundeved Efterskole",
+       "us": false
+      },
+      {
+       "id": "366250",
+       "name": "MingYuan Xia",
+       "club": "Tirstrup Idrætsefterskole",
+       "us": false
+      }
+     ],
+     "result": "15/7,15/12",
+     "win": "a",
+     "cls": "U17/U19 D"
+    },
+    {
+     "ev": "Herredouble",
+     "round": "Pulje 1",
+     "no": "",
+     "time": "",
+     "when": "",
+     "a": [
+      {
+       "id": "368799",
+       "name": "Julius Havn",
+       "club": "Grønsund",
+       "us": false
+      },
+      {
+       "id": "346996",
+       "name": "Rasmus Toft Madsen",
+       "club": "Hørsholm",
+       "us": true
+      }
+     ],
+     "b": [
+      {
+       "id": "368409",
+       "name": "William Benthien",
+       "club": "Gørlev Idrætsefterskole",
+       "us": false
+      },
+      {
+       "id": "367281",
+       "name": "Karl Riis Nielsen",
+       "club": "Gørlev Idrætsefterskole",
+       "us": false
+      }
+     ],
+     "result": "15/11,15/13",
+     "win": "a",
+     "cls": "U17/U19 D"
+    },
+    {
+     "ev": "Herredouble",
+     "round": "Pulje 3",
+     "no": "",
+     "time": "",
+     "when": "",
+     "a": [
+      {
+       "id": "328442",
+       "name": "Frederik Agertoug",
+       "club": "Birkerød BK13",
+       "us": false
+      },
+      {
+       "id": "338817",
+       "name": "Adam Trampe",
+       "club": "Hørsholm",
+       "us": true
+      }
+     ],
+     "b": [
+      {
+       "id": "367283",
+       "name": "Victor Lindemann",
+       "club": "Gørlev Idrætsefterskole",
+       "us": false
+      },
+      {
+       "id": "367285",
+       "name": "Albert Mohr",
+       "club": "Gørlev Idrætsefterskole",
+       "us": false
+      }
+     ],
+     "result": "15/5,15/9",
+     "win": "a",
+     "cls": "U17/U19 D"
+    },
+    {
+     "ev": "Herredouble",
+     "round": "Pulje 3",
+     "no": "",
+     "time": "",
+     "when": "",
+     "a": [
+      {
+       "id": "328442",
+       "name": "Frederik Agertoug",
+       "club": "Birkerød BK13",
+       "us": false
+      },
+      {
+       "id": "338817",
+       "name": "Adam Trampe",
+       "club": "Hørsholm",
+       "us": true
+      }
+     ],
+     "b": [
+      {
+       "id": "344065",
+       "name": "Frederik Frimor",
+       "club": "Sundeved Efterskole",
+       "us": false
+      },
+      {
+       "id": "365901",
+       "name": "Victor Toftmann Lastein",
+       "club": "Sundeved Efterskole",
+       "us": false
+      }
+     ],
+     "result": "15/6,15/9",
+     "win": "a",
+     "cls": "U17/U19 D"
+    },
+    {
+     "ev": "Herredouble",
+     "round": "Pulje 3",
+     "no": "",
+     "time": "",
+     "when": "",
+     "a": [
+      {
+       "id": "328442",
+       "name": "Frederik Agertoug",
+       "club": "Birkerød BK13",
+       "us": false
+      },
+      {
+       "id": "338817",
+       "name": "Adam Trampe",
+       "club": "Hørsholm",
+       "us": true
+      }
+     ],
+     "b": [
+      {
+       "id": "365904",
+       "name": "Oskar Fogh Skovlyst",
+       "club": "Brøruphus Efterskole",
+       "us": false
+      },
+      {
+       "id": "346187",
+       "name": "Storm Høj Melgaard",
+       "club": "Brøruphus Efterskole",
+       "us": false
+      }
+     ],
+     "result": "15/7,15/6",
+     "win": "a",
+     "cls": "U17/U19 D"
+    },
+    {
+     "ev": "Herresingle",
+     "round": "Pulje 2",
+     "no": "",
+     "time": "",
+     "when": "",
+     "a": [
+      {
+       "id": "368848",
+       "name": "Mart Freund",
+       "club": "Sundeved Efterskole",
+       "us": false
+      }
+     ],
+     "b": [
+      {
+       "id": "346996",
+       "name": "Rasmus Toft Madsen",
+       "club": "Hørsholm",
+       "us": true
+      }
+     ],
+     "result": "15/10,15/13",
+     "win": "a",
+     "cls": "U17/U19 X"
+    },
+    {
+     "ev": "Herresingle",
+     "round": "Pulje 2",
+     "no": "",
+     "time": "",
+     "when": "",
+     "a": [
+      {
+       "id": "346996",
+       "name": "Rasmus Toft Madsen",
+       "club": "Hørsholm",
+       "us": true
+      }
+     ],
+     "b": [
+      {
+       "id": "368883",
+       "name": "Mathias Duc Truong",
+       "club": "Vedersø Idrætsefterskole",
+       "us": false
+      }
+     ],
+     "result": "15/9,15/9",
+     "win": "a",
+     "cls": "U17/U19 X"
+    },
+    {
+     "ev": "Herresingle",
+     "round": "Pulje 2",
+     "no": "",
+     "time": "",
+     "when": "",
+     "a": [
+      {
+       "id": "346996",
+       "name": "Rasmus Toft Madsen",
+       "club": "Hørsholm",
+       "us": true
+      }
+     ],
+     "b": [
+      {
+       "id": "367285",
+       "name": "Albert Mohr",
+       "club": "Gørlev Idrætsefterskole",
+       "us": false
+      }
+     ],
+     "result": "15/13,15/8",
+     "win": "a",
+     "cls": "U17/U19 X"
+    },
+    {
+     "ev": "Herresingle",
+     "round": "Pulje 2",
+     "no": "",
+     "time": "",
+     "when": "",
+     "a": [
+      {
+       "id": "346996",
+       "name": "Rasmus Toft Madsen",
+       "club": "Hørsholm",
+       "us": true
+      }
+     ],
+     "b": [
+      {
+       "id": "366250",
+       "name": "MingYuan Xia",
+       "club": "Tirstrup Idrætsefterskole",
+       "us": false
+      }
+     ],
+     "result": "21/20,15/7",
+     "win": "a",
+     "cls": "U17/U19 X"
+    }
+   ],
    "regs": [
     {
      "ev": "Herresingle",
@@ -113,7 +599,7 @@
      "cls": "U17/U19 X"
     }
    ],
-   "regAt": "2026-12-09T19:25:52Z"
+   "regAt": "2026-12-10T21:20:30Z"
   },
   {
    "id": "115718",
@@ -979,7 +1465,7 @@
      "cls": "U11 D"
     }
    ],
-   "regAt": "2026-12-09T19:25:52Z"
+   "regAt": "2026-12-10T21:20:30Z"
   },
   {
    "id": "116278",
@@ -1239,7 +1725,7 @@
      "cls": "U15 C"
     }
    ],
-   "regAt": "2026-12-09T19:25:52Z"
+   "regAt": "2026-12-10T21:20:30Z"
   },
   {
    "id": "117606",
@@ -1317,7 +1803,7 @@
      "cls": "U09 D"
     }
    ],
-   "regAt": "2026-12-09T19:25:52Z"
+   "regAt": "2026-12-10T21:20:30Z"
   },
   {
    "id": "119380",
@@ -1415,7 +1901,7 @@
      "cls": "U15 A"
     }
    ],
-   "regAt": "2026-12-09T19:25:52Z"
+   "regAt": "2026-12-10T21:20:30Z"
   },
   {
    "id": "115827",
@@ -1530,7 +2016,7 @@
      "cls": "U15 A"
     }
    ],
-   "regAt": "2026-12-09T19:25:52Z"
+   "regAt": "2026-12-10T21:20:30Z"
   }
  ]
 }
