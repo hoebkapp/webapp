@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T21:20:30Z",
+ "updated": "2026-12-11T22:24:04Z",
  "club": "1151",
  "tournaments": [
   {
@@ -201,6 +201,44 @@
       }
      ],
      "result": "15/10,15/6",
+     "win": "a",
+     "cls": "U17/U19 D"
+    },
+    {
+     "ev": "Herredouble",
+     "round": "Kvartfinaler",
+     "no": "2485",
+     "time": "",
+     "when": "",
+     "a": [
+      {
+       "id": "328442",
+       "name": "Frederik Agertoug",
+       "club": "Birkerød BK13",
+       "us": false
+      },
+      {
+       "id": "338817",
+       "name": "Adam Trampe",
+       "club": "Hørsholm",
+       "us": true
+      }
+     ],
+     "b": [
+      {
+       "id": "343679",
+       "name": "Hector Bæk",
+       "club": "Tirstrup Idrætsefterskole",
+       "us": false
+      },
+      {
+       "id": "344591",
+       "name": "Oscar Rubinke Sørensen",
+       "club": "Tirstrup Idrætsefterskole",
+       "us": false
+      }
+     ],
+     "result": "15/11,15/8",
      "win": "a",
      "cls": "U17/U19 D"
     },
@@ -1465,7 +1503,7 @@
      "cls": "U11 D"
     }
    ],
-   "regAt": "2026-12-10T21:20:30Z"
+   "regAt": "2026-12-11T22:24:04Z"
   },
   {
    "id": "116278",
@@ -1725,7 +1763,7 @@
      "cls": "U15 C"
     }
    ],
-   "regAt": "2026-12-10T21:20:30Z"
+   "regAt": "2026-12-11T22:24:04Z"
   },
   {
    "id": "117606",
@@ -1734,6 +1772,7 @@
    "end": "2026-12-20",
    "deadline": "2026-12-03",
    "links": [
+    "deltagere",
     "invitation",
     "program",
     "resultater"
@@ -1762,9 +1801,130 @@
    ],
    "url": "https://www.badmintonplayer.dk/DBF/Turnering/VisResultater/#117606,-8",
    "regUrl": "https://www.badmintonplayer.dk/DBF/Turnering/DeltagerListe/117606",
-   "program": false,
-   "players": [],
-   "matches": [],
+   "program": true,
+   "players": [
+    {
+     "id": "365721",
+     "name": "Sylvester Engen Peetz",
+     "cls": "U09 D"
+    },
+    {
+     "id": "367101",
+     "name": "Aadhya Karyampudi",
+     "cls": "U09 D"
+    },
+    {
+     "id": "358845",
+     "name": "Thor Evan Seitzberg",
+     "cls": "U11 B"
+    }
+   ],
+   "matches": [
+    {
+     "ev": "Herresingle",
+     "round": "Pulje 1",
+     "no": "",
+     "time": "2026-12-19T09:00",
+     "when": "lø 19-12-2026 09:00",
+     "a": [
+      {
+       "id": "365721",
+       "name": "Sylvester Engen Peetz",
+       "club": "Hørsholm",
+       "us": true
+      }
+     ],
+     "b": [
+      {
+       "id": "365770",
+       "name": "Elias Tosun Brydensholt",
+       "club": "Humlebæk",
+       "us": false
+      }
+     ],
+     "result": "",
+     "win": "",
+     "cls": "U09 D"
+    },
+    {
+     "ev": "Damesingle",
+     "round": "Pulje 1",
+     "no": "",
+     "time": "2026-12-19T09:00",
+     "when": "lø 19-12-2026 09:00",
+     "a": [
+      {
+       "id": "368411",
+       "name": "Selma Puck Nørby",
+       "club": "Hillerød",
+       "us": false
+      }
+     ],
+     "b": [
+      {
+       "id": "367101",
+       "name": "Aadhya Karyampudi",
+       "club": "Hørsholm",
+       "us": true
+      }
+     ],
+     "result": "",
+     "win": "",
+     "cls": "U09 D"
+    },
+    {
+     "ev": "Herresingle",
+     "round": "Pulje 5",
+     "no": "",
+     "time": "2026-12-19T12:00",
+     "when": "lø 19-12-2026 12:00",
+     "a": [
+      {
+       "id": "358845",
+       "name": "Thor Evan Seitzberg",
+       "club": "Hørsholm",
+       "us": true
+      }
+     ],
+     "b": [
+      {
+       "id": "343304",
+       "name": "Alfred Stampe Steenberg",
+       "club": "Skovshoved",
+       "us": false
+      }
+     ],
+     "result": "",
+     "win": "",
+     "cls": "U11 B"
+    },
+    {
+     "ev": "Herresingle",
+     "round": "Pulje 5",
+     "no": "",
+     "time": "2026-12-19T13:30",
+     "when": "lø 19-12-2026 13:30",
+     "a": [
+      {
+       "id": "352138",
+       "name": "Tristan Richnagel Vesterhede",
+       "club": "Dragør",
+       "us": false
+      }
+     ],
+     "b": [
+      {
+       "id": "358845",
+       "name": "Thor Evan Seitzberg",
+       "club": "Hørsholm",
+       "us": true
+      }
+     ],
+     "result": "",
+     "win": "",
+     "cls": "U11 B"
+    }
+   ],
    "regs": [
     {
      "ev": "Herresingle",
@@ -1803,7 +1963,201 @@
      "cls": "U09 D"
     }
    ],
-   "regAt": "2026-12-10T21:20:30Z"
+   "regAt": "2026-12-11T22:24:04Z"
+  },
+  {
+   "id": "118528",
+   "name": "Taastrup TIK",
+   "start": "2026-12-19",
+   "end": "2026-12-20",
+   "deadline": "2026-12-03",
+   "links": [
+    "deltagere",
+    "invitation"
+   ],
+   "classes": [
+    [
+     "118528",
+     "U13 A"
+    ],
+    [
+     "118529",
+     "U13 B"
+    ],
+    [
+     "118530",
+     "U13 C"
+    ],
+    [
+     "118531",
+     "U13 D"
+    ]
+   ],
+   "url": "",
+   "regUrl": "https://www.badmintonplayer.dk/DBF/Turnering/DeltagerListe/118528",
+   "program": false,
+   "players": [],
+   "matches": [],
+   "regs": [
+    {
+     "ev": "Damesingle",
+     "players": [
+      {
+       "id": "330735",
+       "name": "Claudia Orholm Nielsen",
+       "club": "Hørsholm",
+       "us": true
+      }
+     ],
+     "cls": "U13 A"
+    },
+    {
+     "ev": "Damesingle",
+     "players": [
+      {
+       "id": "332881",
+       "name": "Agnes Schroller Broerson",
+       "club": "Hørsholm",
+       "us": true
+      }
+     ],
+     "cls": "U13 A"
+    },
+    {
+     "ev": "Damedouble",
+     "players": [
+      {
+       "id": "330735",
+       "name": "Claudia Orholm Nielsen",
+       "club": "Hørsholm",
+       "us": true
+      },
+      {
+       "id": "332881",
+       "name": "Agnes Schroller Broerson",
+       "club": "Hørsholm",
+       "us": true
+      }
+     ],
+     "cls": "U13 A"
+    },
+    {
+     "ev": "Herresingle",
+     "players": [
+      {
+       "id": "362602",
+       "name": "Marvin Nørmark",
+       "club": "Hørsholm",
+       "us": true
+      }
+     ],
+     "cls": "U13 B"
+    },
+    {
+     "ev": "Damesingle",
+     "players": [
+      {
+       "id": "348494",
+       "name": "Mathilde Dahl Plougmann",
+       "club": "Hørsholm",
+       "us": true
+      }
+     ],
+     "cls": "U13 B"
+    },
+    {
+     "ev": "Herredouble",
+     "players": [
+      {
+       "id": "362602",
+       "name": "Marvin Nørmark",
+       "club": "Hørsholm",
+       "us": true
+      },
+      {
+       "id": "352443",
+       "name": "Anton Kromann-Bach",
+       "club": "Hørsholm",
+       "us": true
+      }
+     ],
+     "cls": "U13 B"
+    },
+    {
+     "ev": "Damedouble",
+     "players": [
+      {
+       "id": "358680",
+       "name": "Rose Margrethe Neergaard Bjerring",
+       "club": "Værløse",
+       "us": false
+      },
+      {
+       "id": "348494",
+       "name": "Mathilde Dahl Plougmann",
+       "club": "Hørsholm",
+       "us": true
+      }
+     ],
+     "cls": "U13 B"
+    }
+   ],
+   "regAt": "2026-12-11T22:24:04Z"
+  },
+  {
+   "id": "118651",
+   "name": "Slagelse",
+   "start": "2026-12-19",
+   "end": "2026-12-20",
+   "deadline": "2026-12-03",
+   "links": [
+    "deltagere",
+    "invitation"
+   ],
+   "classes": [
+    [
+     "118651",
+     "U15 M"
+    ]
+   ],
+   "url": "",
+   "regUrl": "https://www.badmintonplayer.dk/DBF/Turnering/DeltagerListe/118651",
+   "program": false,
+   "players": [],
+   "matches": [],
+   "regs": [
+    {
+     "ev": "Herresingle",
+     "players": [
+      {
+       "id": "324944",
+       "name": "August Drescher",
+       "club": "Hørsholm",
+       "us": true
+      }
+     ],
+     "cls": "U15 M"
+    },
+    {
+     "ev": "Herredouble",
+     "players": [
+      {
+       "id": "324944",
+       "name": "August Drescher",
+       "club": "Hørsholm",
+       "us": true
+      },
+      {
+       "id": "327293",
+       "name": "Ludvig Alexander Rosager Pedas",
+       "club": "Gladsaxe Søborg",
+       "us": false
+      }
+     ],
+     "cls": "U15 M"
+    }
+   ],
+   "regAt": "2026-12-11T22:24:04Z"
   },
   {
    "id": "119380",
@@ -1812,6 +2166,7 @@
    "end": "2026-12-20",
    "deadline": "2026-12-03",
    "links": [
+    "deltagere",
     "invitation",
     "program",
     "resultater"
@@ -1901,7 +2256,7 @@
      "cls": "U15 A"
     }
    ],
-   "regAt": "2026-12-10T21:20:30Z"
+   "regAt": "2026-12-11T22:24:04Z"
   },
   {
    "id": "115827",
@@ -1912,8 +2267,7 @@
    "links": [
     "invitation",
     "program",
-    "resultater",
-    "tilmelding"
+    "resultater"
    ],
    "classes": [
     [
@@ -2016,7 +2370,7 @@
      "cls": "U15 A"
     }
    ],
-   "regAt": "2026-12-10T21:20:30Z"
+   "regAt": "2026-12-11T22:24:04Z"
   }
  ]
 }
