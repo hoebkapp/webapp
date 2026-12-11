@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T09:15:15+00:00",
+ "updated": "2026-12-11T09:45:13+00:00",
  "scriptVersion": "2026-11-29.4",
  "latest": {
   "players": 110,
@@ -15,7 +15,7 @@
   "mailOff": 2,
   "leaders": 11,
   "admins": 8,
-  "parents": 63
+  "parents": 64
  },
  "history": [
   {
@@ -819,7 +819,7 @@
    "mailOff": 2,
    "leaders": 11,
    "admins": 8,
-   "parents": 63,
+   "parents": 64,
    "date": "2026-12-11"
   }
  ]
