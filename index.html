@@ -42,11 +42,17 @@ a{color:var(--ink)}
 .top .helpbtn:focus-visible{outline:2px solid var(--accent)}
 .top .helpbtn.on{background:rgba(255,255,255,.16);color:var(--accent)}
 .top .helpbtn .dot{position:absolute;top:9px;right:7px;width:9px;height:9px;border-radius:50%;background:var(--accent);border:2px solid var(--ink)}
+.top .bellbtn{width:40px;height:44px;flex:0 0 auto;border:0;border-radius:999px;background:transparent;color:#fff;display:flex;align-items:center;justify-content:center;position:relative;margin-left:0}
+.top .bellbtn[hidden]{display:none}
+.top .bellbtn:focus-visible{outline:2px solid var(--accent)}
+.top .bellbtn.on{background:rgba(255,255,255,.16);color:var(--accent)}
+.top .bellbtn .cnt{position:absolute;top:5px;right:2px;min-width:18px;height:18px;padding:0 4px;border-radius:999px;background:#E5484D;color:#fff;font-size:11px;font-weight:800;line-height:14px;text-align:center;border:2px solid var(--ink);box-sizing:border-box}
 .top .shopbtn{margin-left:auto;height:34px;padding:0 8px;flex:0 0 auto;border-radius:10px;background:#fff;display:flex;align-items:center;justify-content:center;text-decoration:none}
 .top .shopbtn img{display:block;height:22px;width:auto}
 .top .shopbtn:focus-visible{outline:2px solid var(--accent)}
-.top .homebtn:not([hidden])~.shopbtn,.top .adminbtn:not([hidden])+.shopbtn,.top .shopbtn+.helpbtn,.top .helpbtn+.refresh{margin-left:0}
-@media (max-width:420px){.top{gap:2px;padding-left:10px;padding-right:8px}.top .homebtn,.top .adminbtn,.top .helpbtn,.top .refresh{width:36px}.top .shopbtn{height:30px;padding:0 6px}.top .shopbtn img{height:18px}}
+.top .homebtn:not([hidden])~.shopbtn,.top .adminbtn:not([hidden])+.shopbtn,.top .shopbtn+.helpbtn,.top .bellbtn+.helpbtn,.top .helpbtn+.refresh{margin-left:0}
+@media (max-width:420px){.top{gap:2px;padding-left:10px;padding-right:8px}.top .homebtn,.top .adminbtn,.top .helpbtn,.top .bellbtn,.top .refresh{width:36px}.top .shopbtn{height:30px;padding:0 6px}.top .shopbtn img{height:18px}}
+@media (max-width:420px){.top .bellbtn:not([hidden])~.helpbtn,.top .bellbtn:not([hidden])~.refresh{width:32px}.top .bellbtn{width:32px}.top .bellbtn .cnt{right:-2px}.top:has(.bellbtn:not([hidden])) .homebtn,.top:has(.bellbtn:not([hidden])) .adminbtn{width:32px}.top:has(.bellbtn:not([hidden])) .shopbtn{height:26px;padding:0 4px}.top:has(.bellbtn:not([hidden])) .shopbtn img{height:14px}.top:has(.bellbtn:not([hidden])) .brand{width:32px;height:auto}}
 .shoprow{display:flex;align-items:center;gap:10px;min-height:44px;padding:8px 12px;text-decoration:none;color:inherit}
 .shoprow svg{flex:0 0 auto}
 .shoprow .col{flex:1 1 auto;min-width:0}
@@ -391,6 +397,7 @@ textarea.inp{resize:vertical;line-height:1.45}
 <button class="homebtn" id="homeBtn" aria-label="Gør til min forside" hidden><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M12 3.5l2.6 5.3 5.9.9-4.3 4.1 1 5.8L12 16.9l-5.2 2.7 1-5.8-4.3-4.1 5.9-.9z"/></svg></button>
 <button class="adminbtn" id="adminBtn" aria-label="Administration" hidden><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l8 3v6c0 4.5-3.4 8.3-8 9-4.6-.7-8-4.5-8-9V6z"/><path d="M9 12l2 2 4-4"/></svg></button>
 <a class="shopbtn" id="shopBtn" href="https://hoebk.tsklub.dk" target="_blank" rel="noopener" aria-label="Klubshop hos Transocean Sport (åbner i ny fane)" title="Klubshop hos Transocean Sport"><img src="assets/transocean-sport.png" alt="" width="110" height="22"></a>
+<button class="bellbtn" id="bellBtn" aria-label="Notifikationer" title="Notifikationer" hidden><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 8a6 6 0 0 1 12 0c0 7 3 9 3 9H3s3-2 3-9"/><path d="M10.3 21a1.94 1.94 0 0 0 3.4 0"/></svg></button>
 <button class="helpbtn" id="helpBtn" aria-label="Hjælp og feedback"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M9.5 9.3a2.6 2.6 0 0 1 5 .9c0 1.7-2.5 2.3-2.5 3.8"/><path d="M12 17.2h.01"/></svg></button>
 <button class="refresh" id="refresh" aria-label="Opdater data"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a9 9 0 1 1-3-6.7"/><path d="M21 3v6h-6"/></svg></button>
 </header>
@@ -595,6 +602,7 @@ textarea.inp{resize:vertical;line-height:1.45}
     var ab = document.getElementById('adminBtn');   // administration — kun for holdledere og administratorer
     if (ab) { ab.hidden = !(typeof isLeader === 'function' && (isLeader() || isTrainer())) || (typeof simpleMode === 'function' && simpleMode()); ab.classList.toggle('on', /^#\/(admin|holdleder|ledere|traenere|oevelser|fremmoede|proeve|tilmeld\/(admin|holdleder|traener))/.test(location.hash)); }
     if (typeof updHelpBtn === 'function') updHelpBtn();
+    if (typeof updBellBtn === 'function') updBellBtn();
   }
   // "Gør til min forside": en logget-ind bruger kan vælge den side appen åbner på (gemmes på telefonen)
   function myHome() { try { return localStorage.getItem('hoebk_home') || ''; } catch (e) { return ''; } }
@@ -1654,9 +1662,22 @@ textarea.inp{resize:vertical;line-height:1.45}
       if (r && r.ok) { INBOX.items = r.items || []; INBOX.off = !!r.off; }
       else if (r && r.error === 'Ukendt handling') INBOX.off = true;
     }).catch(function () {}).then(function () {
-      INBOX.loading = false; INBOX.at = Date.now();
+      INBOX.loading = false; INBOX.at = Date.now(); updBellBtn();
       if (/^#\/notifikationer/.test(location.hash) || (/^#\/tilmeld\/?$/.test(location.hash) && inboxUnread())) route(true);
     });
+  }
+  // Klokken i topbjælken: åbner Notifikationer og viser antal ulæste (henter højst hvert minut)
+  function updBellBtn() {
+    var b = document.getElementById('bellBtn'); if (!b) return;
+    var logged = !!(ME && ME.token && REG.url) && !INBOX.off;
+    b.hidden = !logged;
+    if (!logged) return;
+    loadInbox(false);
+    var n = /^#\/notifikationer/.test(location.hash) ? 0 : inboxUnread();
+    b.classList.toggle('on', /^#\/notifikationer/.test(location.hash));
+    var c = b.querySelector('.cnt'); if (c) c.remove();
+    if (n) { c = document.createElement('span'); c.className = 'cnt'; c.textContent = n > 9 ? '9+' : String(n); b.appendChild(c); }
+    b.setAttribute('aria-label', 'Notifikationer' + (n ? ' (' + n + ' ulæste)' : ''));
   }
   function inboxBlock() {
     loadInbox(false);
@@ -1713,7 +1734,7 @@ textarea.inp{resize:vertical;line-height:1.45}
       '<span>Send også en mail til ' + esc(ME.email || 'mig') + '</span></label></div>';
     return h;
   }
-  document.addEventListener('visibilitychange', function () { if (document.visibilityState === 'visible') checkPush(); });
+  document.addEventListener('visibilitychange', function () { if (document.visibilityState === 'visible') { checkPush(); if (typeof updBellBtn === 'function') updBellBtn(); } });
 
   // ---------- Sider fra hoebk.dk (data/sider.json, hentes én gang om dagen af fetch_sider.py) ----------
   // Organiseret efter hvad medlemmer leder efter — ikke hjemmesidens menu. Nye sider på hoebk.dk havner under "Øvrige".
@@ -5968,6 +5989,10 @@ textarea.inp{resize:vertical;line-height:1.45}
     updHomeBtn();
   });
   document.getElementById('adminBtn').addEventListener('click', function () { location.hash = ME && ME.role && ME.role.admin ? '#/tilmeld/admin' : isLeader() ? '#/tilmeld/holdleder' : '#/tilmeld/traener'; });
+  document.getElementById('bellBtn').addEventListener('click', function () {
+    if (/^#\/notifikationer/.test(location.hash)) { history.back(); return; }
+    loadInbox(true); location.hash = '#/notifikationer';
+  });
   document.getElementById('helpBtn').addEventListener('click', function () {
     if (/^#\/hjaelp/.test(location.hash)) { history.back(); return; }
     var cur = (location.hash || '#/nyt').replace(/^#\/?/, '');
