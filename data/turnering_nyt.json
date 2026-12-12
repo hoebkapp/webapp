@@ -222,6 +222,10 @@
   ],
   "117320": [
    {
+    "d": "2026-12-12",
+    "t": "Resultaterne er klar"
+   },
+   {
     "d": "2026-12-04",
     "t": "Deltagerlisten er offentliggjort"
    },
@@ -251,6 +255,14 @@
    }
   ],
   "116383": [
+   {
+    "d": "2026-12-12",
+    "t": "Nye rækker: U09 C,D"
+   },
+   {
+    "d": "2026-12-12",
+    "t": "Rækker fjernet: U09 D"
+   },
    {
     "d": "2026-10-29",
     "t": "Invitationen er lagt ud"
@@ -529,6 +541,10 @@
    }
   ],
   "116479": [
+   {
+    "d": "2026-12-12",
+    "t": "Resultaterne er klar"
+   },
    {
     "d": "2026-12-04",
     "t": "Deltagerlisten er offentliggjort"
@@ -908,6 +924,10 @@
   ],
   "118481": [
    {
+    "d": "2026-12-12",
+    "t": "Datoen er ændret til lør 9. jan (var lør 9. jan–søn 10. jan)"
+   },
+   {
     "d": "2026-11-09",
     "t": "Invitationen er lagt ud"
    }
@@ -997,6 +1017,14 @@
    }
   ],
   "117353": [
+   {
+    "d": "2026-12-12",
+    "t": "Tilmeldingsfristen er ændret til søn 13. dec (var tor 10. dec)"
+   },
+   {
+    "d": "2026-12-12",
+    "t": "Tilmeldingen er åbnet"
+   },
    {
     "d": "2026-11-23",
     "t": "Nye rækker: U09 C,D"
@@ -1296,11 +1324,23 @@
   ],
   "123654": [
    {
+    "d": "2026-12-12",
+    "t": "Resultaterne er klar"
+   },
+   {
     "d": "2026-11-16",
     "t": "Ny turnering i kalenderen"
    }
   ],
   "116677": [
+   {
+    "d": "2026-12-12",
+    "t": "Nye rækker: U09 C,D"
+   },
+   {
+    "d": "2026-12-12",
+    "t": "Rækker fjernet: U09 D, U09 C"
+   },
    {
     "d": "2026-12-09",
     "t": "Nye rækker: U09 C"
@@ -1558,6 +1598,10 @@
   ],
   "118528": [
    {
+    "d": "2026-12-12",
+    "t": "Programmet er klar (lodtrækning og spilletider)"
+   },
+   {
     "d": "2026-12-11",
     "t": "Deltagerlisten er offentliggjort"
    },
@@ -1780,6 +1824,10 @@
   ],
   "119969": [
    {
+    "d": "2026-12-12",
+    "t": "Resultaterne er klar"
+   },
+   {
     "d": "2026-12-04",
     "t": "Deltagerlisten er offentliggjort"
    }
@@ -1927,6 +1975,40 @@
     "d": "2026-12-11",
     "t": "Deltagerlisten er offentliggjort"
    }
+  ],
+  "120285": [
+   {
+    "d": "2026-12-12",
+    "t": "Resultaterne er klar"
+   }
+  ],
+  "120286": [
+   {
+    "d": "2026-12-12",
+    "t": "Resultaterne er klar"
+   }
+  ],
+  "116917": [
+   {
+    "d": "2026-12-12",
+    "t": "Programmet er klar (lodtrækning og spilletider)"
+   }
+  ],
+  "118235": [
+   {
+    "d": "2026-12-12",
+    "t": "Nye rækker: U09 C,D"
+   },
+   {
+    "d": "2026-12-12",
+    "t": "Rækker fjernet: U09 D"
+   }
+  ],
+  "116860": [
+   {
+    "d": "2026-12-12",
+    "t": "Invitationen er lagt ud"
+   }
   ]
  },
  "alias": {
@@ -1940,5 +2022,5 @@
   "x456c6b3ee4": "118959",
   "x3d9185f66b": "123656"
  },
- "updated": "2026-12-11T05:22:41+00:00"
+ "updated": "2026-12-12T05:24:44+00:00"
 }
