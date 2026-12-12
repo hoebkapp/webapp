@@ -75,6 +75,7 @@ button.card:focus-visible,.chip:focus-visible,.seg button:focus-visible,nav.tabs
 .xs{font-size:12px;color:var(--muted)}
 .lbl{font-size:11px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);margin:8px 4px 0}
 .pill{font-size:12px;font-weight:700;padding:4px 9px;border-radius:999px;white-space:nowrap}
+.pillx{border:0;background:transparent;color:inherit;font:inherit;margin:-4px -6px -4px 2px;padding:0 6px;min-width:26px;min-height:26px;cursor:pointer}
 .mark{border-radius:6px;padding:1px 8px;font-size:12px;font-weight:800}
 .ellip{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .tiles{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
@@ -832,7 +833,7 @@ textarea.inp{resize:vertical;line-height:1.45}
       if (r && r.ok) { MEM.data = r; MEM.err = ''; (r.cgroups || []).forEach(function (g) { CGL['c:' + g.id] = g.title; }); }
       else { MEM.data = null; MEM.err = (r && r.error) || 'Ukendt fejl'; }
     }).catch(function () { MEM.data = null; MEM.err = 'Ingen forbindelse'; })
-      .then(function () { MEM.loading = false; if (/^#\/(spillere|nyheder\/ny|daekning)/.test(location.hash)) route(true); });
+      .then(function () { MEM.loading = false; if (/^#\/(spillere|nyheder\/ny|daekning)/.test(location.hash)) route(true); else if (PLAN.add) renderTaskAdd(); });
   }
   // Søg i Conventus-medlemmerne uden login (kun navne) — til gæster på Spillere og til at finde sit barn ved registrering
   var MS = { q: '', hits: [], t: 0, names: {} };
@@ -1631,13 +1632,63 @@ textarea.inp{resize:vertical;line-height:1.45}
     if (!REG.url) return '';
     var st = PUSH.state, mail = !ME.settings || ME.settings.mail !== false;
     var txt = st === 'til' ? '🔔 Til på denne ' + deviceName() : st === 'hjemmeskaerm' ? 'Føj appen til hjemmeskærmen for at slå til' : st === 'blokeret' ? 'Blokeret i telefonens indstillinger' : st === 'ikke-understøttet' ? 'Ikke muligt i denne browser' : 'Fra på denne ' + deviceName();
-    return '<button class="card row" style="min-height:56px" data-go="#/notifikationer"><span class="col"><b style="font-size:15px">Notifikationer</b>' +
-      '<span class="xs">' + esc(txt) + ' · mail ' + (mail ? 'til' : 'fra') + '</span></span><span class="h" style="font-size:20px">›</span></button>';
+    loadInbox(false);
+    var nn = inboxUnread();
+    return '<button class="card row" style="min-height:56px" data-go="#/notifikationer"><span class="col"><b style="font-size:15px">Notifikationer' + (nn ? ' <span class="newtag" style="font-size:11px">' + nn + ' ny' + (nn === 1 ? '' : 'e') + '</span>' : '') + '</b>' +
+      '<span class="xs">' + esc(txt) + ' · mail ' + (mail ? 'til' : 'fra') + ' · tidligere notifikationer</span></span><span class="h" style="font-size:20px">›</span></button>';
   }
   function viewNotifikationer() {
     setTab('tilmeld'); setHeader('Notifikationer', ME ? ME.email || ME.name : '', true);
     if (!ME || !ME.token) return '<p class="empty">Log ind på Min side først.</p>';
-    return pushBlock() + '<p class="note">Du får besked om hold og turneringer du følger: kommende kampe, resultater, ændringer, program, deltagerliste og tilmeldingsfrister.</p>';
+    return pushBlock() + '<p class="note">Du får besked om hold og turneringer du følger: kommende kampe, resultater, ændringer, program, deltagerliste og tilmeldingsfrister.</p>' + inboxBlock();
+  }
+  // ---- Tidligere notifikationer (indbakke på serveren, 90 dage) — hver kan slettes ----
+  var INBOX = { items: null, loading: false, at: 0, off: false, mark: -1, shown: 0 };
+  function inboxSeen() { return Number(lsGet('hoebk_inbox_seen')) || 0; }
+  function inboxUnread() { var s = inboxSeen(); return (INBOX.items || []).filter(function (x) { return x.t > s; }).length; }
+  function loadInbox(force) {
+    if (!ME || !ME.token || !REG.url || INBOX.loading || INBOX.off) return;
+    if (!force && INBOX.at && Date.now() - INBOX.at < 60000) return;
+    INBOX.loading = true;
+    api({ action: 'inbox', token: ME.token }).then(function (r) {
+      if (r && r.ok) { INBOX.items = r.items || []; INBOX.off = !!r.off; }
+      else if (r && r.error === 'Ukendt handling') INBOX.off = true;
+    }).catch(function () {}).then(function () {
+      INBOX.loading = false; INBOX.at = Date.now();
+      if (/^#\/notifikationer/.test(location.hash) || (/^#\/tilmeld\/?$/.test(location.hash) && inboxUnread())) route(true);
+    });
+  }
+  function inboxBlock() {
+    loadInbox(false);
+    if (INBOX.off) return '';
+    var items = INBOX.items;
+    var h = '<div style="display:flex;justify-content:space-between;align-items:baseline;margin-top:6px"><span class="lbl">Tidligere notifikationer</span>' +
+      (items && items.length ? '<button class="pl xs" data-tx="inball">Slet alle</button>' : '') + '</div>';
+    if (!items) return h + '<p class="empty">' + (INBOX.loading || !INBOX.at ? 'Henter …' : 'Kunne ikke hente dem — prøv igen senere.') + '</p>';
+    if (INBOX.mark !== INBOX.at) {   // markér som set — de nye beholder deres markering, til listen hentes igen
+      INBOX.mark = INBOX.at; INBOX.shown = inboxSeen();
+      var mx = items.reduce(function (m, x) { return Math.max(m, x.t); }, 0); if (mx > INBOX.shown) lsSet('hoebk_inbox_seen', String(mx));
+    }
+    if (!items.length) return h + '<p class="empty">Ingen notifikationer endnu.</p>';
+    h += items.map(function (x) {
+      var hash = String(x.url || '').replace(/^[^#]*/, ''), isNew = x.t > INBOX.shown;
+      return '<div class="card" style="padding:10px 8px 10px 12px;display:flex;align-items:center;gap:8px' + (isNew ? ';border-left:5px solid var(--accent)' : '') + '">' +
+        '<button class="col" style="flex:1 1 auto;min-width:0;text-align:left;background:none;border:0;padding:0;font:inherit;color:inherit;gap:2px"' + (/^#\//.test(hash) ? ' data-go="' + esc(hash) + '"' : '') + '>' +
+        '<span class="xs">' + esc(ago(x.t)) + (isNew ? ' · <b style="color:var(--ink)">ny</b>' : '') + '</span><b style="font-size:14px">' + esc(x.title) + '</b>' +
+        (x.text ? '<span class="xs" style="white-space:normal">' + esc(x.text) + '</span>' : '') + '</button>' +
+        '<button class="pl" data-tx="inbdel:' + esc(String(x.id)) + '" aria-label="Slet notifikationen" style="min-width:40px;min-height:40px;font-size:16px;flex:0 0 auto">✕</button></div>';
+    }).join('');
+    return h + '<p class="note">Notifikationerne gemmes i 90 dage. Tryk på en for at åbne den.</p>';
+  }
+  function inboxDel(o) {
+    if (!ME || !ME.token) return;
+    var before = INBOX.items;
+    INBOX.items = o.all ? [] : (before || []).filter(function (x) { return o.ids.indexOf(x.id) < 0; });
+    route(true);
+    api({ action: 'inboxDel', token: ME.token, ids: o.ids, all: !!o.all }).then(function (r) {
+      if (!r || !r.ok) throw new Error((r && r.error) || 'Kunne ikke slette');
+      if (o.all) toast('Alle notifikationer er slettet');
+    }).catch(function (err) { INBOX.items = before; route(true); toast(err.message); });
   }
   function pushBlock() {
     if (!REG.url) return '';
@@ -4094,6 +4145,11 @@ textarea.inp{resize:vertical;line-height:1.45}
   function txClick(v) {
     var i = v.indexOf(':'), k = i < 0 ? v : v.slice(0, i), a = i < 0 ? '' : v.slice(i + 1);
     if (/^pv/.test(k)) { pvClick(k, a); return; }
+    if (k === 'taskadd') { PLAN.add = a || null; PLAN.addQ = ''; if (a) loadMembers(false); route(true); return; }
+    if (k === 'taskpick') { taskPick(a); return; }
+    if (k === 'taskrm') { taskRm(a); return; }
+    if (k === 'inbdel') { inboxDel({ ids: [+a] }); return; }
+    if (k === 'inball') { if (confirm('Slet alle dine tidligere notifikationer?')) inboxDel({ all: true }); return; }
     if (k === 'rost' || k === 'att' || k === 'attper') { roClick(k, a); return; }
     if (k === 'tkall') { TK.all = a === '1'; route(true); return; }
     if (k === 'tkplayed') { TK.played = a === '1'; route(true); return; }
@@ -4793,7 +4849,7 @@ textarea.inp{resize:vertical;line-height:1.45}
   }
   // ---------- Aktiviteter (administrator planlægger, spillere og forældre tager opgaver) ----------
   // Tider er lokal tid "YYYY-MM-DDTHH:MM". Hentes fra scriptet (acts) — uden login kun aktiviteter for alle, uden navne.
-  var PLAN = { list: null, canEdit: false, at: 0, loading: false, form: null, saving: false, busy: {} };
+  var PLAN = { list: null, canEdit: false, at: 0, loading: false, form: null, saving: false, busy: {}, add: null, addQ: '' };
   function nowLocal() { var d = new Date(); return iso(d) + 'T' + pad2(d.getHours()) + ':' + pad2(d.getMinutes()); }
   function loadActs(force) {
     if (!REG.url || PLAN.loading || PLAN.off) return Promise.resolve();
@@ -4920,7 +4976,7 @@ textarea.inp{resize:vertical;line-height:1.45}
     var a = actById(id);
     if (!a) { setHeader('Aktivitet', '', true); loadActs(!PLAN.list || Date.now() - PLAN.at > 5000); return '<p class="empty">' + (PLAN.list ? 'Aktiviteten findes ikke længere.' : 'Henter …') + '</p>'; }
     setHeader(a.name, rangeTxt(a), true);
-    var past = a.end < nowLocal(), logged = ME && ME.token;
+    var past = a.end < nowLocal(), logged = ME && ME.token, adm = PLAN.canEdit && logged && !past;
     var hs = helpStatus(a);
     var h = (a.tasks.length ? '<div class="helpstatus' + (hs.done ? ' done' : '') + '">' + (hs.done ? '✓ ' : (a.help ? '🙋 Vi søger hjælp · ' : '')) + esc(hs.txt) +
       (hs.done ? '' : '<span class="helpbar" aria-hidden="true"><i style="width:' + Math.round(100 * hs.x / hs.y) + '%"></i></span>') + '</div>' : '') +
@@ -4942,9 +4998,10 @@ textarea.inp{resize:vertical;line-height:1.45}
         return '<div class="card" style="padding:12px 14px;display:flex;flex-direction:column;gap:6px' + (t.mine ? ';border-left:5px solid var(--accent)' : '') + '">' +
           '<div style="display:flex;justify-content:space-between;align-items:center;gap:10px"><span class="col">' + (t.from ? '<span class="xs" style="font-weight:700;color:var(--ink)">' + esc(taskTime(t, a)) + '</span>' : '') + '<b style="font-size:15px">' + esc(t.title) + '</b>' +
           '<span class="xs">' + (t.need ? t.n + ' af ' + t.need + (full ? ' · fuld' : ' · ' + (t.need - t.n) + ' mangler') : t.n + ' har meldt sig · ubegrænset') + '</span></span>' + btn + '</div>' +
-          (t.who && t.who.length ? '<div style="display:flex;flex-wrap:wrap;gap:4px">' + t.who.map(function (w) {
-            return '<span class="pill" style="background:' + (isParentId(w.p) ? PARENT.bg + ';color:#fff' : 'var(--soft)') + '">' + esc(w.n) + '</span>'; }).join('') + '</div>' : '') +
-          (t.mine && !past ? '<span class="xs">Tryk på “Din opgave” for at melde fra.</span>' : '') + '</div>';
+          (t.who && t.who.length ? '<div style="display:flex;flex-wrap:wrap;gap:4px">' + t.who.map(function (w, wi) {
+            return '<span class="pill" style="background:' + (isParentId(w.p) ? PARENT.bg + ';color:#fff' : 'var(--soft)') + '">' + esc(w.n) +
+              (adm ? '<button class="pillx" data-tx="taskrm:' + esc(a.id + '|' + t.id + '|' + wi) + '" aria-label="Fjern ' + esc(w.n) + ' fra opgaven"' + (busy ? ' disabled' : '') + '>✕</button>' : '') + '</span>'; }).join('') + '</div>' : '') +
+          (t.mine && !past ? '<span class="xs">Tryk på “Din opgave” for at melde fra.</span>' : '') + (adm ? taskAddHtml(a, t, full, busy) : '') + '</div>';
       }).join('');
     }
     if (PLAN.canEdit) h += '<div class="reg"><button class="rb" data-act="actedit" data-id="' + esc(a.id) + '">Ret aktiviteten</button><button class="rb" data-act="actdel" data-id="' + esc(a.id) + '">Slet</button></div>';
@@ -4993,6 +5050,62 @@ textarea.inp{resize:vertical;line-height:1.45}
       toast(on ? 'Tak! Du har taget opgaven' : 'Du er meldt fra opgaven');
     }).catch(function (err) { toast(err.message); loadActs(true); })
       .then(function () { delete PLAN.busy[aid + '|' + tid]; route(true); });
+  }
+  // ---- administrator sætter andre på en opgave (medlemmer i appen, medlemmer uden appen, eller et navn) ----
+  function taskAddHtml(a, t, full, busy) {
+    var key = a.id + '|' + t.id;
+    if (PLAN.add !== key) return full ? '' : '<button class="pl xs" style="align-self:flex-start" data-tx="taskadd:' + esc(key) + '"' + (busy ? ' disabled' : '') + '>+ Tilføj person</button>';
+    return '<div class="col" style="gap:6px;border-top:1px solid var(--line2);padding-top:8px"><b style="font-size:13px">Sæt en person på opgaven</b>' +
+      '<input id="taq" class="inp" autocomplete="off" placeholder="Søg medlem — eller skriv navnet" value="' + esc(PLAN.addQ || '') + '">' +
+      '<div id="taRes" class="col" style="gap:4px"></div>' +
+      '<button class="pl xs" style="align-self:flex-start" data-tx="taskadd:">Luk</button></div>';
+  }
+  function renderTaskAdd() {
+    var box = document.getElementById('taRes'); if (!box || !PLAN.add) return;
+    var p = PLAN.add.split('|'), a = actById(p[0]), t = a && a.tasks.filter(function (x) { return x.id === p[1]; })[0];
+    if (!t) { box.innerHTML = ''; return; }
+    var q = String(PLAN.addQ || '').trim().replace(/\s+/g, ' ');
+    if (q.length < 2) { box.innerHTML = '<span class="xs">' + (MEM.loading && !MEM.data ? 'Henter medlemslisten …' : 'Skriv mindst 2 bogstaver.') + '</span>'; return; }
+    var on = {}; (t.who || []).forEach(function (w) { if (w.p) on[w.p] = 1; });
+    var words = nameKeys(q)[0].split(' ');
+    var match = function (n) { var k = ' ' + nameKeys(n)[0]; return words.every(function (w) { return k.indexOf(' ' + w) >= 0; }); };
+    var d = MEM.data || {}, hits = [], appKeys = {};
+    (d.users || []).forEach(function (u) { appKeys[nameKeys(u.name)[1]] = 1; });
+    (d.users || []).forEach(function (u) { if (!on[u.id] && match(u.name)) hits.push({ k: 'u:' + u.id, n: u.name, s: 'I appen — får en notifikation' }); });
+    (d.members || []).forEach(function (m) { if (on['c:' + m.cid] || appKeys[nameKeys(m.name)[1]] || !match(m.name)) return; hits.push({ k: 'c:' + m.cid, n: m.name, s: 'Medlem, ikke i appen — får en mail, hvis klubben har e-mailen' }); });
+    hits.sort(function (x, y) { return x.n.localeCompare(y.n, 'da'); });
+    var row = function (k, n, s) { return '<button class="card row" style="min-height:44px;padding:8px 12px" data-tx="taskpick:' + esc(k) + '"><span class="col" style="text-align:left"><b style="font-size:14px">' + n + '</b><span class="xs">' + esc(s) + '</span></span><span class="xs" style="font-weight:700">Tilføj</span></button>'; };
+    box.innerHTML = (MEM.err && !MEM.data ? '<span class="xs">Medlemslisten kunne ikke hentes — du kan stadig skrive et navn.</span>' : '') +
+      hits.slice(0, 8).map(function (h) { return row(h.k, esc(h.n), h.s); }).join('') +
+      row('x', 'Tilføj “' + esc(q) + '”', 'Ikke medlem eller ikke på listen — får ingen besked');
+  }
+  function taskAdmin(aid, tid, who, done) {
+    var key = aid + '|' + tid;
+    PLAN.busy[key] = 1; route(true);
+    api({ action: 'taskSign', token: ME.token, act: aid, task: tid, who: who }).then(function (r) {
+      if (r && r.error === 'login') { ME = null; saveMe(); throw new Error('Log ind igen'); }
+      if (!r || !r.ok) throw new Error((r && r.error) || 'Kunne ikke gemme');
+      var a = actById(aid); if (a) a.tasks = a.tasks.map(function (t) { return t.id === tid ? r.task : t; }); buildEvents();
+      toast(done(String(r.notified || '')));
+    }).catch(function (err) { toast(err.message); loadActs(true); })
+      .then(function () { delete PLAN.busy[key]; route(true); });
+  }
+  function taskPick(spec) {
+    if (!PLAN.add || !ME || !ME.token) return;
+    var p = PLAN.add.split('|'), q = String(PLAN.addQ || '').trim().replace(/\s+/g, ' '), who, name = q, d = MEM.data || {};
+    if (spec === 'x') { if (q.length < 2) { toast('Skriv navnet'); return; } who = { x: q }; }
+    else if (/^u:/.test(spec)) { who = { u: spec.slice(2) }; (d.users || []).forEach(function (u) { if (u.id === who.u) name = u.name; }); }
+    else if (/^c:/.test(spec)) { who = { c: spec.slice(2) }; (d.members || []).forEach(function (m) { if (m.cid === who.c) name = m.name; }); }
+    else return;
+    PLAN.add = null; PLAN.addQ = '';
+    taskAdmin(p[0], p[1], who, function (nt) {
+      return name + ' er sat på opgaven' + (/push/.test(nt) ? ' · fik en notifikation' : /indbakke/.test(nt) ? ' · kan se det under Notifikationer' : '') + (/mail/.test(nt) ? ' · fik en mail' : '');
+    });
+  }
+  function taskRm(spec) {
+    var p = spec.split('|'), a = actById(p[0]), t = a && a.tasks.filter(function (x) { return x.id === p[1]; })[0], w = t && t.who && t.who[+p[2]];
+    if (!w || !confirm('Fjern ' + w.n + ' fra "' + t.title + '"?')) return;
+    taskAdmin(p[0], p[1], { rm: 1, p: w.p, n: w.n }, function () { return w.n + ' er fjernet fra opgaven'; });
   }
   // ---- formular (administrator) ----
   function actForm(a, nav) {
@@ -5516,6 +5629,12 @@ textarea.inp{resize:vertical;line-height:1.45}
     }
     var pne = document.getElementById('pnameEdit'); if (pne) pne.addEventListener('input', function () { UI.pnameEdit = pne.value; });
     if (document.getElementById('afName')) bindActForm();
+    var taq = document.getElementById('taq');
+    if (taq) {
+      renderTaskAdd();
+      taq.addEventListener('input', function () { PLAN.addQ = taq.value; renderTaskAdd(); });
+      try { taq.focus({ preventScroll: true }); taq.setSelectionRange(taq.value.length, taq.value.length); } catch (e) {}
+    }
     if (parts[0] === 'holdliste') {
       var hs = document.getElementById('hlSel'); if (hs) hs.addEventListener('change', function () { location.hash = '#/holdliste/' + encodeURIComponent(hs.value); });
       var hq = document.getElementById('hlq'); if (hq) { renderHLSearch(); hq.addEventListener('input', function () { HL.q = hq.value; renderHLSearch(); }); }
@@ -5788,7 +5907,7 @@ textarea.inp{resize:vertical;line-height:1.45}
           if (!sub) return; var j = sub.toJSON(); return sub.unsubscribe().then(function () { return api({ action: 'push', token: tok, on: false, sub: j }); });
         }).catch(function () {}) : Promise.resolve()).then(function () { PUSH.state = 'fra'; return api({ action: 'logout', token: tok }); }).catch(function () {});
       }
-      ME = null; saveMe(); UI.step = 'name'; SNAK.rooms = null; SNAK.news = []; SNAK.msgs = {}; SNAK.canNews = false; UI.kids = {}; UI.kidsEdit = false; PLAN.list = null; PLAN.canEdit = false; buildEvents(); updDot(); try { localStorage.removeItem('hoebk_home'); } catch (e5) {} toast('Du er logget ud'); route(); return;
+      ME = null; saveMe(); UI.step = 'name'; SNAK.rooms = null; SNAK.news = []; SNAK.msgs = {}; SNAK.canNews = false; UI.kids = {}; UI.kidsEdit = false; PLAN.list = null; PLAN.canEdit = false; PLAN.add = null; INBOX.items = null; INBOX.at = 0; INBOX.off = false; lsSet('hoebk_inbox_seen', ''); buildEvents(); updDot(); try { localStorage.removeItem('hoebk_home'); } catch (e5) {} toast('Du er logget ud'); route(); return;
     }
     if (b.dataset.trg) { CAL.trGroup = b.dataset.trg; CAL.trHold = ''; calSave(true); route(true); return; }
     if (b.dataset.trh !== undefined) { CAL.trHold = b.dataset.trh; calSave(true); route(true); return; }
