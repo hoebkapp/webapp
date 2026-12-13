@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-13T13:30:15+00:00",
+ "updated": "2026-12-13T13:45:13+00:00",
  "scriptVersion": "2026-12-13.1",
  "latest": {
-  "players": 112,
-  "emails": 104,
-  "loggedIn": 156,
-  "active7": 49,
+  "players": 113,
+  "emails": 105,
+  "loggedIn": 157,
+  "active7": 50,
   "active30": 102,
   "followers": 28,
   "teamFollows": 34,
@@ -840,10 +840,10 @@
    "date": "2026-12-12"
   },
   {
-   "players": 112,
-   "emails": 104,
-   "loggedIn": 156,
-   "active7": 49,
+   "players": 113,
+   "emails": 105,
+   "loggedIn": 157,
+   "active7": 50,
    "active30": 102,
    "followers": 28,
    "teamFollows": 34,
