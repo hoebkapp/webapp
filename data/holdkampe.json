@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13T09:15:13+00:00",
+  "updated": "2026-12-13T20:21:13+00:00",
   "season": "2026",
   "clubID": "1151",
   "source": "badmintonplayer.dk",
@@ -6631,22 +6631,22 @@
           "team": "Birkerød BK13 1",
           "teamID": "122639",
           "isUs": false,
-          "played": "3",
+          "played": "4",
           "won": "1",
-          "score": "8-10",
-          "sets": "18-22",
-          "points": "3"
+          "score": "11-13",
+          "sets": "25-28",
+          "points": "4"
         },
         {
           "pos": "9",
           "team": "Lynge Uggeløse 1",
           "teamID": "122642",
           "isUs": false,
-          "played": "3",
+          "played": "4",
           "won": "1",
-          "score": "6-12",
-          "sets": "14-28",
-          "points": "2"
+          "score": "9-15",
+          "sets": "20-35",
+          "points": "3"
         }
       ],
       "leagueGroupID": "18960",
