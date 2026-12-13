@@ -600,7 +600,7 @@ textarea.inp{resize:vertical;line-height:1.45}
     document.title = title + ' · HØBK';
     updHomeBtn();
     var ab = document.getElementById('adminBtn');   // administration — kun for holdledere og administratorer
-    if (ab) { ab.hidden = !(typeof isLeader === 'function' && (isLeader() || isTrainer())) || (typeof simpleMode === 'function' && simpleMode()); ab.classList.toggle('on', /^#\/(admin|holdleder|ledere|traenere|oevelser|fremmoede|proeve|tilmeld\/(admin|holdleder|traener))/.test(location.hash)); }
+    if (ab) { ab.hidden = !(typeof isLeader === 'function' && (isLeader() || isTrainer())) || (typeof simpleMode === 'function' && simpleMode()); ab.classList.toggle('on', /^#\/(admin|holdleder|ledere|traenere|traenerplan|oevelser|fremmoede|proeve|tilmeld\/(admin|holdleder|traener))/.test(location.hash)); }
     if (typeof updHelpBtn === 'function') updHelpBtn();
     if (typeof updBellBtn === 'function') updBellBtn();
   }
@@ -2146,7 +2146,7 @@ textarea.inp{resize:vertical;line-height:1.45}
       return '<div class="ev" style="border-left-color:#9AA6B1;background:var(--soft)"><span class="tm">–</span><span class="col"><b style="font-size:14px" class="ellip">' + esc(e.title) + '</b><span class="xs">Ferieoversigt fra hoebk.dk</span></span><span></span></div>';
     }
     if (e.kind === 'training') {
-      return '<div class="evwrap tr"><div class="evtop">' + inner + '</div>' + trRegHtml(e, true) + '</div>';
+      return '<div class="evwrap tr"><div class="evtop">' + inner + '</div>' + dutyLine(e) + trRegHtml(e, true) + '</div>';
     }
     return '<button class="ev" style="' + style + '" data-go="' + e.go + '">' + inner + '</button>';
   }
@@ -2748,7 +2748,7 @@ textarea.inp{resize:vertical;line-height:1.45}
         var e = x.e;
         h += '<div class="evwrap tr' + need + '"><div class="evtop"><span class="col"><b style="font-size:13px">' + esc(e.time) + '</b></span>' +
           '<span class="col"><b style="font-size:14px">' + esc(e.title) + '</b><span class="xs">' + esc(e.time) + '–' + esc(e.end) + ' · ' + (parent || x.kidReg ? 'dit barns træning' : e.team === 'Ungdom' ? 'ungdomstræning' : 'din træningsgruppe') + '</span></span><span></span></div>' +
-          (x.noReg ? '' : trRegHtml(e, !parent)) + '</div>';
+          dutyLine(e) + (x.noReg ? '' : trRegHtml(e, !parent)) + '</div>';
       } else {
         var a = x.a, my = a.tasks.filter(function (t) { return t.mine; }), free = openSlots(a);
         h += '<button class="ev planev" style="border-left-color:' + actColor(a).bg + ';width:100%;text-align:left;font-size:inherit;background:var(--card)" data-go="#/aktivitet/' + encodeURIComponent(a.id) + '">' +
@@ -3194,6 +3194,7 @@ textarea.inp{resize:vertical;line-height:1.45}
       h += '<span class="lbl">Personer</span>' +
         card('#/holdliste', 'Holdlister', 'Hvem er på hvert hold og i hver træningsgruppe', 'var(--accent)') +
         card('#/traenere', 'Trænere', 'Udnævn ungdoms- og seniortrænere · trænersiden ligger under fanen Træner', '#2E8B57') +
+        card('#/traenerplan', 'Trænerplan', 'Faste trænere på hver træning — og vikar ved ferie eller sygdom', '#1F4E86') +
         card('#/turneringskampe', 'Turneringskampe', 'Alle HØBK-spilleres kampe og tider i individuelle turneringer', '#B7791F') +
         card('#/brugere', 'Registrerede brugere', 'Alle der har logget ind — søg, se roller, børn og sidst aktiv', 'var(--ink)') +
         card('#/daekning', 'Appens dækning pr. hold', 'Hvor mange på hvert træningshold og holdkamp-hold der bruger appen — og invitér resten på mail', '#1F4E86') +
@@ -3634,7 +3635,7 @@ textarea.inp{resize:vertical;line-height:1.45}
   function minTraener() {
     var tr = trainerRole(); if (!tr) return '<p class="empty">Kun for trænere.</p>';
     var admin = !!ME.role.admin, h = '';
-    loadEx(false);
+    loadEx(false); loadDuty(false);
     if (trServerOld()) h += '<div class="warn">Klubbens server skal opdateres (script ' + TR_VER + '.1), før trænerchat og øvelsesbank virker.</div>';
     h += '<p class="note">' + (tr.groups.length ? 'Du er træner for ' + esc(tr.groups.map(trLbl).join(', ')) + '.' : 'Som administrator kan du se alle trænerfunktioner og skrive til trænerne.') + '</p>';
     var rooms = (SNAK.rooms || []).filter(function (r) { return !!TR_TITLES[r.id]; }).sort(function (a, b) { return a.id < b.id ? 1 : -1; });
@@ -3652,6 +3653,7 @@ textarea.inp{resize:vertical;line-height:1.45}
     var sess = trSessions(tr.all ? trGroups() : tr.groups), nx = sess[0], nw = nx ? who(nx.eid) : null;
     h += '<span class="lbl">Træninger og øvelser</span>' +
       trCard('#/fremmoede', 'Fremmøde', nx ? 'Næste: ' + esc(trDay(nx.date).toLowerCase() + ' kl. ' + nx.time) + ' · ✓ ' + nw.ja.length + (nw.nej.length ? ' · ✕ ' + nw.nej.length : '') + ' · ' + sess.length + ' træning' + (sess.length === 1 ? '' : 'er') + ' de næste 14 dage' : 'Ingen træninger de næste 14 dage', '#2E8B57') +
+      trCard('#/traenerplan', 'Trænerplan', admin ? 'Faste trænere på hver træning — og vikar ved ferie eller sygdom' : 'Hvem træner hvornår · faste trænere og vikarer', '#1F4E86') +
       (tr.ungdom ? trCard('#/proeve', 'Prøvespillere', 'Børn til prøvetræning — kryds af og se, hvem der skal have mail om indmeldelse', '#B7791F') : '') +
       trCard('#/oevelser', 'Øvelsesbanken', (EX.list && !EX.err ? EX.list.length + ' øvelse' + (EX.list.length === 1 ? '' : 'r') + ' · ' : '') + 'Find, del og læg nye øvelser ind', 'var(--accent)');
     if (admin) h += '<span class="lbl">Administration</span>' + trCard('#/traenere', 'Udnævn trænere', 'Ungdoms- og seniortrænere — og hvilke hold de træner', 'var(--ink)');
@@ -3659,10 +3661,156 @@ textarea.inp{resize:vertical;line-height:1.45}
   }
   function trSessions(groups) {   // trænerens træninger de næste 14 dage, sorteret
     var list = [];
-    for (var i = 0; i < 14; i++) { var ds = iso(addDays(new Date(), i)); (EVENTS[ds] || []).forEach(function (e) { if (e.kind === 'training' && trSessionMatch(e, groups)) list.push(e); }); }
+    for (var i = 0; i < 14; i++) { var ds = iso(addDays(new Date(), i)); (EVENTS[ds] || []).forEach(function (e) { if (e.kind === 'training' && (trSessionMatch(e, groups) || dutyMine(e))) list.push(e); }); }
     return list.sort(function (a, b) { return (a.date + a.time).localeCompare(b.date + b.time); });
   }
   function trDay(d) { return d === iso(new Date()) ? 'I dag' : d === iso(addDays(new Date(), 1)) ? 'I morgen' : DAY_FULL[parseD(d).getDay()] + ' ' + dTxt(d).replace(/^\S+ /, ''); }
+  // ---- Trænerplan (#/traenerplan): hvem der træner hvilken træning ----
+  // Faste trænere pr. ugentlig træning gentages hver uge; en enkelt dag kan ændres (vikar ved ferie/sygdom). Administratorer retter,
+  // trænere kan se planen. Serveren (script 2026-12-13.1: duty/dutySet) giver besked til dem, der kommer på eller går af.
+  var DUTY = { fixed: null, days: {}, admin: false, t: 0, loading: false, off: false };
+  var DV = { tab: 'uger', grp: '', week: 0, edit: null, saving: false, rows: [] };
+  function loadDuty(force) {
+    if (DUTY.off || DUTY.loading || !REG.url || !ME || !ME.token) return;
+    if (!force && DUTY.fixed && Date.now() - DUTY.t < 300000) return;
+    DUTY.loading = true;
+    api({ action: 'duty', token: ME.token }).then(function (r) {
+      DUTY.loading = false;
+      if (!r || !r.ok) { if (!DUTY.fixed) DUTY.off = true; return; }   // gammel server: vis intet
+      DUTY.fixed = r.fixed || {}; DUTY.days = r.days || {}; DUTY.admin = !!r.admin; DUTY.t = Date.now(); route(true);
+    }).catch(function () { DUTY.loading = false; });
+  }
+  function dutySlotOf(wd, group, hold) { return 'f:' + wd + ':' + group + (hold ? ':' + hold : ''); }
+  function dutySlot(e) { return dutySlotOf(parseD(e.date).getDay() || 7, e.team, e.hold); }
+  function dutySame(a, b) { return a.e && b.e ? a.e === b.e : a.n === b.n; }
+  function dutyOf(e) {   // {list:[{n, me, e?, sub}], away:[…], changed, note, fixed:[…]} — null før planen er hentet
+    if (!DUTY.fixed) return null;
+    var fx = DUTY.fixed[dutySlot(e)] || [], d = DUTY.days[e.eid];
+    var list = (d ? d.list : fx).map(function (p) { return { n: p.n, me: p.me, e: p.e, sub: !!d && !fx.some(function (f) { return dutySame(f, p); }) }; });
+    var away = d ? fx.filter(function (f) { return !d.list.some(function (p) { return dutySame(f, p); }); }) : [];
+    return { list: list, away: away, changed: !!d, note: d ? d.note : '', fixed: fx };
+  }
+  function dutyMine(e) { var x = dutyOf(e); return !!x && x.list.some(function (p) { return p.me; }); }
+  function dutyNames(list) { return list.map(function (p) { return p.me ? '<b>dig</b>' : esc(p.n) + (p.sub ? ' <span class="cls" style="background:#FFF2E2;color:#8A4B00">vikar</span>' : ''); }).join(', '); }
+  // Linjen under en træning: "Træner: …" — kun for indloggede, og kun når planen har noget at sige
+  function dutyLine(e, empty) {
+    if (!ME || !ME.token) return '';
+    loadDuty(false);
+    var x = dutyOf(e); if (!x) return '';
+    if (!x.list.length && !x.changed) return empty ? '<div class="xs" style="padding:4px 2px 0;color:#B42318">Ingen træner sat på</div>' : '';
+    return '<div class="xs" style="padding:4px 2px 0">' + (x.list.length ? 'Træner: ' + dutyNames(x.list) : '<span style="color:#B42318">Ingen træner denne dag</span>') +
+      (x.away.length ? ' · fri: ' + esc(x.away.map(function (p) { return p.n; }).join(', ')) : '') + (x.note ? ' · <i>' + esc(x.note) + '</i>' : '') + '</div>';
+  }
+  function loadTrnList() {   // trænerlisten med e-mails (kun administratorer) — samme kald som #/traenere
+    if (TRN.data || TRN.loading || !REG.url || !ME || !ME.token) return;
+    TRN.loading = true;
+    api({ action: 'trainers', token: ME.token }).then(function (r) {
+      TRN.loading = false; TRN.data = r && r.ok ? r : { trainers: [], emails: {}, error: (r && r.error) || 'Fejl' }; route(true);
+    }).catch(function () { TRN.loading = false; });
+  }
+  function isoWeekNo(d) { var t = new Date(d.getFullYear(), d.getMonth(), d.getDate()); t.setDate(t.getDate() + 3 - ((t.getDay() + 6) % 7)); var w1 = new Date(t.getFullYear(), 0, 4); return 1 + Math.round(((t - w1) / 86400000 - 3 + ((w1.getDay() + 6) % 7)) / 7); }
+  function cap(s) { return s.charAt(0).toUpperCase() + s.slice(1); }
+  function dvGroupPass(group, also) { return !DV.grp || group === DV.grp || (also || []).indexOf(DV.grp) >= 0; }
+  function viewTraenerplan() {
+    setTab('tilmeld'); setHeader('Trænerplan', 'Hvem træner hvornår', true);
+    if (!isTrainer()) return '<p class="empty">Kun for trænere og administratorer.</p>';
+    var admin = !!ME.role.admin, h = '';
+    loadDuty(false); if (admin) loadTrnList();
+    if (DUTY.off) return '<div class="warn">Klubbens server skal opdateres (script 2026-12-13.1), før trænerplanen virker.</div>';
+    if (!DUTY.fixed) return '<p class="empty">Henter trænerplanen …</p>';
+    if (DV.edit) return dvEditor();
+    h += '<nav class="chips mtabs">' + [['uger', 'Kommende træninger'], ['fast', 'Faste trænere']].map(function (o) {
+      return '<button class="chip" data-tx="dvtab:' + o[0] + '" aria-pressed="' + (DV.tab === o[0]) + '">' + o[1] + '</button>'; }).join('') + '</nav>';
+    h += '<div style="display:flex;flex-wrap:wrap;gap:6px">' + [['', 'Alle']].concat(trGroups().map(function (g) { return [g, g]; })).map(function (o) {
+      return '<button class="chip" data-tx="dvgrp:' + esc(o[0]) + '" aria-pressed="' + (DV.grp === o[0]) + '">' + esc(o[1]) + '</button>'; }).join('') + '</div>';
+    DV.rows = [];
+    var tr = D.training || {};
+    if (DV.tab === 'fast') {
+      h += '<p class="note">De faste trænere gentages hver uge. ' + (admin ? 'Tryk <b>Ret</b> for at vælge trænerne. Ved ferie eller sygdom ændrer du den enkelte dag under <i>Kommende træninger</i>.' : 'Administratorerne retter planen.') + '</p>';
+      for (var wd = 1; wd <= 7; wd++) {
+        var ss = (tr.sessions || []).filter(function (s) { return s.weekday === wd && dvGroupPass(s.group, s.also); });
+        if (!ss.length) continue;
+        h += '<span class="lbl">' + cap(DAY_FULL[wd % 7]) + '</span>';
+        ss.forEach(function (s) {
+          var key = dutySlotOf(wd, s.group, s.hold), fx = DUTY.fixed[key] || [], i = DV.rows.length;
+          DV.rows.push({ key: key, fixed: true, group: s.group, hold: s.hold || '', label: (s.hold || s.group), when: 'hver ' + DAY_FULL[wd % 7] + ' ' + s.start + '–' + s.end, list: fx });
+          h += '<div class="card" style="padding:10px 12px;display:flex;justify-content:space-between;gap:8px;align-items:center"><span class="col"><b style="font-size:14px">' + esc(s.start + '–' + s.end + ' · ' + (s.hold || s.group)) + '</b>' +
+            '<span class="xs">' + (fx.length ? dutyNames(fx) : '<span style="color:#B42318">Ingen fast træner</span>') + '</span></span>' +
+            (admin ? '<button class="pl xs" data-tx="dvedit:' + i + '">Ret</button>' : '') + '</div>';
+        });
+      }
+      return h;
+    }
+    // Kommende træninger: én uge ad gangen
+    var mon = addDays(new Date(), -((new Date().getDay() + 6) % 7) + 7 * DV.week), sun = addDays(mon, 6);
+    h += '<div style="display:flex;align-items:center;justify-content:space-between;gap:8px;margin-top:4px"><button class="rb" data-tx="dvwk:-1"' + (DV.week <= 0 ? ' disabled' : '') + ' aria-label="Forrige uge">‹</button>' +
+      '<b>Uge ' + isoWeekNo(mon) + ' · ' + mon.getDate() + '/' + (mon.getMonth() + 1) + '–' + sun.getDate() + '/' + (sun.getMonth() + 1) + '</b>' +
+      '<button class="rb" data-tx="dvwk:1"' + (DV.week >= 24 ? ' disabled' : '') + ' aria-label="Næste uge">›</button></div>';
+    var today = iso(new Date()), any = false;
+    for (var di = 0; di < 7; di++) {
+      var ds = iso(addDays(mon, di)), evs = (EVENTS[ds] || []).filter(function (e) { return (e.kind === 'training' && dvGroupPass(e.team, e.also)) || e.kind === 'ferie'; });
+      if (ds < today || !evs.length) continue;
+      var fe = evs.filter(function (e) { return e.kind === 'ferie'; })[0];
+      h += '<span class="lbl">' + esc(trDay(ds)) + '</span>';
+      if (fe) { h += '<p class="empty">Ingen træning · ' + esc(fe.title) + '</p>'; continue; }
+      evs.sort(function (a, b) { return a.time.localeCompare(b.time); }).forEach(function (e) {
+        any = true;
+        var x = dutyOf(e), i = DV.rows.length;
+        DV.rows.push({ key: e.eid, fixed: false, group: e.team, hold: e.hold || '', label: (e.hold || e.team), when: trDay(e.date).toLowerCase() + ' kl. ' + e.time, list: x.list, base: x.fixed, changed: x.changed, note: x.note });
+        h += '<div class="card" style="padding:10px 12px;display:flex;flex-direction:column;gap:4px' + (x.changed ? ';border-left:5px solid #B7791F' : '') + '"><div style="display:flex;justify-content:space-between;gap:8px;align-items:center">' +
+          '<b style="font-size:14px">' + esc(e.time + '–' + e.end + ' · ' + (e.hold || e.team)) + '</b>' + (admin ? '<button class="pl xs" data-tx="dvedit:' + i + '">' + (x.changed ? 'Ret dagen' : 'Vikar / ændr') + '</button>' : '') + '</div>' +
+          dutyLine(e, true).replace('padding:4px 2px 0', 'padding:0') + '</div>';
+      });
+    }
+    if (!any) h += '<p class="empty">Ingen træninger den uge.</p>';
+    if (admin) h += '<p class="note">Ændringer gælder kun den ene dag — de faste trænere står under <i>Faste trænere</i>. Trænere, der kommer på eller går af, får en notifikation.</p>';
+    return h;
+  }
+  function dvEditor() {
+    var E = DV.edit, h = '';
+    h += '<span class="lbl">' + esc(E.label) + ' · ' + esc(E.when) + '</span>';
+    if (!E.fixed) h += '<p class="note">Faste trænere: ' + (E.base.length ? esc(E.base.map(function (p) { return p.n; }).join(', ')) : 'ingen') + '. Vælg hvem der træner <b>netop denne dag</b>.</p>';
+    else h += '<p class="note">Vælg de trænere, der har træningen hver uge.</p>';
+    if (!TRN.data) return h + '<p class="empty">Henter trænere …</p>';
+    if (TRN.data.error) h += '<div class="warn">' + esc(TRN.data.error) + '</div>';
+    var list = (TRN.data.trainers || []).slice().sort(function (a, b) { return (a.name || a.email).localeCompare(b.name || b.email, 'da'); });
+    var onTeam = function (t) { return t.groups.some(function (g) { var p = g.split('/'); return p[0] === E.group && (!p[1] || !E.hold || p[1] === E.hold); }); };
+    var chip = function (t) { var em = t.email.toLowerCase(); return '<button class="chip" data-tx="dvpick:' + esc(em) + '" aria-pressed="' + !!E.sel[em] + '">' + (E.sel[em] ? '✓ ' : '') + esc(t.name || t.email) + '</button>'; };
+    var a = list.filter(onTeam), b = list.filter(function (t) { return !onTeam(t); });
+    h += '<div class="card" style="padding:12px;display:flex;flex-direction:column;gap:8px">';
+    h += '<span class="s">Trænere på ' + esc(E.hold || E.group) + '</span><div style="display:flex;flex-wrap:wrap;gap:6px">' + (a.length ? a.map(chip).join('') : '<span class="xs">Ingen er udnævnt til holdet endnu.</span>') + '</div>';
+    if (b.length) h += '<details' + (b.some(function (t) { return E.sel[t.email.toLowerCase()]; }) ? ' open' : '') + '><summary class="s">Andre trænere (' + b.length + ')</summary><div style="display:flex;flex-wrap:wrap;gap:6px;margin-top:6px">' + b.map(chip).join('') + '</div></details>';
+    if (!E.fixed) h += '<input id="dvNote" data-dvn="1" class="inp" maxlength="140" placeholder="Note, fx \'Marcus er syg\' eller \'Ferie\'" value="' + esc(E.note || '') + '">';
+    var n = Object.keys(E.sel).length;
+    h += '<span class="xs">' + (n ? n + ' valgt' : E.fixed ? 'Ingen valgt — så har træningen ingen fast træner' : 'Ingen valgt — så står der "Ingen træner denne dag"') + '. Kun personer, der er udnævnt som trænere, kan vælges.</span>';
+    h += '<div class="reg"><button class="rb ja" aria-pressed="true" data-tx="dvsave"' + (DV.saving ? ' disabled' : '') + '>' + (DV.saving ? 'Gemmer …' : 'Gem') + '</button>' +
+      (!E.fixed && E.changed ? '<button class="rb" data-tx="dvreset"' + (DV.saving ? ' disabled' : '') + '>Tilbage til de faste</button>' : '') + '<button class="pl s" data-tx="dvcancel">Annullér</button></div></div>';
+    return h;
+  }
+  function dvClick(k, a) {
+    if (k === 'dvtab') { DV.tab = a; route(true); return; }
+    if (k === 'dvgrp') { DV.grp = a; route(true); return; }
+    if (k === 'dvwk') { DV.week = Math.max(0, Math.min(24, DV.week + (+a))); route(true); return; }
+    if (k === 'dvcancel') { DV.edit = null; route(true); return; }
+    if (k === 'dvedit') {
+      var r = DV.rows[+a]; if (!r) return;
+      var sel = {}; (r.list || []).forEach(function (p) { if (p.e) sel[p.e] = 1; });
+      DV.edit = { key: r.key, fixed: r.fixed, group: r.group, hold: r.hold, label: r.label, when: r.when, sel: sel, note: r.note || '', base: r.base || [], changed: !!r.changed };
+      window.scrollTo(0, 0); route(true); return;
+    }
+    if (k === 'dvpick') { var E = DV.edit; if (!E) return; if (E.sel[a]) delete E.sel[a]; else E.sel[a] = 1; route(true); return; }
+    if (k === 'dvsave' || k === 'dvreset') {
+      var F = DV.edit; if (!F || DV.saving) return;
+      if (k === 'dvreset' && !confirm('Fjern ændringen for denne dag, så de faste trænere har træningen igen?')) return;
+      DV.saving = true; route(true);
+      api({ action: 'dutySet', token: ME.token, key: F.key, emails: k === 'dvreset' ? [] : Object.keys(F.sel), note: F.note, label: F.label, when: F.when, reset: k === 'dvreset' }).then(function (r) {
+        DV.saving = false;
+        if (!r || !r.ok) throw new Error(r && r.error === 'Ukendt handling' ? 'Klubbens server skal opdateres først' : (r && r.error) || 'Kunne ikke gemme');
+        toast((k === 'dvreset' ? 'De faste trænere har træningen igen' : 'Gemt') + (r.notified ? ' · trænerne har fået besked' : ''));
+        DV.edit = null; DUTY.t = 0; loadDuty(true); route(true);
+      }).catch(function (err) { DV.saving = false; route(true); toast(err.message); });
+    }
+  }
   // ---- Fremmøde (#/fremmoede): trænerens træninger de næste 14 dage med Kommer / Kommer ikke ----
   function viewFremmoede() {
     setTab('tilmeld'); setHeader('Fremmøde', 'Dine træninger de næste 14 dage', true);
@@ -3684,7 +3832,7 @@ textarea.inp{resize:vertical;line-height:1.45}
       h += '<div class="evwrap tr"><div class="evtop"><span class="col"><b style="font-size:13px">' + esc(e.time) + '</b></span>' +
         '<span class="col"><b style="font-size:14px">' + esc(e.title) + '</b><span class="xs">' + esc(e.time) + '–' + esc(e.end) + ' · ' + esc(e.team) + '</span></span>' +
         '<span class="pill" style="background:var(--soft)">✓ ' + w.ja.length + (w.nej.length ? ' · ✕ ' + w.nej.length : '') + '</span></div>' +
-        regBlock('training', e.eid, '', true, { id: ME.id, name: ME.name, viewOnly: true }) + roSession(e) + pvSession(e) + '</div>';
+        dutyLine(e, !!ME.role.admin) + regBlock('training', e.eid, '', true, { id: ME.id, name: ME.name, viewOnly: true }) + roSession(e) + pvSession(e) + '</div>';
     });
     if (list.length) h += '<p class="note">Viser dem der har svaret <i>Kommer</i> eller <i>Kommer ikke</i> i appen (forældre svarer for deres børn).</p>';
     // Prøvespillere krydses af på dagen eller bagefter — de seneste 7 dages ungdomstræninger
@@ -4166,6 +4314,7 @@ textarea.inp{resize:vertical;line-height:1.45}
   function txClick(v) {
     var i = v.indexOf(':'), k = i < 0 ? v : v.slice(0, i), a = i < 0 ? '' : v.slice(i + 1);
     if (/^pv/.test(k)) { pvClick(k, a); return; }
+    if (/^dv/.test(k)) { dvClick(k, a); return; }
     if (k === 'taskadd') { PLAN.add = a || null; PLAN.addQ = ''; if (a) loadMembers(false); route(true); return; }
     if (k === 'taskpick') { taskPick(a); return; }
     if (k === 'taskrm') { taskRm(a); return; }
@@ -5564,6 +5713,7 @@ textarea.inp{resize:vertical;line-height:1.45}
     else if (parts[0] === 'eksport') { html = viewEksport(+parts[1], +parts[2]); }
     else if (parts[0] === 'ledere') { html = viewLedere(); }
     else if (parts[0] === 'traenere') { lastTab = 'tilmeld'; html = viewTraenere(); }
+    else if (parts[0] === 'traenerplan') { lastTab = 'tilmeld'; html = viewTraenerplan(); }
     else if (parts[0] === 'fremmoede' && parts[1] === 'oversigt') { lastTab = 'tilmeld'; html = viewFremmoedeOversigt(); }
     else if (parts[0] === 'fremmoede') { lastTab = 'tilmeld'; html = viewFremmoede(); }
     else if (parts[0] === 'proeve') { lastTab = 'tilmeld'; html = viewProeve(); }
@@ -5728,6 +5878,7 @@ textarea.inp{resize:vertical;line-height:1.45}
     if (parts[0] === 'oevelser' && document.getElementById('exQ')) {
       document.getElementById('exQ').addEventListener('input', function (e) { EX.q = e.target.value; route(true); var x = document.getElementById('exQ'); x.focus(); x.setSelectionRange(x.value.length, x.value.length); });
     }
+    if (parts[0] === 'traenerplan') { var dvn = document.getElementById('dvNote'); if (dvn) dvn.addEventListener('input', function (e) { if (DV.edit) DV.edit.note = e.target.value; }); }
     if (parts[0] === 'traenere' && document.getElementById('trnQ')) {
       document.getElementById('trnQ').addEventListener('input', function (e) { TRN.q = e.target.value; route(true); var x = document.getElementById('trnQ'); x.focus(); x.setSelectionRange(x.value.length, x.value.length); });
     }
