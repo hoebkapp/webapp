@@ -1,5 +1,5 @@
 {
- "_info": "Fra hoebk.dk/kalender: 'Ferieoversigt for Ungdom 2026/27' og 'Ugens faste aktiviteter' (billeder, skrevet af i hånden 31/10-2026). Appens kalender læser filen direkte. weekday: 1=mandag … 7=søndag. 'group' = gruppe i appen (Ungdom/Senior/Senior2/Voksenfjer/Veteran), 'hold' = det konkrete hold. 'skip' = ingen træning (vises som ferie i kalenderen). 'events' = klubbens begivenheder fra ferieoversigten. Hørsholm Senioridræt (formiddage, bane 1-7) er ikke HØBK-træning og er udeladt.",
+ "_info": "Fra hoebk.dk/kalender: 'Ferieoversigt for Ungdom 2026/27' og 'Ugens faste aktiviteter' (billeder, skrevet af i hånden 31/10-2026). Appens kalender læser filen direkte. weekday: 1=mandag … 7=søndag. 'group' = gruppe i appen (Ungdom/Senior/Senior2/Voksenfjer/Veteran), 'hold' = det konkrete hold. 'skip' = ingen træning (vises som ferie i kalenderen). 'events' = klubbens begivenheder fra ferieoversigten. Hørsholm Senioridræt (formiddage, bane 1-7) er ikke HØBK-træning og er udeladt. Rettet 13/12-2026 efter Conventus (træningshold 26/27): torsdag har Øvede 1 15:30-16:45 og Øvede 2 16:45-18:00 (byttet); Conventus går forud for ugeskemaet på hoebk.dk.",
  "source": "https://hoebk.dk/kalender",
  "venue": "Hørsholm Badminton Hal, Stadion Allé 7D",
  "season": {
@@ -148,16 +148,16 @@
    "weekday": 4,
    "start": "15:30",
    "end": "16:45",
-   "hold": "Øvede 2",
-   "ages": "U11+U13+U15"
+   "hold": "Øvede 1",
+   "ages": "U7+U9+U11"
   },
   {
    "group": "Ungdom",
    "weekday": 4,
    "start": "16:45",
    "end": "18:00",
-   "hold": "Øvede 1",
-   "ages": "U7+U9+U11"
+   "hold": "Øvede 2",
+   "ages": "U11+U13+U15"
   },
   {
    "group": "Ungdom",
