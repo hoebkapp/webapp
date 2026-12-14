@@ -2254,7 +2254,7 @@ textarea.inp{resize:vertical;line-height:1.45}
   function evRow(e) {
     var color = e.kind === 'training' || e.kind === 'ferie' ? '' : e.kind === 'tour' ? 'var(--tour)' : e.kind === 'akt' ? 'var(--akt)' : e.bg;
     var title = e.kind === 'match' ? e.team + ' ' + e.title : e.kind === 'tour' ? e.tour.organiser : e.title;
-    var sub = e.kind === 'match' ? e.place : e.kind === 'training' ? (e.time + '–' + e.end) : e.kind === 'tour' ? 'Turnering' : e.kind === 'akt' ? 'Fra hoebk.dk' + (e.place ? ' · ' + e.place : '') : e.kind === 'ferie' ? 'Ingen træning' : (e.place || 'Aktivitet i appen');
+    var sub = e.kind === 'match' ? e.place : e.kind === 'training' ? (e.time + '–' + e.end) + (dutyText(e) ? ' · Træner: ' + dutyText(e) : '') : e.kind === 'tour' ? 'Turnering' : e.kind === 'akt' ? 'Fra hoebk.dk' + (e.place ? ' · ' + e.place : '') : e.kind === 'ferie' ? 'Ingen træning' : (e.place || 'Aktivitet i appen');
     var my = e.eid ? mine(e.eid) : '', right = '';
     if (e.kind === 'match' && e.result) right = '<span class="score" style="background:' + oBg(e.outcome) + '">' + esc(e.result) + '</span>';
     else if (e.eid && ME && ME.token && !isParentId(ME.id) && (e.kind === 'training' || myTeamLabels()[e.team])) right = my ? '<span class="why' + (my === 'ja' ? ' sel' : '') + '">' + esc(WORD[my][e.kind === 'training' ? 'training' : 'match']) + '</span>' : '<span class="why" style="background:#FFE3C2">Svar</span>';
@@ -3671,10 +3671,10 @@ textarea.inp{resize:vertical;line-height:1.45}
   var DUTY = { fixed: null, days: {}, admin: false, t: 0, loading: false, off: false };
   var DV = { tab: 'uger', grp: '', week: 0, edit: null, saving: false, rows: [] };
   function loadDuty(force) {
-    if (DUTY.off || DUTY.loading || !REG.url || !ME || !ME.token) return;
+    if (DUTY.off || DUTY.loading || !REG.url) return;
     if (!force && DUTY.fixed && Date.now() - DUTY.t < 300000) return;
     DUTY.loading = true;
-    api({ action: 'duty', token: ME.token }).then(function (r) {
+    api({ action: 'duty', token: ME && ME.token || '' }).then(function (r) {
       DUTY.loading = false;
       if (!r || !r.ok) { if (!DUTY.fixed) DUTY.off = true; return; }   // gammel server: vis intet
       DUTY.fixed = r.fixed || {}; DUTY.days = r.days || {}; DUTY.admin = !!r.admin; DUTY.t = Date.now(); route(true);
@@ -3690,11 +3690,15 @@ textarea.inp{resize:vertical;line-height:1.45}
     var away = d ? fx.filter(function (f) { return !d.list.some(function (p) { return dutySame(f, p); }); }) : [];
     return { list: list, away: away, changed: !!d, note: d ? d.note : '', fixed: fx };
   }
+  function dutyText(e) {   // kort tekst til listevisningen: "Marcus Bøgebjerg, Julius Tolsøe (vikar)"
+    loadDuty(false);
+    var x = dutyOf(e); if (!x || (!x.list.length && !x.changed)) return '';
+    return x.list.length ? x.list.map(function (p) { return (p.me ? 'dig' : p.n) + (p.sub ? ' (vikar)' : ''); }).join(', ') : 'ingen træner';
+  }
   function dutyMine(e) { var x = dutyOf(e); return !!x && x.list.some(function (p) { return p.me; }); }
   function dutyNames(list) { return list.map(function (p) { return p.me ? '<b>dig</b>' : esc(p.n) + (p.sub ? ' <span class="cls" style="background:#FFF2E2;color:#8A4B00">vikar</span>' : ''); }).join(', '); }
-  // Linjen under en træning: "Træner: …" — kun for indloggede, og kun når planen har noget at sige
+  // Linjen under en træning: "Træner: …" — for alle (også uden login), når planen har noget at sige
   function dutyLine(e, empty) {
-    if (!ME || !ME.token) return '';
     loadDuty(false);
     var x = dutyOf(e); if (!x) return '';
     if (!x.list.length && !x.changed) return empty ? '<div class="xs" style="padding:4px 2px 0;color:#B42318">Ingen træner sat på</div>' : '';
