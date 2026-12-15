@@ -75,6 +75,7 @@ a{color:var(--ink)}
 .top .bellbtn .cnt{position:absolute;top:5px;right:2px;min-width:18px;height:18px;padding:0 4px;border-radius:999px;background:#E5484D;color:#fff;font-size:11px;font-weight:800;line-height:14px;text-align:center;border:2px solid var(--ink);box-sizing:border-box}
 .top .shopbtn{margin-left:auto;height:34px;padding:0 8px;flex:0 0 auto;border-radius:10px;background:#fff;display:flex;align-items:center;justify-content:center;text-decoration:none}
 .top .shopbtn img{display:block;height:22px;width:auto}
+.top .shopbtn[hidden]{display:none}
 .top .shopbtn:focus-visible{outline:2px solid var(--accent)}
 .top .homebtn:not([hidden])~.shopbtn,.top .adminbtn:not([hidden])+.shopbtn,.top .shopbtn+.helpbtn,.top .bellbtn+.helpbtn,.top .helpbtn+.refresh{margin-left:0}
 @media (max-width:420px){.top{gap:2px;padding-left:10px;padding-right:8px}.top .homebtn,.top .adminbtn,.top .helpbtn,.top .bellbtn,.top .refresh{width:36px}.top .shopbtn{height:30px;padding:0 6px}.top .shopbtn img{height:18px}}
@@ -620,6 +621,7 @@ textarea.inp{resize:vertical;line-height:1.45}
   function setHeader(title, sub, back) {
     document.getElementById('title').textContent = title;
     document.getElementById('subtitle').textContent = sub;
+    var sb = document.getElementById('shopBtn'); if (sb) sb.hidden = /^#\/tilmeld(\/|$)/.test(location.hash);    // ingen klubshop-link på Min side og skjoldets sider
     var b = document.getElementById('back');
     b.hidden = !back;
     document.getElementById('top').classList.toggle('has-back', !!back);
@@ -2668,10 +2670,10 @@ textarea.inp{resize:vertical;line-height:1.45}
     var h;
     if (shield) {
       lsSet('hoebk_shield', sub);
-      setHeader(stabs.filter(function (t) { return t[0] === sub; })[0][1], ME.name, false); setTab('');   // skjoldets side: rollens navn som titel
+      setHeader(stabs.filter(function (t) { return t[0] === sub; })[0][1], '', false); setTab('');   // skjoldets side: rollens navn som titel
       h = roleTiles(stabs, sub, badge, 'Administration');
     } else {
-      setHeader('Min side', ME.name, false);
+      setHeader('Min side', '', false);
       h = simpleNote() + viewSwitch() + roleTiles(tabs, sub, badge, 'Min side');
     }
     if (sub === 'snak') return h + minSnak();
@@ -2908,9 +2910,9 @@ textarea.inp{resize:vertical;line-height:1.45}
     }).catch(function (err) { toast(err.message); if (btn) btn.disabled = false; });
   }
   function settingsBlock() {
-    return '<span class="lbl">Indstillinger</span>' + pushCard() + deviceCard() +
-      '<div class="card row" style="min-height:56px"><span class="col"><b style="font-size:14px">Log ud</b><span class="xs ellip">' + esc(ME.email || '') + '</span></span>' +
-      '<button class="rb" data-act="logout" style="min-height:38px">Log ud</button></div>';
+    return '<span class="lbl">Indstillinger</span>' +
+      '<div class="card row" style="min-height:56px"><span class="col"><span class="xs">Logget ind som</span><b style="font-size:15px">' + esc(ME.name || '') + '</b><span class="xs ellip">' + esc(ME.email || '') + '</span></span>' +
+      '<button class="rb" data-act="logout" style="min-height:38px">Log ud</button></div>' + pushCard() + deviceCard();
   }
   function roomsFor(pred) { return sortedRooms().filter(function (r) { return !r.extra && pred(r); }); }
   // ---- Min side · Spiller ----
@@ -2918,7 +2920,6 @@ textarea.inp{resize:vertical;line-height:1.45}
     var h = P ? playerBody(P.id) : '<div class="card me"><span class="av" style="' + avStyle(P) + '">' + esc(ini(ME.name)) + '</span>' +
       '<span class="col" style="flex:1 1 auto"><b>' + esc(ME.name) + '</b><span class="xs">Ingen holdkampe på badmintonplayer.dk endnu</span></span></div>';
     h += '<span class="lbl" style="margin-top:14px">Dine indstillinger</span>';
-    h += shopRow();
     h += groupsBlock();
     h += followBlock(myTeams);
     if (!(ME.kids && ME.kids.length)) {
@@ -2934,7 +2935,7 @@ textarea.inp{resize:vertical;line-height:1.45}
   }
   // ---- Min side · Forælder ----
   function minForaelder(parent) {
-    var today = iso(new Date()), h = shopRow();
+    var today = iso(new Date()), h = '';
     if (parent) h += '<span class="lbl">Dit navn</span><div class="card search"><input id="pnameEdit" type="text" maxlength="60" autocomplete="name" value="' + esc(UI.pnameEdit != null ? UI.pnameEdit : ME.name) + '" aria-label="Dit navn">' +
       '<button class="rb" data-act="pnamesave" style="min-height:36px">Gem</button></div><p class="note" style="margin-top:-4px">Navnet står ved dine beskeder i chatten.</p>';
     h += '<div style="display:flex;justify-content:space-between;align-items:baseline"><span class="lbl">Mine børn</span><button class="pl xs" data-go="#/boern">Ret ›</button></div>';
