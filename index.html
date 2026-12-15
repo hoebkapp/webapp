@@ -50,6 +50,15 @@ a{color:var(--ink)}
 .ftile .fi{width:34px;height:34px;border-radius:10px;display:flex;align-items:center;justify-content:center;background:var(--rt);color:var(--rc)}
 .ftile .hint{font-size:10.5px;font-weight:500;line-height:12px;color:var(--muted)}
 .ftile .ao{position:absolute;top:7px;left:7px;color:var(--ink)}
+.ttiles{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+.ttile{position:relative;min-height:92px;border:1px solid var(--line);border-radius:14px;background:var(--card);color:var(--ink);padding:9px 9px 8px;display:flex;flex-direction:column;align-items:flex-start;gap:2px;text-align:left;font:inherit;cursor:pointer;min-width:0}
+.ttile b{font-family:Archivo,sans-serif;font-size:14px;line-height:17px;max-width:100%;overflow-wrap:anywhere;hyphens:auto}
+.ttile.hasmore b{padding-right:24px}
+.ttile .xs{font-size:11px;line-height:13px;max-width:100%;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.ttile .tst{margin-top:auto;font-size:11px;font-weight:700;line-height:14px;border-radius:999px;padding:2px 7px}
+.ttile .more{position:absolute;top:6px;right:6px;background:#F2B544;color:var(--ink);border-radius:9px;padding:0 6px;font-size:10.5px;font-weight:800;line-height:16px}
+.tsum{display:flex;flex-wrap:wrap;gap:6px}
+.tsum span{font-size:12px;font-weight:700;border-radius:999px;padding:4px 10px}
 .fhead{display:flex;align-items:baseline;justify-content:space-between;gap:8px;margin:4px 2px 0}
 .fhead b{font-family:Archivo,sans-serif;font-size:15px}
 .fhead span{font-size:12px;color:var(--muted)}
@@ -2960,12 +2969,31 @@ textarea.inp{resize:vertical;line-height:1.45}
   // ---- Min side · Holdleder ----
   function minHoldleder() {
     if (!isLeader()) return '<p class="empty">Kun for holdledere.</p>';
-    var h = '<button class="card row" style="min-height:56px;border-left:5px solid var(--accent)" data-go="#/holdliste"><span class="col"><b style="font-size:15px">Holdlister</b><span class="xs">Sæt spillere på dine hold og træningsgrupper — styrer chat og nyheder</span></span><span class="h" style="font-size:20px">›</span></button>', n = missingSelections();
-    if (n) h += '<div class="card row alert" style="cursor:default"><span class="col"><b style="font-size:14px">' + n + ' kamp' + (n === 1 ? '' : 'e') + ' mangler udtagelse</b><span class="xs">Tryk på kampen for at udtage spillere</span></span></div>';
+    // Overblik: ét kort pr. hold (administrator: alle hold, holdleder: egne hold) — næste kamp og om holdet er udtaget
+    var ST = { none: ['Ikke udtaget', '#FDECEC', '#9B1C1C'], udkast: ['Udkast', '#FFF4DE', '#8A4B00'], klar: ['Klar', '#E3ECF7', '#1F4E86'],
+      indtastet: ['Indtastet', '#DFF1E5', '#1E6B3A'], ingen: ['Ingen kamp', '#EDEFE8', '#4A5866'] };
+    var cnt = { none: 0, udkast: 0, klar: 0, indtastet: 0, ingen: 0 }, today = iso(new Date());
+    var tiles = leaderTeams().map(function (ti) {
+      var t = D.teams[ti], mi = nextMatchIdx(t), m = mi >= 0 ? t.matches[mi] : null, lu = m ? lineupFor(m) : null;
+      var st = !m ? 'ingen' : lu ? (ST[lu.status] ? lu.status : 'udkast') : 'none';
+      cnt[st]++;
+      // øvrige kommende kampe uden udtagelse
+      var more = t.matches.filter(function (x, j) { return j !== mi && !x.played && x.date >= today && !lineupFor(x); }).length;
+      var c = ST[st];
+      return '<button class="ttile' + (more ? ' hasmore' : '') + '" data-go="' + (m ? (lu ? '#/opstilling/' : '#/udtag/') + ti + '/' + mi : '#/hold/' + ti) + '" aria-label="' + esc(t.label + ': ' + c[0] + (m ? ', næste kamp ' + dTxt(m.date) : '')) + '">' +
+        '<b>' + esc(t.label) + '</b>' + (m ? '<span class="xs">' + esc(dTxt(m.date)) + (m.time ? ' · ' + esc(m.time) : '') + '</span><span class="xs">' + vs(m) + esc(m.opponent) + '</span>' : '<span class="xs">Ingen kommende kampe</span>') +
+        '<span class="tst" style="background:' + c[1] + ';color:' + c[2] + '">' + c[0] + '</span>' +
+        (more ? '<span class="more" title="Flere kommende kampe uden udtagelse">+' + more + '</span>' : '') + '</button>';
+    });
+    var h = '<div class="fhead"><b style="color:#1E6B3A">' + (ME.role.admin ? 'Alle hold' : 'Mine hold') + '</b><button class="pl xs" data-go="#/holdliste">Holdlister ›</button></div>';
+    if (ME.role.admin && tiles.length) h += '<div class="tsum">' + [['none', 'mangler udtagelse'], ['udkast', 'udkast'], ['klar', 'klar'], ['indtastet', 'indtastet']].filter(function (x) { return cnt[x[0]]; }).map(function (x) {
+      return '<span style="background:' + ST[x[0]][1] + ';color:' + ST[x[0]][2] + '">' + cnt[x[0]] + ' ' + x[1] + '</span>'; }).join('') +
+      '<span style="background:#EDEFE8;color:#4A5866">' + tiles.length + ' hold</span></div>';
+    h += tiles.length ? '<div class="ttiles">' + tiles.join('') + '</div><p class="note">Status gælder holdets næste kamp. +tal = flere kommende kampe uden udtagelse. Tryk på et hold for at udtage eller se opstillingen.</p>' : '<p class="empty">Du er ikke holdleder for nogen hold.</p>';
     var order = leaderTeams().filter(function (ti) { return nextMatchIdx(D.teams[ti]) >= 0; }).sort(function (a, b) {
       var ma = D.teams[a].matches[nextMatchIdx(D.teams[a])], mb = D.teams[b].matches[nextMatchIdx(D.teams[b])];
       return (ma.date + (ma.time || '')).localeCompare(mb.date + (mb.time || '')); });
-    h += '<span class="lbl">' + (ME.role.admin ? 'Alle hold' : 'Mine hold') + ' · næste kamp</span>';
+    h += '<span class="lbl">Næste kamp · svar fra spillerne</span>';
     h += order.length ? order.map(function (ti) {
       var t = D.teams[ti], mi = nextMatchIdx(t), m = t.matches[mi], lu = lineupFor(m), w = who(matchEid(m));
       var ans = w.ja.length + w.maaske.length + w.nej.length;
