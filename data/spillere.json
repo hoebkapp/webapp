@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T05:23:59+00:00",
+ "updated": "2026-12-15T20:24:38+00:00",
  "season": "2026",
  "clubRanking": [
   {
@@ -24977,6 +24977,31 @@
   {
    "id": "5726",
    "name": "Klaus Strandhøj",
+   "teams": [],
+   "adult": false,
+   "games": [],
+   "played": 0,
+   "won": 0,
+   "lost": 0,
+   "winPct": 0,
+   "pointsFor": 0,
+   "pointsAgainst": 0,
+   "avgPoints": 0,
+   "avgDiff": 0,
+   "setsWon": 0,
+   "setsLost": 0,
+   "byDiscipline": {},
+   "clubMember": true,
+   "gender": "M",
+   "profile": {
+    "level": "",
+    "rankings": [],
+    "license": "Ingen"
+   }
+  },
+  {
+   "id": "369202",
+   "name": "Kristian Landerslev",
    "teams": [],
    "adult": false,
    "games": [],
