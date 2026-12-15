@@ -3274,7 +3274,7 @@ textarea.inp{resize:vertical;line-height:1.45}
       var now = nowLocal(), up = (PLAN.list || []).filter(function (a) { return a.end >= now; }), miss = 0;
       up.forEach(function (a) { a.tasks.forEach(function (t) { var st = taskState(t); if (st === 'none' || st === 'part') miss++; }); });
       var ar = (SNAK.rooms || []).filter(function (r) { return r.id === 'x:admin'; })[0], au = ar ? unread(ar) : 0;
-      loadFbAll(false);
+      loadFbAll(false); loadCourts(false);
       var fo = fbOpen();
       var I = ROLE_ICONS;
       h += '<div class="fhead"><b style="color:#0E2236">Admin</b><span>' + (PLAN.list ? up.length + ' kommende aktivitet' + (up.length === 1 ? '' : 'er') + (miss ? ' · ' + miss + ' opgave' + (miss === 1 ? '' : 'r') + ' mangler folk' : '') : '') + '</span></div>' +
@@ -3285,7 +3285,8 @@ textarea.inp{resize:vertical;line-height:1.45}
           { go: '#/feedback', label: 'Feedback', icon: I.warn, badge: fo }, { go: '#/holdliste', label: 'Holdlister', icon: I.group },
           { go: '#/turneringskampe', label: 'Turnerings&shy;kampe', icon: I.cup }, { go: '#/brugere', label: 'Brugere', icon: I.user },
           { go: '#/daekning', label: 'Dækning pr. hold', icon: I.bars }, { href: 'guide.html', label: 'Oversigt over appen', icon: I.book },
-          { go: '#/ledere', label: 'Admins og holdledere', icon: ROLE_UI.admin[2] }
+          { go: '#/ledere', label: 'Admins og holdledere', icon: ROLE_UI.admin[2] },
+          { go: '#/baneleje', label: 'Baneleje', icon: I.cal, hint: BL.data && !BL.data.hidden ? (BL.data.public ? 'frigivet' : 'til godkendelse') : '', badge: BL.data && BL.data.req ? BL.data.req.length : 0 }
         ]);
     }
     h += '<p class="note">' + (ME.role.super ? 'Du er hovedadministrator.' : ME.role.owner ? 'Du er fast administrator.' : 'Du er administrator.') + ' Trænere og Trænerplan ligger under Træner, udtagelse under Holdleder.</p>';
@@ -3943,6 +3944,222 @@ textarea.inp{resize:vertical;line-height:1.45}
       }).catch(function (err) { DV.saving = false; route(true); toast(err.message); });
     }
   }
+  // ---- Baneleje (#/baneleje): ugeskema over banerne, ledige tider og "Book i Conventus" ----
+  // Serveren (script 2026-12-15.2: courts/courtSave/courtPublish/courtAsk) gemmer planen. Skjult for alle andre end administratorer,
+  // indtil en administrator trykker "Frigiv til medlemmer". Indtil planen er gemt første gang, vises et udkast fra billederne på hoebk.dk (2025).
+  var BL = { data: null, t: 0, loading: false, off: false, wd: 0, sel: [], note: '', edit: false, plan: null, cell: null, rent: '', nf: '', nt: '', saving: false };
+  var BL_DAYS = ['', 'Man', 'Tir', 'Ons', 'Tor', 'Fre', 'Lør', 'Søn'];
+  var BL_CODE = { '.': '', T: 'Træning', O: 'Optaget', L: 'Lejet' };
+  var BL_SEED = {   // skrevet af fra hoebk.dk/images/tilmeld/Baneleje_2025_hverdage2.jpg og Baneleje_2025_weekend.jpg (15/12-2026)
+    1: [['08:00', '09:00', '.......'], ['09:00', '11:30', 'OOOOOOO'], ['11:30', '12:00', '.......'], ['12:00', '13:00', '.......'], ['13:00', '14:00', '.......'], ['14:00', '15:00', '.......'], ['15:00', '21:15', 'TTTTTTT'], ['21:15', '22:15', '..L....'], ['22:15', '23:15', '.......']],
+    2: [['08:00', '09:00', '.....L.'], ['09:00', '11:00', 'OOOOOOO'], ['11:00', '12:00', 'OOOOOOO'], ['12:00', '13:00', '.......'], ['13:00', '14:00', '.......'], ['14:00', '15:00', '.......'], ['15:00', '21:30', 'TTTTTTT'], ['21:30', '22:30', '.......'], ['22:30', '23:30', '.......']],
+    3: [['08:00', '09:00', '.......'], ['09:00', '11:00', 'OOOOOOO'], ['11:00', '12:00', 'OOOOOOO'], ['12:00', '13:00', 'OOOOOOO'], ['13:00', '14:00', '.......'], ['14:00', '15:00', '.......'], ['15:00', '21:30', 'TTTTTTT'], ['21:30', '22:30', '.......'], ['22:30', '23:30', '.......']],
+    4: [['08:00', '09:00', '.......'], ['09:00', '11:00', 'OOOOOOO'], ['11:00', '12:00', 'OOOOOOO'], ['12:00', '13:00', 'OOOOOOO'], ['13:00', '14:00', '.......'], ['14:00', '15:00', '.......'], ['15:00', '21:30', 'TTTTTTT'], ['21:30', '22:30', '.......'], ['22:30', '23:30', '.......']],
+    5: [['08:00', '08:30', '.......'], ['08:30', '11:00', 'OOOOOOO'], ['11:00', '11:30', 'OOOOOOO'], ['11:30', '13:00', '.......'], ['13:00', '14:00', '.......'], ['14:00', '15:00', '.......'], ['15:00', '18:00', 'TTTTTTT'], ['18:00', '19:00', '.......'], ['19:00', '20:00', '.......'], ['20:00', '21:00', '.......'], ['21:00', '22:00', '.......'], ['22:00', '23:00', '.......']],
+    6: [['18:00', '19:00', '.......'], ['19:00', '20:00', '.......'], ['20:00', '21:00', '.......'], ['21:00', '22:00', '.......']],
+    7: [['18:00', '19:00', '.......'], ['19:00', '20:00', 'TTTTTTT'], ['20:00', '21:00', 'TTTTTTT'], ['21:00', '22:00', '.......']]
+  };
+  function blSeed() {
+    var days = {};
+    Object.keys(BL_SEED).forEach(function (wd) { days[wd] = BL_SEED[wd].map(function (s) { return { f: s[0], t: s[1], c: s[2].split('').map(function (x) { return BL_CODE[x]; }) }; }); });
+    return { courts: 7, conv: '331441', price: 'Halv sæson (6 mdr.) 2.600 kr. · hel sæson (12 mdr.) 3.900 kr. — samme bane og tid hver uge.',
+      info: 'Banerne kan lejes uden for klubbens træningstider. Medbring selv ketsjere, indendørssko og bolde.', days: days, seed: true };
+  }
+  function loadCourts(force) {
+    if (BL.off || BL.loading || !REG.url) return;
+    if (!force && BL.data && Date.now() - BL.t < 300000) return;
+    BL.loading = true;
+    api({ action: 'courts', token: ME && ME.token || '' }).then(function (r) {
+      BL.loading = false;
+      if (!r || !r.ok) { if (!BL.data) BL.off = true; route(true); return; }   // gammel server: ingen baneleje
+      BL.data = r; BL.t = Date.now(); route(true);
+    }).catch(function () { BL.loading = false; });
+  }
+  function blVisible() { loadCourts(false); return !!BL.data && !BL.data.hidden; }
+  function blPlan() { return BL.edit && BL.plan ? BL.plan : (BL.data && BL.data.plan) || (BL.data && BL.data.admin ? blSeed() : null); }
+  function blUrl(p) { return 'https://www.conventus.dk/dataudv/www/new_tilmelding.php?foreningsid=' + encodeURIComponent((BL.data && BL.data.forening) || CONV_FORENING) + (p && p.conv ? '&gruppe=' + encodeURIComponent(p.conv) : ''); }
+  function blToday() { return new Date().getDay() || 7; }
+  function blCard() {   // kortet i kalenderen
+    if (!blVisible()) return '';
+    return '<button class="card row" style="min-height:52px;border-left:5px solid #2E8B57;margin-top:8px" data-go="#/baneleje"><span class="col"><b style="font-size:14px">Lej en bane</b>' +
+      '<span class="xs">Se ledige tider på de ' + ((blPlan() || {}).courts || 7) + ' baner' + (BL.data.public ? '' : ' · <b style="color:#B42318">ikke frigivet — kun administratorer ser den</b>') + '</span></span><span class="h" style="font-size:20px">›</span></button>';
+  }
+  function viewBaneleje() {
+    setTab('kalender'); setHeader('Baneleje', 'Ledige tider i hallen', true);
+    loadCourts(false);
+    if (BL.off) return '<p class="empty">Baneleje er ikke åbnet endnu.</p>';
+    if (!BL.data) return '<p class="empty">Henter baneskemaet …</p>';
+    if (BL.data.hidden) return '<p class="empty">Baneleje er ikke åbnet endnu.</p>';
+    var admin = !!BL.data.admin, p = blPlan(), h = '';
+    if (admin) {
+      h += '<div class="card" style="padding:12px 14px;display:flex;flex-direction:column;gap:8px;border-left:5px solid ' + (BL.data.public ? '#2E8B57' : '#B42318') + '">' +
+        '<b style="font-size:14px">' + (BL.data.public ? 'Frigivet — alle kan se baneleje' : 'Til godkendelse — kun administratorer kan se siden') + '</b>' +
+        (!BL.data.plan ? '<span class="xs">Skemaet er et <b>udkast</b> skrevet af fra billederne på hoebk.dk (2025). Tjek det, ret det under <i>Ret skema</i> og gem, før det frigives.</span>' : '<span class="xs">Sidst gemt ' + esc(String(BL.data.at || '').replace(/T(\d\d:\d\d).*?·/, ' kl. $1 ·')) + '</span>') +
+        '<div class="reg">' + (BL.edit ? '' : '<button class="rb" data-tx="bledit">Ret skema</button>') +
+        (BL.data.public ? '<button class="rb" data-tx="blpub:0">Skjul igen</button>' : '<button class="rb ja" aria-pressed="true" data-tx="blpub:1"' + (BL.data.plan ? '' : ' disabled') + '>Frigiv til medlemmer</button>') + '</div></div>';
+    }
+    if (!p) return h + '<p class="empty">Baneskemaet er ikke lagt ind endnu.</p>';
+    if (BL.edit) return h + blEditor(p);
+    if (p.price || p.info) h += '<div class="card" style="padding:12px 14px">' + (p.price ? '<b style="font-size:14px">' + esc(p.price) + '</b>' : '') + (p.info ? '<p class="s" style="margin:4px 0 0">' + esc(p.info) + '</p>' : '') + '</div>';
+    var wd = BL.wd || blToday();
+    h += blDayChips(p, wd) + blGrid(p, wd, false);
+    if (BL.sel.length) {
+      var s = (p.days[wd] || [])[BL.sel[0].i], txt = 'Bane ' + BL.sel.map(function (x) { return x.c; }).join(', ') + ' · ' + DAY_FULL[wd % 7] + ' ' + s.f + '–' + s.t;
+      h += '<div class="card" style="padding:12px 14px;display:flex;flex-direction:column;gap:8px;border-left:5px solid #2E8B57"><b style="font-size:14px">' + esc(txt) + '</b>' +
+        '<span class="xs">Lejen gælder samme tid hver uge i en halv eller hel sæson. Tilmeld dig baneleje i Conventus og skriv bane og tid i bemærkningen.</span>' +
+        (ME && ME.token ? '<input id="blNote" class="inp" maxlength="200" placeholder="Bemærkning til klubben (valgfri)" value="' + esc(BL.note) + '">' +
+          '<button class="rb ja" aria-pressed="true" data-tx="blask"' + (BL.saving ? ' disabled' : '') + '>' + (BL.saving ? 'Sender …' : 'Book i Conventus ↗') + '</button>' +
+          '<span class="xs">Klubben får besked om, hvilken bane og tid du ønsker, og Conventus åbner.</span>'
+          : '<a class="rb ja" aria-pressed="true" href="' + esc(blUrl(p)) + '" target="_blank" rel="noopener" style="text-align:center">Book i Conventus ↗</a>') +
+        '<button class="pl s" data-tx="blclr" style="align-self:flex-start">Fravælg</button></div>';
+    } else h += '<p class="note">Tryk på en <b style="color:#1E5B1A">ledig</b> bane for at booke den.</p>';
+    var mine = BL.data.mine || [];
+    if (mine.length) h += '<span class="lbl">Dine forespørgsler</span>' + mine.map(function (r) {
+      return '<div class="card" style="padding:10px 12px;display:flex;justify-content:space-between;gap:8px;align-items:center"><span class="s">Bane ' + esc(r.c.join(', ')) + ' · ' + esc(DAY_FULL[r.wd % 7] + ' ' + r.f + '–' + r.t) + '</span><button class="pl xs" data-tx="bldel:' + esc(r.id) + '">Fjern</button></div>'; }).join('');
+    if (admin) h += blRequests();
+    return h;
+  }
+  function blDayChips(p, wd) {
+    return '<div style="display:flex;flex-wrap:wrap;gap:6px">' + [1, 2, 3, 4, 5, 6, 7].map(function (d) {
+      var n = (p.days[d] || []).reduce(function (a, s) { return a + s.c.filter(function (x) { return !x; }).length; }, 0);
+      return '<button class="chip" data-tx="blwd:' + d + '" aria-pressed="' + (wd === d) + '"' + (!(p.days[d] || []).length ? ' disabled' : '') + '>' + BL_DAYS[d] + (n && !BL.edit ? ' <span class="xs">' + n + '</span>' : '') + '</button>'; }).join('') + '</div>';
+  }
+  function blGrid(p, wd, edit) {
+    var slots = p.days[wd] || [];
+    if (!slots.length) return '<p class="empty">Ingen tider den dag.</p>';
+    var admin = BL.data && BL.data.admin, cols = [];
+    for (var c = 1; c <= p.courts; c++) cols.push(c);
+    var h = '<div class="card" style="padding:6px;overflow-x:auto"><table style="width:100%;border-collapse:separate;border-spacing:2px;font-size:11px;table-layout:fixed">' +
+      '<thead><tr><th style="width:62px;text-align:left;font-size:11px">Tid</th>' + cols.map(function (c) { return '<th style="font-size:11px">' + (p.courts > 8 ? c : 'Bane ' + c).replace('Bane ', 'B') + '</th>'; }).join('') + (edit ? '<th style="width:26px"></th>' : '') + '</tr></thead><tbody>';
+    slots.forEach(function (s, i) {
+      h += '<tr><td style="white-space:nowrap;font-weight:600">' + esc(s.f) + '<br><span class="xs">' + esc(s.t) + '</span></td>' + cols.map(function (c) {
+        var v = s.c[c - 1] || '', on = edit ? BL.cell && BL.cell.i === i && BL.cell.c.indexOf(c) >= 0 : BL.sel.some(function (x) { return x.i === i && x.c === c; });
+        var bg = !v ? '#DCEFD9' : /^Lejet/.test(v) ? '#E3ECF8' : /^Træning/.test(v) ? '#FCEBD7' : '#F6DADA', fg = !v ? '#1E5B1A' : /^Lejet/.test(v) ? '#1F4E86' : /^Træning/.test(v) ? '#8A4B0F' : '#8A1F1F';
+        var lbl = !v ? 'Ledig' : admin ? v.replace(/^Lejet:\s*/, '') : 'Booket';
+        var act = edit ? 'blcell:' + i + ':' + c : !v ? 'blsel:' + i + ':' + c : '';
+        return '<td style="padding:0"><button ' + (act ? 'data-tx="' + act + '"' : 'disabled') + ' title="' + esc('Bane ' + c + ' ' + s.f + '–' + s.t + ': ' + (v || 'ledig')) + '" style="width:100%;min-height:34px;border:' + (on ? '2px solid var(--ink)' : '1px solid transparent') +
+          ';border-radius:6px;background:' + bg + ';color:' + fg + ';font-size:10px;line-height:1.15;padding:2px 1px;overflow:hidden;text-overflow:ellipsis;cursor:' + (act ? 'pointer' : 'default') + '">' + esc(lbl.length > 9 ? lbl.slice(0, 8) + '…' : lbl) + '</button></td>';
+      }).join('') + (edit ? '<td><button class="pl xs" data-tx="blrm:' + i + '" aria-label="Slet tiden ' + esc(s.f + '–' + s.t) + '" title="Slet tiden">✕</button></td>' : '') + '</tr>';
+    });
+    return h + '</tbody></table></div><div class="xs" style="display:flex;flex-wrap:wrap;gap:10px;padding:2px 4px"><span><b style="color:#1E5B1A">■</b> Ledig</span><span><b style="color:#B42318">■</b> Booket' + (admin ? ' / optaget' : '') + '</span>' + (admin ? '<span><b style="color:#8A4B0F">■</b> Træning</span><span><b style="color:#1F4E86">■</b> Lejet</span>' : '') + '</div>';
+  }
+  function blEditor(p) {
+    var wd = BL.wd || blToday(), h = '<p class="note">Tryk på en eller flere baner i samme tid, og vælg hvad de bruges til. Navnet på lejeren ses kun af administratorer — medlemmer ser <i>Booket</i>.</p>';
+    h += blDayChips(p, wd) + blGrid(p, wd, true);
+    if (BL.cell) {
+      var s = p.days[wd][BL.cell.i];
+      h += '<div class="card" style="padding:12px;display:flex;flex-direction:column;gap:8px"><b style="font-size:14px">Bane ' + esc(BL.cell.c.join(', ')) + ' · ' + esc(BL_DAYS[wd] + ' ' + s.f + '–' + s.t) + '</b>' +
+        '<div style="display:flex;flex-wrap:wrap;gap:6px"><button class="chip" data-tx="blset:">Ledig</button><button class="chip" data-tx="blset:Træning">Træning</button><button class="chip" data-tx="blset:Optaget">Optaget (skole m.m.)</button></div>' +
+        '<div class="card search"><input id="blRent" type="text" maxlength="50" placeholder="Lejers navn, fx Jens Hansen" value="' + esc(BL.rent) + '" style="min-width:0"><button class="rb" data-tx="blrent" style="min-height:36px">Lejet</button></div>' +
+        '<button class="pl s" data-tx="blcellx" style="align-self:flex-start">Luk</button></div>';
+    }
+    h += '<span class="lbl">Ny tid ' + esc(BL_DAYS[wd].toLowerCase()) + '</span><div class="card" style="padding:10px 12px;display:flex;gap:8px;align-items:center;flex-wrap:wrap">' +
+      '<input id="blNf" class="inp" type="time" step="900" value="' + esc(BL.nf) + '" aria-label="Fra" style="width:110px"> – <input id="blNt" class="inp" type="time" step="900" value="' + esc(BL.nt) + '" aria-label="Til" style="width:110px">' +
+      '<button class="rb" data-tx="bladd">Tilføj</button></div>';
+    h += '<span class="lbl">Indstillinger</span><div class="card" style="padding:12px;display:flex;flex-direction:column;gap:8px">' +
+      '<label class="xs">Antal baner<input id="blCourts" class="inp" type="number" min="1" max="16" value="' + p.courts + '"></label>' +
+      '<label class="xs">Conventus-gruppe til baneleje (id) — knappen <i>Book i Conventus</i> åbner tilmeldingen til den. Gruppen skal have online-tilmelding slået til i Conventus.<input id="blConv" class="inp" inputmode="numeric" maxlength="12" value="' + esc(p.conv) + '"></label>' +
+      '<label class="xs">Pris<input id="blPrice" class="inp" maxlength="200" value="' + esc(p.price) + '"></label>' +
+      '<label class="xs">Tekst til medlemmer<textarea id="blInfo" class="inp" rows="3" maxlength="600">' + esc(p.info) + '</textarea></label></div>';
+    h += '<div class="reg"><button class="rb ja" aria-pressed="true" data-tx="blsave"' + (BL.saving ? ' disabled' : '') + '>' + (BL.saving ? 'Gemmer …' : 'Gem skemaet') + '</button><button class="pl s" data-tx="blcancel">Annullér</button></div>';
+    if (p.conv === '331441') h += '<p class="note">Gruppe 331441 er "Bane Single" i Conventus (3.100 kr.). Den har ikke online-tilmelding slået til i dag, og prisen passer ikke med hoebk.dk (2.600/3.900 kr.) — ret det i Conventus, før baneleje frigives.</p>';
+    return h;
+  }
+  function blRequests() {
+    var req = BL.data.req || [];
+    var h = '<span class="lbl">Forespørgsler (' + req.length + ')</span>';
+    if (!req.length) return h + '<p class="empty">Ingen forespørgsler endnu. Når et medlem trykker <i>Book i Conventus</i>, kommer det her og i administratorernes indbakke.</p>';
+    return h + req.map(function (r) {
+      return '<div class="card" style="padding:10px 12px;display:flex;flex-direction:column;gap:2px"><div style="display:flex;justify-content:space-between;gap:8px"><b style="font-size:14px">' + esc(r.n || r.e) + '</b><button class="pl xs" data-tx="bldel:' + esc(r.id) + '">Færdig</button></div>' +
+        '<span class="s">Bane ' + esc(r.c.join(', ')) + ' · ' + esc(DAY_FULL[r.wd % 7] + ' ' + r.f + '–' + r.t) + '</span>' + (r.note ? '<span class="xs"><i>' + esc(r.note) + '</i></span>' : '') +
+        '<span class="xs">' + esc(r.e) + ' · ' + esc(dTxt(String(r.at).slice(0, 10))) + '</span></div>'; }).join('') +
+      '<p class="note">Når lejen er betalt i Conventus: Ret skema → marker banen som <i>Lejet</i> med navnet, og tryk <i>Færdig</i>.</p>';
+  }
+  function blReadForm() {
+    var P = BL.plan; if (!P) return;
+    var g = function (id) { var x = document.getElementById(id); return x ? x.value : null; };
+    if (g('blCourts') !== null) {
+      var n = Math.max(1, Math.min(16, parseInt(g('blCourts'), 10) || P.courts));
+      if (n !== P.courts) { Object.keys(P.days).forEach(function (d) { P.days[d].forEach(function (s) { while (s.c.length < n) s.c.push(''); s.c.length = n; }); }); P.courts = n; BL.cell = null; }
+      P.conv = String(g('blConv') || '').replace(/\D/g, ''); P.price = g('blPrice') || ''; P.info = g('blInfo') || '';
+    }
+    if (g('blRent') !== null) BL.rent = g('blRent');
+    if (g('blNf') !== null) { BL.nf = g('blNf'); BL.nt = g('blNt'); }
+  }
+  function blClick(k, a) {
+    var parts = a.split(':');
+    if (k === 'blwd') { BL.wd = +a; BL.sel = []; BL.cell = null; blReadForm(); route(true); return; }
+    if (k === 'blclr') { BL.sel = []; route(true); return; }
+    if (k === 'blsel') {
+      var i = +parts[0], c = +parts[1];
+      if (BL.sel.length && BL.sel[0].i !== i) BL.sel = [];
+      var j = -1; BL.sel.forEach(function (x, n) { if (x.c === c) j = n; });
+      if (j >= 0) BL.sel.splice(j, 1); else if (BL.sel.length < 4) BL.sel.push({ i: i, c: c });
+      route(true); return;
+    }
+    if (k === 'blask') {
+      var p = blPlan(), wd = BL.wd || blToday(), s = p.days[wd][BL.sel[0].i], ne = document.getElementById('blNote');
+      if (ne) BL.note = ne.value;
+      var win = window.open('about:blank', '_blank');   // åbnes med det samme, så iOS ikke blokerer vinduet
+      BL.saving = true; route(true);
+      api({ action: 'courtAsk', token: ME.token, wd: wd, f: s.f, t: s.t, c: BL.sel.map(function (x) { return x.c; }), note: BL.note }).then(function (r) {
+        BL.saving = false;
+        if (!r || !r.ok) throw new Error(r && r.error === 'Ukendt handling' ? 'Klubbens server skal opdateres først' : (r && (r.message || r.error)) || 'Kunne ikke sende');
+        if (win) win.location.href = blUrl(p); else location.href = blUrl(p);
+        toast('Klubben har fået besked · gennemfør tilmeldingen i Conventus'); BL.sel = []; BL.note = ''; loadCourts(true);
+      }).catch(function (err) { BL.saving = false; if (win) win.close(); route(true); toast(err.message); });
+      return;
+    }
+    if (k === 'bldel') {
+      api({ action: 'courtAsk', token: ME.token, del: a }).then(function (r) { if (!r || !r.ok) throw new Error((r && r.error) || 'Fejl'); loadCourts(true); }).catch(function (err) { toast(err.message); });
+      return;
+    }
+    if (k === 'blpub') {
+      if (a === '1' && !confirm('Frigiv baneleje, så alle (også uden login) kan se de ledige tider og booke?')) return;
+      api({ action: 'courtPublish', token: ME.token, on: a === '1' }).then(function (r) {
+        if (!r || !r.ok) throw new Error(r && r.error === 'Ukendt handling' ? 'Klubbens server skal opdateres først' : (r && r.error) || 'Fejl');
+        toast(a === '1' ? 'Baneleje er frigivet' : 'Baneleje er skjult igen'); loadCourts(true);
+      }).catch(function (err) { toast(err.message); });
+      return;
+    }
+    if (k === 'bledit') { BL.plan = JSON.parse(JSON.stringify(blPlan())); delete BL.plan.seed; BL.edit = true; BL.cell = null; BL.sel = []; route(true); return; }
+    if (k === 'blcancel') { if (!confirm('Kassér dine ændringer?')) return; BL.edit = false; BL.plan = null; BL.cell = null; route(true); return; }
+    blReadForm();
+    var P = BL.plan, W = BL.wd || blToday(); if (!P) return;
+    if (k === 'blcell') {
+      var ci = +parts[0], cc = +parts[1];
+      if (!BL.cell || BL.cell.i !== ci) BL.cell = { i: ci, c: [cc] };
+      else { var q = BL.cell.c.indexOf(cc); if (q >= 0) BL.cell.c.splice(q, 1); else BL.cell.c.push(cc); if (!BL.cell.c.length) BL.cell = null; }
+      if (BL.cell) { var cur = P.days[W][ci].c[BL.cell.c[0] - 1] || ''; BL.rent = /^Lejet:/.test(cur) ? cur.replace(/^Lejet:\s*/, '') : ''; }
+      route(true); return;
+    }
+    if (k === 'blcellx') { BL.cell = null; route(true); return; }
+    if (k === 'blset' || k === 'blrent') {
+      if (!BL.cell) return;
+      var val = k === 'blrent' ? 'Lejet' + (BL.rent.trim() ? ': ' + BL.rent.trim() : '') : a;
+      BL.cell.c.forEach(function (c) { P.days[W][BL.cell.i].c[c - 1] = val; });
+      BL.cell = null; route(true); return;
+    }
+    if (k === 'blrm') {
+      var sl = P.days[W][+a]; if (!sl || !confirm('Slet tiden ' + sl.f + '–' + sl.t + ' ' + BL_DAYS[W].toLowerCase() + '?')) return;
+      P.days[W].splice(+a, 1); BL.cell = null; route(true); return;
+    }
+    if (k === 'bladd') {
+      if (!/^\d\d:\d\d$/.test(BL.nf) || !/^\d\d:\d\d$/.test(BL.nt) || BL.nf >= BL.nt) { toast('Skriv fra og til, fx 21:30 og 22:30'); return; }
+      var L = P.days[W] = P.days[W] || [];
+      if (L.some(function (s) { return BL.nf < s.t && BL.nt > s.f; })) { toast('Tiden overlapper en anden tid den dag'); return; }
+      var row = []; for (var x = 0; x < P.courts; x++) row.push('');
+      L.push({ f: BL.nf, t: BL.nt, c: row }); L.sort(function (a2, b2) { return a2.f.localeCompare(b2.f); }); BL.nf = BL.nt = ''; route(true); return;
+    }
+    if (k === 'blsave') {
+      BL.saving = true; route(true);
+      api({ action: 'courtSave', token: ME.token, plan: P }).then(function (r) {
+        BL.saving = false;
+        if (!r || !r.ok) throw new Error(r && r.error === 'Ukendt handling' ? 'Klubbens server skal opdateres først' : (r && r.error) || 'Kunne ikke gemme');
+        toast('Baneskemaet er gemt'); BL.edit = false; BL.plan = null; BL.cell = null; loadCourts(true);
+      }).catch(function (err) { BL.saving = false; route(true); toast(err.message); });
+    }
+  }
   // ---- Fremmøde (#/fremmoede): trænerens træninger de næste 14 dage med Kommer / Kommer ikke ----
   function viewFremmoede() {
     setTab('tilmeld'); setHeader('Fremmøde', 'Dine træninger de næste 14 dage', true);
@@ -4447,6 +4664,7 @@ textarea.inp{resize:vertical;line-height:1.45}
     var i = v.indexOf(':'), k = i < 0 ? v : v.slice(0, i), a = i < 0 ? '' : v.slice(i + 1);
     if (/^pv/.test(k)) { pvClick(k, a); return; }
     if (/^dv/.test(k)) { dvClick(k, a); return; }
+    if (/^bl/.test(k)) { blClick(k, a); return; }
     if (k === 'taskadd') { PLAN.add = a || null; PLAN.addQ = ''; if (a) loadMembers(false); route(true); return; }
     if (k === 'taskpick') { taskPick(a); return; }
     if (k === 'taskrm') { taskRm(a); return; }
@@ -5835,7 +6053,7 @@ textarea.inp{resize:vertical;line-height:1.45}
     else if (parts[0] === 'rangliste') { lastTab = 'hold'; html = viewRang(); }
     else if (parts[0] === 'nyt') { lastTab = 'nyt'; html = viewNyt(); }
     else if (parts[0] === 'spillere') { lastTab = 'spillere'; html = viewSpillere(); }
-    else if (parts[0] === 'kalender') { lastTab = 'kalender'; html = viewCal(parts[1] || 'maaned', parts[2]); }
+    else if (parts[0] === 'kalender') { lastTab = 'kalender'; html = viewCal(parts[1] || 'maaned', parts[2]) + blCard(); }
     else if (parts[0] === 'tilmeld') { lastTab = 'tilmeld'; html = viewTilmeld(parts[1]); }
     else if (parts[0] === 'turneringer') { html = viewTurneringer(); }
     else if (parts[0] === 'turnering') { html = viewTurnering(decodeURIComponent(parts[1] || '')); }
@@ -5846,6 +6064,7 @@ textarea.inp{resize:vertical;line-height:1.45}
     else if (parts[0] === 'ledere') { html = viewLedere(); }
     else if (parts[0] === 'traenere') { lastTab = 'tilmeld'; html = viewTraenere(); }
     else if (parts[0] === 'traenerplan') { lastTab = 'tilmeld'; html = viewTraenerplan(); }
+    else if (parts[0] === 'baneleje') { html = viewBaneleje(); }
     else if (parts[0] === 'traenerbesked') { lastTab = 'tilmeld'; html = viewTraenerbesked(); }
     else if (parts[0] === 'fremmoede' && parts[1] === 'oversigt') { lastTab = 'tilmeld'; html = viewFremmoedeOversigt(); }
     else if (parts[0] === 'fremmoede') { lastTab = 'tilmeld'; html = viewFremmoede(); }
