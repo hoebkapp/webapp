@@ -2200,7 +2200,8 @@ textarea.inp{resize:vertical;line-height:1.45}
   function myHoldPass(group, hold, also) {
     if (ME && ME.groups && (also || []).some(function (g) { return ME.groups.indexOf(g) >= 0; })) return true;
     if (!ME || !ME.groups || ME.groups.indexOf(group) < 0) return false;
-    var mine = (ME.holds || []).filter(function (x) { return trHolds(group).indexOf(x) >= 0; });
+    var all = (ME.holds || []).filter(function (x) { return trHolds(group).indexOf(x) >= 0; }), mine = extraHolds(all);
+    if (all.length && !mine.length) return false;   // kun børnenes hold valgt — dem følger man allerede automatisk
     return !hold || !mine.length || mine.indexOf(hold) >= 0;
   }
   function trGroupPass(group, hold, also) {
@@ -2800,7 +2801,11 @@ textarea.inp{resize:vertical;line-height:1.45}
         '<span class="xs ellip">' + esc(x.a.name + ' · ' + (x.t.from ? taskTime(x.t, x.a).replace(/^kl\. /, dTxt(x.a.start.slice(0, 10)) + ' kl. ') : rangeTxt(x.a))) + '</span></span><span class="xs">›</span></button>'; }).join('');
     h += '<div style="display:flex;justify-content:space-between;align-items:baseline"><span class="lbl">Dit program den næste måned</span><button class="pl xs" data-go="#/kalender/uge/' + today + '">Kalender ›</button></div>';
     h += '<p class="note" style="margin-top:-4px">Viser hold og turneringer du følger, kampe du er udtaget til' + ((ME.kids || []).length ? ', dine børns hold' : '') + ', dine træningshold og aktiviteter for dem.</p>';
-    if (parent) h += '<button class="card row" style="min-height:52px;border-left:5px solid ' + PARENT.bg + '" data-act="pickgroups"><span class="col"><b style="font-size:14px">' + (ME.groups.length ? 'Ret den træning du følger' : 'Vælg træning du vil følge') + '</b>' +
+    var kAuto = kidAutoHolds(), extraTxt = kAuto.length ? extraFollowTxt() : '';
+    if (parent && kAuto.length) h += '<button class="card row" style="min-height:52px;border-left:5px solid ' + PARENT.bg + '" data-act="pickgroups"><span class="col"><b style="font-size:14px">Træning du følger</b>' +
+      '<span class="xs">' + esc(kAuto.map(function (a) { return a.hold + ' (' + a.kids.join(' og ') + ')'; }).join(', ')) +
+      (extraTxt ? ' · også: ' + esc(extraTxt) : '') + ' — tryk for at følge andre hold og træninger</span></span><span class="h" style="font-size:20px">›</span></button>';
+    else if (parent) h += '<button class="card row" style="min-height:52px;border-left:5px solid ' + PARENT.bg + '" data-act="pickgroups"><span class="col"><b style="font-size:14px">' + (ME.groups.length ? 'Ret den træning du følger' : 'Vælg træning du vil følge') + '</b>' +
       '<span class="xs">' + (ME.groups.length ? 'Du følger: ' + esc(ME.groups.join(', ')) + ((ME.holds || []).length ? ' (' + esc(ME.holds.join(', ')) + ')' : '') : 'Træning står ikke i dit program, før du vælger den — fx dit barns træningshold') + '</span></span><span class="h" style="font-size:20px">›</span></button>';
     if (!items.length) {
       return h + parentCard() + '<p class="empty">Intet i dit program den næste måned.</p><p class="note">Følg hold og turneringer og vælg dine træningshold under <button class="pl" style="font-size:inherit;text-decoration:underline" data-go="#/tilmeld/' + (isParentId(ME.id) ? 'foraelder' : 'spiller') + '">' + (isParentId(ME.id) ? 'Forælder' : 'Spiller') + '</button>. Kampe du bliver udtaget til kommer også her.</p>';
@@ -2843,13 +2848,18 @@ textarea.inp{resize:vertical;line-height:1.45}
   }
   // ---- Min side · fælles blokke ----
   function groupsBlock() {
-    var h = '<span class="lbl" id="grpBlock" style="scroll-margin-top:12px">' + (isParentId(ME.id) ? 'Træning jeg følger' : 'Mine træningshold') + '</span><div class="chips" role="group" aria-label="Mine træningsgrupper" style="flex-wrap:wrap">' + GROUPS.map(function (g) {
-      return '<button class="chip" aria-pressed="' + (ME.groups.indexOf(g) >= 0) + '" data-group="' + g + '">' + g + '</button>'; }).join('') + '</div>';
+    var auto = kidAutoHolds(), autoH = auto.map(function (a) { return a.hold; }), h = '';
+    if (auto.length) h += '<span class="lbl" id="grpBlock" style="scroll-margin-top:12px">Dine børns træning</span><div class="chips" role="group" aria-label="Dine børns træningshold" style="flex-wrap:wrap">' +
+      auto.map(function (a) { return '<span class="chip" aria-pressed="true" style="cursor:default">✓ ' + esc(a.hold) + ' · ' + esc(a.kids.join(' og ')) + '</span>'; }).join('') + '</div>' +
+      '<p class="note" style="margin-top:2px">Hentet fra Conventus og følges automatisk — de står i dit program med en svarrække pr. barn.</p>';
+    h += '<span class="lbl"' + (auto.length ? '' : ' id="grpBlock" style="scroll-margin-top:12px"') + '>' + (auto.length ? 'Andre hold og træninger' : isParentId(ME.id) ? 'Træning jeg følger' : 'Mine træningshold') + '</span><div class="chips" role="group" aria-label="Mine træningsgrupper" style="flex-wrap:wrap">' + GROUPS.map(function (g) {
+      return '<button class="chip" aria-pressed="' + (ME.groups.indexOf(g) >= 0 && !groupAllAuto(g)) + '" data-group="' + g + '">' + g + '</button>'; }).join('') + '</div>';
     GROUPS.forEach(function (g) {
-      var hs = ME.groups.indexOf(g) >= 0 ? trHolds(g) : [];
+      var hs = ME.groups.indexOf(g) >= 0 && !groupAllAuto(g) ? trHolds(g).filter(function (x) { return autoH.indexOf(x) < 0; }) : [];
       if (hs.length > 1) h += '<span class="xs" style="display:block;margin:2px 4px 0">' + esc(g) + ': ' + (isParentId(ME.id) ? 'vælg dit barns hold' : 'vælg dit hold') + ' (ingen valgt = alle)</span><div class="chips" role="group" aria-label="Mine hold – ' + esc(g) + '" style="flex-wrap:wrap">' +
         hs.map(function (x) { return '<button class="chip" aria-pressed="' + ((ME.holds || []).indexOf(x) >= 0) + '" data-mhold="' + esc(x) + '">' + esc(x) + '</button>'; }).join('') + '</div>';
     });
+    if (auto.length) return h + '<p class="note">Markér andre hold og træninger du vil følge — så kommer de også i dit program, og du kommer med i træningsgruppens chat. Ingen hold valgt i en gruppe = al træning i gruppen.</p>';
     return h + '<p class="note">' + (isParentId(ME.id) ? 'Vælg den træning dine børn går til — så kommer den i dit program, og du kommer med i træningsgruppens chat. Vælg gerne det konkrete hold, ellers får du al træning i gruppen.' : 'Bestemmer hvilken træning der står i dit program og hvilke træningsgruppers chat du er med i.') + '</p>';
   }
   function followBlock(myTeams) {
@@ -3722,6 +3732,32 @@ textarea.inp{resize:vertical;line-height:1.45}
       var re = new RegExp('(^| )' + w.join('( [^ 0-9]+)? ') + '($|[^0-9])');
       return k.groups.some(function (g) { var f = foldTxt(g); return re.test(f) && (!youth || /ungdom|miniton/.test(f)); });
     });
+  }
+  // Børnenes træningshold fra Conventus, som de følges automatisk: [{g, hold, kids:[fornavne]}]
+  var KAH = { key: null, val: [] };
+  function kidAutoHolds() {
+    var out = [], seen = {}, kids = youthKids().filter(function (k) { return k.groups && k.groups.length; });
+    if (!kids.length) return out;
+    var key = JSON.stringify(kids) + ((D.training || {}).sessions || []).length; if (KAH.key === key) return KAH.val;
+    KAH.key = key; KAH.val = out;
+    ((D.training || {}).sessions || []).forEach(function (ss) {
+      if (ss.group !== 'Ungdom' || !ss.hold || seen[ss.hold]) return;
+      var e = { team: ss.group, hold: ss.hold }, who = kids.filter(function (k) { return kidOnSession(k, e); });
+      if (!who.length) return;
+      seen[ss.hold] = 1; out.push({ g: ss.group, hold: ss.hold, kids: who.map(function (k) { return k.name.split(' ')[0]; }) });
+    });
+    return out;
+  }
+  function extraHolds(list) { var a = kidAutoHolds().map(function (x) { return x.hold; }); return (list || []).filter(function (x) { return a.indexOf(x) < 0; }); }
+  function groupAllAuto(g) {   // gruppen er valgt, men kun med børnenes hold (som følges automatisk)
+    var all = (ME.holds || []).filter(function (x) { return trHolds(g).indexOf(x) >= 0; });
+    return all.length > 0 && !extraHolds(all).length;
+  }
+  function extraFollowTxt() {   // det man følger ud over børnenes hold, fx "Ungdom (Øvede 2), Senior"
+    return (ME.groups || []).map(function (g) {
+      var all = (ME.holds || []).filter(function (x) { return trHolds(g).indexOf(x) >= 0; }), mine = extraHolds(all);
+      return all.length && !mine.length ? '' : g + (mine.length ? ' (' + mine.join(', ') + ')' : '');
+    }).filter(String).join(', ');
   }
   function kidsOnSession(e) { return e.team === 'Ungdom' ? youthKids().filter(function (k) { return kidOnSession(k, e); }) : []; }
   function trRegHtml(e, selfOk) {
@@ -6223,7 +6259,8 @@ textarea.inp{resize:vertical;line-height:1.45}
     if (b.dataset.act === 'pushoff') { pushOff(); return; }
     if (b.dataset.group) {
       var gi = ME.groups.indexOf(b.dataset.group);
-      if (gi >= 0) ME.groups.splice(gi, 1); else ME.groups.push(b.dataset.group);
+      if (gi >= 0 && groupAllAuto(b.dataset.group)) { var ah = trHolds(b.dataset.group); ME.holds = (ME.holds || []).filter(function (x) { return ah.indexOf(x) < 0; }); }   // slå gruppen til (kun børnenes hold var valgt)
+      else if (gi >= 0) ME.groups.splice(gi, 1); else ME.groups.push(b.dataset.group);
       ME.grpPick = 1; saveMe(); route(true); SNAK.at = 0; loadRooms(true); return;
     }
     if (b.dataset.go) { location.hash = b.dataset.go; return; }
