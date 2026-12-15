@@ -2775,7 +2775,7 @@ textarea.inp{resize:vertical;line-height:1.45}
     for (var i = 0; i < DAYS_AHEAD; i++) {
       var ds = iso(addDays(new Date(), i));
       // Træning: man svarer selv (ungdomsspillere også); til Ungdom svarer forældre for hvert ungdomsbarn. Forældre-logins svarer ikke selv på anden træning.
-      (EVENTS[ds] || []).forEach(function (e) { if (e.kind === 'training' && myHoldPass(e.team, e.hold, e.also)) { var kidReg = e.team === 'Ungdom' && youthKids().length > 0, noReg = !kidReg && parent; items.push({ k: 'training', d: ds, t: e.time, e: e, eid: noReg || kidReg ? '' : e.eid, noReg: noReg, kidReg: kidReg }); } });
+      (EVENTS[ds] || []).forEach(function (e) { var kOn = e.kind === 'training' ? kidsOnSession(e).filter(function (k) { return k.groups; }) : []; if (e.kind === 'training' && (myHoldPass(e.team, e.hold, e.also) || kOn.length)) { var kidReg = kidsOnSession(e).length > 0, noReg = !kidReg && parent; items.push({ k: 'training', d: ds, t: e.time, e: e, eid: noReg || kidReg ? '' : e.eid, noReg: noReg, kidReg: kidReg }); } });
     }
     (PLAN.list || []).forEach(function (a) {   // appens aktiviteter: rettet mod dine hold/grupper, eller du har taget en opgave
       if (a.end < now || a.start.slice(0, 10) > last) return;
@@ -3712,8 +3712,21 @@ textarea.inp{resize:vertical;line-height:1.45}
   }
   // Tilmelding til træning. Ungdom: forældre svarer for hvert af deres ungdomsbørn; ungdomsspillere svarer selv.
   function youthKids() { return ((ME && ME.kids) || []).filter(function (k) { var kp = D.players[k.id]; return !kp || !kp.teams.length || kp.teams.every(function (t) { return /^U\d/.test(t); }); }); }
+  // Barnets træningshold kommer fra Conventus (server 2026-12-15.1: kids[].groups = holdtitler). Uden oplysning vises barnet på al ungdomstræning.
+  function foldTxt(x) { return String(x || '').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[^a-z0-9æøå]+/g, ' ').trim(); }
+  function kidOnSession(k, e) {
+    if (!k.groups || !e.hold) return true;
+    var youth = e.team === 'Ungdom';
+    return String(e.hold).split('+').map(foldTxt).filter(String).some(function (part) {
+      var w = part.split(' ').map(function (x) { return x.replace(/[.*+?^${}()|[\]\\]/g, '\\$&'); });
+      var re = new RegExp('(^| )' + w.join('( [^ 0-9]+)? ') + '($|[^0-9])');
+      return k.groups.some(function (g) { var f = foldTxt(g); return re.test(f) && (!youth || /ungdom|miniton/.test(f)); });
+    });
+  }
+  function kidsOnSession(e) { return e.team === 'Ungdom' ? youthKids().filter(function (k) { return kidOnSession(k, e); }) : []; }
   function trRegHtml(e, selfOk) {
-    var label = e.title + ' ' + e.date + ' ' + e.time, kids = ME && ME.token && e.team === 'Ungdom' ? youthKids() : [];
+    var label = e.title + ' ' + e.date + ' ' + e.time, kids = ME && ME.token ? kidsOnSession(e) : [];
+    if (!kids.length && ME && ME.token && e.team === 'Ungdom' && youthKids().length) return '';   // ingen af børnene er på holdet: ingen svarrækker
     if (kids.length) return kids.map(function (k, i) {
       return '<div class="kidreg"><span class="xs" style="font-weight:700;color:var(--ink)">' + esc(k.name.split(' ')[0]) + ':</span>' + regBlock('training', e.eid, label, false, { id: k.id, name: k.name, noSummary: i < kids.length - 1 }) + '</div>'; }).join('');
     return selfOk ? regBlock('training', e.eid, label, false) : '';
