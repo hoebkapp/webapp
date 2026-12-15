@@ -75,14 +75,10 @@ a{color:var(--ink)}
 .top .bellbtn .cnt{position:absolute;top:5px;right:2px;min-width:18px;height:18px;padding:0 4px;border-radius:999px;background:#E5484D;color:#fff;font-size:11px;font-weight:800;line-height:14px;text-align:center;border:2px solid var(--ink);box-sizing:border-box}
 .top .shopbtn{margin-left:auto;height:34px;padding:0 8px;flex:0 0 auto;border-radius:10px;background:#fff;display:flex;align-items:center;justify-content:center;text-decoration:none}
 .top .shopbtn img{display:block;height:22px;width:auto}
-.top .shopbtn[hidden]{display:none}
 .top .shopbtn:focus-visible{outline:2px solid var(--accent)}
 .top .homebtn:not([hidden])~.shopbtn,.top .adminbtn:not([hidden])+.shopbtn,.top .shopbtn+.helpbtn,.top .bellbtn+.helpbtn,.top .helpbtn+.refresh{margin-left:0}
 @media (max-width:420px){.top{gap:2px;padding-left:10px;padding-right:8px}.top .homebtn,.top .adminbtn,.top .helpbtn,.top .bellbtn,.top .refresh{width:36px}.top .shopbtn{height:30px;padding:0 6px}.top .shopbtn img{height:18px}}
 @media (max-width:420px){.top .bellbtn:not([hidden])~.helpbtn,.top .bellbtn:not([hidden])~.refresh{width:32px}.top .bellbtn{width:32px}.top .bellbtn .cnt{right:-2px}.top:has(.bellbtn:not([hidden])) .homebtn,.top:has(.bellbtn:not([hidden])) .adminbtn{width:32px}.top:has(.bellbtn:not([hidden])) .shopbtn{height:26px;padding:0 4px}.top:has(.bellbtn:not([hidden])) .shopbtn img{height:14px}.top:has(.bellbtn:not([hidden])) .brand{width:32px;height:auto}}
-.shoprow{display:flex;align-items:center;gap:10px;min-height:44px;padding:8px 12px;text-decoration:none;color:inherit}
-.shoprow svg{flex:0 0 auto}
-.shoprow .col{flex:1 1 auto;min-width:0}
 .fbitem{padding:12px 14px;display:flex;flex-direction:column;gap:6px;border-top:1px solid var(--line)}
 .fbitem:first-child{border-top:0}
 .fbtext{white-space:pre-wrap;font-size:14px;line-height:1.45;margin:0}
@@ -621,7 +617,6 @@ textarea.inp{resize:vertical;line-height:1.45}
   function setHeader(title, sub, back) {
     document.getElementById('title').textContent = title;
     document.getElementById('subtitle').textContent = sub;
-    var sb = document.getElementById('shopBtn'); if (sb) sb.hidden = /^#\/tilmeld(\/|$)/.test(location.hash);    // ingen klubshop-link på Min side og skjoldets sider
     var b = document.getElementById('back');
     b.hidden = !back;
     document.getElementById('top').classList.toggle('has-back', !!back);
@@ -1030,21 +1025,11 @@ textarea.inp{resize:vertical;line-height:1.45}
       }).join('');
   }
 
-  // Klubbens shop hos sponsoren Transocean Sport (klubportalen — en del af købet går tilbage til HØBK)
-  var SHOP_URL = 'https://hoebk.tsklub.dk';
-  function shopRow() {   // smal udgave øverst på Min side · Spiller og Forælder
-    return '<a class="card shoprow" href="' + SHOP_URL + '" target="_blank" rel="noopener">' +
-      '<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><path d="M3 6h18"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>' +
-      '<span class="col"><b style="font-size:14px">Klubshop · Transocean Sport</b><span class="xs ellip">Udstyr og klubtøj til klubpriser</span></span><span class="h" style="font-size:16px">↗</span></a>';
-  }
-  function shopCard() {
-    return '<a class="card row" style="min-height:60px;text-decoration:none;color:inherit;border-left:5px solid var(--ink)" href="' + SHOP_URL + '" target="_blank" rel="noopener">' +
-      '<span class="col"><b style="font-size:15px">Klubshop · Transocean Sport</b><span class="xs">Udstyr og klubtøj til klubpriser — en del går tilbage til HØBK</span></span><span class="h" style="font-size:18px">↗</span></a>';
-  }
+  // Klubshoppen hos sponsoren Transocean Sport ligger kun i toplinjen (#shopBtn) — ingen andre steder i appen
   function viewPlayer(id) {
     var p = D.players[id]; if (!p) return viewSpillere();
     setHeader(p.name, teamsTxt(p), true);
-    return playerBody(id) + shopCard();
+    return playerBody(id);
   }
   // Én kamp (række) fra spillerens holdkampe
   function gameCard(g) {
