@@ -2895,6 +2895,12 @@ textarea.inp{resize:vertical;line-height:1.45}
     }).catch(function (err) { toast(err.message); if (btn) btn.disabled = false; });
   }
   function settingsBlock() {
+    // Forælder-logins kan rette deres navn her (spillere har navnet fra badmintonplayer.dk)
+    if (isParentId(ME.id)) return '<span class="lbl">Indstillinger</span>' +
+      '<div class="card" style="padding:12px 14px;display:flex;flex-direction:column;gap:8px"><span class="xs">Logget ind' + (ME.email ? ' som ' + esc(ME.email) : '') + '</span><label for="pnameEdit" style="font-size:13px;font-weight:700">Dit navn</label>' +
+      '<div style="display:flex;gap:8px;align-items:center"><input id="pnameEdit" style="flex:1;min-width:0;height:42px;box-sizing:border-box;border:1px solid var(--line);border-radius:10px;padding:0 12px;font:inherit;font-size:16px;background:var(--card);color:var(--ink)" type="text" maxlength="60" autocomplete="name" value="' + esc(UI.pnameEdit != null ? UI.pnameEdit : ME.name) + '" aria-label="Dit navn">' +
+      '<button class="rb" data-act="pnamesave" style="min-height:38px">Gem</button></div><span class="xs">Dit navn står ved dine beskeder i chatten.</span>' +
+      '<button class="rb" data-act="logout" style="min-height:38px;align-self:flex-start">Log ud</button></div>' + pushCard() + deviceCard();
     return '<span class="lbl">Indstillinger</span>' +
       '<div class="card row" style="min-height:56px"><span class="col"><span class="xs">Logget ind som</span><b style="font-size:15px">' + esc(ME.name || '') + '</b><span class="xs ellip">' + esc(ME.email || '') + '</span></span>' +
       '<button class="rb" data-act="logout" style="min-height:38px">Log ud</button></div>' + pushCard() + deviceCard();
@@ -2921,8 +2927,6 @@ textarea.inp{resize:vertical;line-height:1.45}
   // ---- Min side · Forælder ----
   function minForaelder(parent) {
     var today = iso(new Date()), h = '';
-    if (parent) h += '<span class="lbl">Dit navn</span><div class="card search"><input id="pnameEdit" type="text" maxlength="60" autocomplete="name" value="' + esc(UI.pnameEdit != null ? UI.pnameEdit : ME.name) + '" aria-label="Dit navn">' +
-      '<button class="rb" data-act="pnamesave" style="min-height:36px">Gem</button></div><p class="note" style="margin-top:-4px">Navnet står ved dine beskeder i chatten.</p>';
     h += '<div style="display:flex;justify-content:space-between;align-items:baseline"><span class="lbl">Mine børn</span><button class="pl xs" data-go="#/boern">Ret ›</button></div>';
     var kids = ME.kids || [];
     if (!kids.length) h += '<p class="empty">Du har ikke valgt nogen børn endnu.</p>';
