@@ -380,6 +380,10 @@
   ],
   "118752": [
    {
+    "d": "2026-12-18",
+    "t": "Deltagerlisten er offentliggjort"
+   },
+   {
     "d": "2026-11-04",
     "t": "Nye rækker: U09 C,D"
    },
@@ -556,6 +560,10 @@
   ],
   "115679": [
    {
+    "d": "2026-12-18",
+    "t": "Deltagerlisten er offentliggjort"
+   },
+   {
     "d": "2026-12-17",
     "t": "Programmet er klar (lodtrækning og spilletider)"
    },
@@ -569,6 +577,10 @@
    }
   ],
   "115683": [
+   {
+    "d": "2026-12-18",
+    "t": "Deltagerlisten er offentliggjort"
+   },
    {
     "d": "2026-12-17",
     "t": "Programmet er klar (lodtrækning og spilletider)"
@@ -720,6 +732,10 @@
   ],
   "115488": [
    {
+    "d": "2026-12-18",
+    "t": "Deltagerlisten er offentliggjort"
+   },
+   {
     "d": "2026-11-03",
     "t": "Invitationen er lagt ud"
    },
@@ -762,17 +778,29 @@
   ],
   "115971": [
    {
+    "d": "2026-12-18",
+    "t": "Deltagerlisten er offentliggjort"
+   },
+   {
     "d": "2026-11-04",
     "t": "Invitationen er lagt ud"
    }
   ],
   "115970": [
    {
+    "d": "2026-12-18",
+    "t": "Deltagerlisten er offentliggjort"
+   },
+   {
     "d": "2026-11-04",
     "t": "Invitationen er lagt ud"
    }
   ],
   "115981": [
+   {
+    "d": "2026-12-18",
+    "t": "Deltagerlisten er offentliggjort"
+   },
    {
     "d": "2026-11-04",
     "t": "Invitationen er lagt ud"
@@ -850,6 +878,10 @@
   ],
   "117732": [
    {
+    "d": "2026-12-18",
+    "t": "Deltagerlisten er offentliggjort"
+   },
+   {
     "d": "2026-12-17",
     "t": "Programmet er klar (lodtrækning og spilletider)"
    },
@@ -896,6 +928,10 @@
   ],
   "117099": [
    {
+    "d": "2026-12-18",
+    "t": "Deltagerlisten er offentliggjort"
+   },
+   {
     "d": "2026-11-08",
     "t": "Invitationen er lagt ud"
    }
@@ -925,6 +961,10 @@
    }
   ],
   "118352": [
+   {
+    "d": "2026-12-18",
+    "t": "Deltagerlisten er offentliggjort"
+   },
    {
     "d": "2026-11-09",
     "t": "Nye rækker: U09 C,D"
@@ -1024,11 +1064,23 @@
   ],
   "118506": [
    {
+    "d": "2026-12-18",
+    "t": "Deltagerlisten er offentliggjort"
+   },
+   {
     "d": "2026-11-11",
     "t": "Invitationen er lagt ud"
    }
   ],
   "117353": [
+   {
+    "d": "2026-12-18",
+    "t": "Tilmeldingsfristen er ændret til tor 10. dec (var tor 17. dec)"
+   },
+   {
+    "d": "2026-12-18",
+    "t": "Deltagerlisten er offentliggjort"
+   },
    {
     "d": "2026-12-15",
     "t": "Tilmeldingsfristen er ændret til tor 17. dec (var tir 15. dec)"
@@ -1584,6 +1636,10 @@
   ],
   "117187": [
    {
+    "d": "2026-12-18",
+    "t": "Deltagerlisten er offentliggjort"
+   },
+   {
     "d": "2026-11-30",
     "t": "Nye rækker: SEN B,C,D"
    },
@@ -1792,6 +1848,10 @@
   ],
   "117292": [
    {
+    "d": "2026-12-18",
+    "t": "Deltagerlisten er offentliggjort"
+   },
+   {
     "d": "2026-11-30",
     "t": "Invitationen er lagt ud"
    }
@@ -1994,6 +2054,10 @@
   ],
   "120904": [
    {
+    "d": "2026-12-18",
+    "t": "Tilmeldingsfristen er ændret til tor 14. jan (var tor 7. jan)"
+   },
+   {
     "d": "2026-12-10",
     "t": "Invitationen er lagt ud"
    }
@@ -2048,6 +2112,10 @@
   ],
   "115759": [
    {
+    "d": "2026-12-18",
+    "t": "Deltagerlisten er offentliggjort"
+   },
+   {
     "d": "2026-12-13",
     "t": "Programmet er klar (lodtrækning og spilletider)"
    }
@@ -2078,6 +2146,10 @@
   ],
   "115769": [
    {
+    "d": "2026-12-18",
+    "t": "Deltagerlisten er offentliggjort"
+   },
+   {
     "d": "2026-12-17",
     "t": "Programmet er klar (lodtrækning og spilletider)"
    }
@@ -2103,6 +2175,18 @@
     "d": "2026-12-17",
     "t": "Invitationen er lagt ud"
    }
+  ],
+  "115827": [
+   {
+    "d": "2026-12-18",
+    "t": "Deltagerlisten er offentliggjort"
+   }
+  ],
+  "115863": [
+   {
+    "d": "2026-12-18",
+    "t": "Deltagerlisten er offentliggjort"
+   }
   ]
  },
  "alias": {
@@ -2116,5 +2200,5 @@
   "x456c6b3ee4": "118959",
   "x3d9185f66b": "123656"
  },
- "updated": "2026-12-17T20:24:40+00:00"
+ "updated": "2026-12-18T05:25:15+00:00"
 }
