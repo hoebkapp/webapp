@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T11:54:36Z",
+ "updated": "2026-12-18T11:36:34Z",
  "club": "1151",
  "tournaments": [
   {
@@ -200,7 +200,7 @@
      "cls": "U09 D"
     }
    ],
-   "regAt": "2026-12-17T11:54:36Z"
+   "regAt": "2026-12-18T11:36:34Z"
   },
   {
    "id": "118528",
@@ -1076,7 +1076,7 @@
      "cls": "U13 B"
     }
    ],
-   "regAt": "2026-12-17T11:54:36Z"
+   "regAt": "2026-12-18T11:36:34Z"
   },
   {
    "id": "118651",
@@ -1131,7 +1131,7 @@
      "cls": "U15 M"
     }
    ],
-   "regAt": "2026-12-17T11:54:36Z"
+   "regAt": "2026-12-18T11:36:34Z"
   },
   {
    "id": "119380",
@@ -1210,8 +1210,8 @@
      "ev": "Herresingle",
      "round": "Pulje 2",
      "no": "",
-     "time": "2026-12-19T14:25",
-     "when": "lø 19-12-2026 14:25",
+     "time": "2026-12-19T14:00",
+     "when": "lø 19-12-2026 14:00",
      "a": [
       {
        "id": "352483",
@@ -1229,7 +1229,7 @@
        "us": false
       }
      ],
-     "result": "Bane 3",
+     "result": "NKK-Hallen",
      "win": "",
      "cls": "U15 A"
     },
@@ -1237,8 +1237,8 @@
      "ev": "Herresingle",
      "round": "Pulje 2",
      "no": "",
-     "time": "2026-12-19T16:05",
-     "when": "lø 19-12-2026 16:05",
+     "time": "2026-12-19T15:40",
+     "when": "lø 19-12-2026 15:40",
      "a": [
       {
        "id": "352483",
@@ -1256,7 +1256,7 @@
        "us": false
       }
      ],
-     "result": "Bane 2",
+     "result": "NKK-Hallen",
      "win": "",
      "cls": "U15 A"
     },
@@ -1264,8 +1264,8 @@
      "ev": "Herresingle",
      "round": "Pulje 4",
      "no": "",
-     "time": "2026-12-19T12:45",
-     "when": "lø 19-12-2026 12:45",
+     "time": "2026-12-19T13:10",
+     "when": "lø 19-12-2026 13:10",
      "a": [
       {
        "id": "325718",
@@ -1291,8 +1291,8 @@
      "ev": "Herresingle",
      "round": "Pulje 4",
      "no": "",
-     "time": "2026-12-19T14:50",
-     "when": "lø 19-12-2026 14:50",
+     "time": "2026-12-19T14:25",
+     "when": "lø 19-12-2026 14:25",
      "a": [
       {
        "id": "328599",
@@ -1309,7 +1309,7 @@
        "us": true
       }
      ],
-     "result": "Bane 3",
+     "result": "NKK-Hallen",
      "win": "",
      "cls": "U15 A"
     },
@@ -1317,8 +1317,8 @@
      "ev": "Herresingle",
      "round": "Pulje 4",
      "no": "",
-     "time": "2026-12-19T16:55",
-     "when": "lø 19-12-2026 16:55",
+     "time": "2026-12-19T16:30",
+     "when": "lø 19-12-2026 16:30",
      "a": [
       {
        "id": "330404",
@@ -1335,7 +1335,7 @@
        "us": true
       }
      ],
-     "result": "Bane 2",
+     "result": "NKK-Hallen",
      "win": "",
      "cls": "U15 A"
     },
@@ -1375,7 +1375,7 @@
        "us": false
       }
      ],
-     "result": "Bane 5",
+     "result": "NKK-Hallen",
      "win": "",
      "cls": "U15 A"
     },
@@ -1383,8 +1383,8 @@
      "ev": "Herredouble",
      "round": "Pulje 2",
      "no": "",
-     "time": "2026-12-20T14:25",
-     "when": "sø 20-12-2026 14:25",
+     "time": "2026-12-20T14:00",
+     "when": "sø 20-12-2026 14:00",
      "a": [
       {
        "id": "320930",
@@ -1415,7 +1415,7 @@
        "us": false
       }
      ],
-     "result": "Bane 2",
+     "result": "NKK-Hallen",
      "win": "",
      "cls": "U15 A"
     },
@@ -1423,8 +1423,8 @@
      "ev": "Herredouble",
      "round": "Pulje 4",
      "no": "",
-     "time": "2026-12-20T13:35",
-     "when": "sø 20-12-2026 13:35",
+     "time": "2026-12-20T12:45",
+     "when": "sø 20-12-2026 12:45",
      "a": [
       {
        "id": "337336",
@@ -1453,7 +1453,7 @@
        "us": true
       }
      ],
-     "result": "Bane 1",
+     "result": "NKK-Hallen",
      "win": "",
      "cls": "U15 A"
     },
@@ -1491,7 +1491,7 @@
        "us": true
       }
      ],
-     "result": "Bane 4",
+     "result": "NKK-Hallen",
      "win": "",
      "cls": "U15 A"
     }
@@ -1558,7 +1558,7 @@
      "cls": "U15 A"
     }
    ],
-   "regAt": "2026-12-17T11:54:36Z"
+   "regAt": "2026-12-18T11:36:34Z"
   },
   {
    "id": "115827",
@@ -1567,6 +1567,7 @@
    "end": "2026-12-27",
    "deadline": "2026-12-10",
    "links": [
+    "deltagere",
     "invitation",
     "program",
     "resultater"
@@ -1672,7 +1673,62 @@
      "cls": "U15 A"
     }
    ],
-   "regAt": "2026-12-17T11:54:36Z"
+   "regAt": "2026-12-18T11:36:34Z"
+  },
+  {
+   "id": "118506",
+   "name": "Taastrup TIK",
+   "start": "2026-12-27",
+   "end": "2026-12-27",
+   "deadline": "2026-12-10",
+   "links": [
+    "deltagere",
+    "invitation"
+   ],
+   "classes": [
+    [
+     "118506",
+     "SEN A"
+    ],
+    [
+     "118507",
+     "SEN B"
+    ],
+    [
+     "118508",
+     "SEN C"
+    ],
+    [
+     "118509",
+     "SEN D"
+    ]
+   ],
+   "url": "",
+   "regUrl": "https://www.badmintonplayer.dk/DBF/Turnering/DeltagerListe/118506",
+   "program": false,
+   "players": [],
+   "matches": [],
+   "regs": [
+    {
+     "ev": "Herredouble",
+     "players": [
+      {
+       "id": "360548",
+       "name": "MUHAMMAD MOHSIN Ali KHAN",
+       "club": "Hørsholm",
+       "us": true
+      },
+      {
+       "id": "256503",
+       "name": "Vichai Artsilarat",
+       "club": "Humlebæk",
+       "us": false
+      }
+     ],
+     "cls": "SEN B"
+    }
+   ],
+   "regAt": "2026-12-18T11:36:34Z"
   },
   {
    "id": "115769",
@@ -1681,6 +1737,7 @@
    "end": "2026-12-30",
    "deadline": "2026-12-10",
    "links": [
+    "deltagere",
     "invitation",
     "program",
     "resultater"
@@ -2984,7 +3041,166 @@
      "cls": "U15 B"
     }
    ],
-   "regAt": "2026-12-17T11:54:36Z"
+   "regAt": "2026-12-18T11:36:34Z"
+  },
+  {
+   "id": "117292",
+   "name": "Greve",
+   "start": "2026-12-28",
+   "end": "2026-12-29",
+   "deadline": "2026-12-10",
+   "links": [
+    "deltagere",
+    "invitation"
+   ],
+   "classes": [
+    [
+     "117292",
+     "U15 M"
+    ],
+    [
+     "117293",
+     "U17 M"
+    ],
+    [
+     "117294",
+     "U19 M"
+    ]
+   ],
+   "url": "",
+   "regUrl": "https://www.badmintonplayer.dk/DBF/Turnering/DeltagerListe/117292",
+   "program": false,
+   "players": [],
+   "matches": [],
+   "regs": [
+    {
+     "ev": "Herresingle",
+     "players": [
+      {
+       "id": "334106",
+       "name": "Malthe Larsen",
+       "club": "Hørsholm",
+       "us": true
+      }
+     ],
+     "cls": "U15 M"
+    },
+    {
+     "ev": "Herresingle",
+     "players": [
+      {
+       "id": "324944",
+       "name": "August Drescher",
+       "club": "Hørsholm",
+       "us": true
+      }
+     ],
+     "cls": "U15 M"
+    },
+    {
+     "ev": "Herresingle",
+     "players": [
+      {
+       "id": "324936",
+       "name": "Aksel Schroller Broerson",
+       "club": "Hørsholm",
+       "us": true
+      }
+     ],
+     "cls": "U15 M"
+    },
+    {
+     "ev": "Herredouble",
+     "players": [
+      {
+       "id": "334106",
+       "name": "Malthe Larsen",
+       "club": "Hørsholm",
+       "us": true
+      },
+      {
+       "id": "324944",
+       "name": "August Drescher",
+       "club": "Hørsholm",
+       "us": true
+      }
+     ],
+     "cls": "U15 M"
+    },
+    {
+     "ev": "Herredouble",
+     "players": [
+      {
+       "id": "324936",
+       "name": "Aksel Schroller Broerson",
+       "club": "Hørsholm",
+       "us": true
+      },
+      {
+       "id": "320930",
+       "name": "Julius Tolsøe",
+       "club": "Hørsholm",
+       "us": true
+      }
+     ],
+     "cls": "U15 M"
+    },
+    {
+     "ev": "Damedouble",
+     "players": [
+      {
+       "id": "334979",
+       "name": "Sofie Birck Müller",
+       "club": "Badminton Roskilde",
+       "us": false
+      },
+      {
+       "id": "337844",
+       "name": "Ellen Krogh-Larsen",
+       "club": "Hørsholm",
+       "us": true
+      }
+     ],
+     "cls": "U15 M"
+    },
+    {
+     "ev": "Mixdouble",
+     "players": [
+      {
+       "id": "329183",
+       "name": "Leonora Birkelund",
+       "club": "Badminton Roskilde",
+       "us": false
+      },
+      {
+       "id": "334106",
+       "name": "Malthe Larsen",
+       "club": "Hørsholm",
+       "us": true
+      }
+     ],
+     "cls": "U15 M"
+    },
+    {
+     "ev": "Mixdouble",
+     "players": [
+      {
+       "id": "319935",
+       "name": "Jasmina Phakinee Sorheng",
+       "club": "Værløse",
+       "us": false
+      },
+      {
+       "id": "320930",
+       "name": "Julius Tolsøe",
+       "club": "Hørsholm",
+       "us": true
+      }
+     ],
+     "cls": "U15 M"
+    }
+   ],
+   "regAt": "2026-12-18T11:36:34Z"
   }
  ]
 }
