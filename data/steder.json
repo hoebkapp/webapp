@@ -400,6 +400,15 @@
   "min": 108,
   "roadKm": 151
  },
+ "Begynderturnering i Virklund": {
+  "sted": "Virklund",
+  "lat": 56.1301,
+  "lon": 9.5539,
+  "region": "Midtjylland",
+  "via": "nominatim",
+  "min": 215,
+  "roadKm": 308
+ },
  "Begynderturnering i Voel": {
   "sted": "Voel",
   "lat": 56.1882,

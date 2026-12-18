@@ -2187,6 +2187,18 @@
     "d": "2026-12-18",
     "t": "Deltagerlisten er offentliggjort"
    }
+  ],
+  "118208": [
+   {
+    "d": "2026-12-18",
+    "t": "Invitationen er lagt ud"
+   }
+  ],
+  "123835": [
+   {
+    "d": "2026-12-18",
+    "t": "Ny turnering i kalenderen"
+   }
   ]
  },
  "alias": {
@@ -2200,5 +2212,5 @@
   "x456c6b3ee4": "118959",
   "x3d9185f66b": "123656"
  },
- "updated": "2026-12-18T05:25:15+00:00"
+ "updated": "2026-12-18T11:45:11+00:00"
 }
