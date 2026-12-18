@@ -929,6 +929,10 @@
   "117099": [
    {
     "d": "2026-12-18",
+    "t": "Programmet er klar (lodtrækning og spilletider)"
+   },
+   {
+    "d": "2026-12-18",
     "t": "Deltagerlisten er offentliggjort"
    },
    {
@@ -961,6 +965,10 @@
    }
   ],
   "118352": [
+   {
+    "d": "2026-12-18",
+    "t": "Programmet er klar (lodtrækning og spilletider)"
+   },
    {
     "d": "2026-12-18",
     "t": "Deltagerlisten er offentliggjort"
@@ -2197,6 +2205,10 @@
   "123835": [
    {
     "d": "2026-12-18",
+    "t": "Invitationen er lagt ud"
+   },
+   {
+    "d": "2026-12-18",
     "t": "Ny turnering i kalenderen"
    }
   ]
@@ -2212,5 +2224,5 @@
   "x456c6b3ee4": "118959",
   "x3d9185f66b": "123656"
  },
- "updated": "2026-12-18T11:45:11+00:00"
+ "updated": "2026-12-18T20:22:03+00:00"
 }
