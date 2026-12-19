@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T10:59:19Z",
+ "updated": "2026-12-19T13:08:03Z",
  "club": "1151",
  "tournaments": [
   {
@@ -191,17 +191,9 @@
      "ev": "Herresingle",
      "round": "Pulje 5",
      "no": "",
-     "time": "2026-12-19T12:00",
-     "when": "lø 19-12-2026 12:00",
+     "time": "",
+     "when": "",
      "a": [
-      {
-       "id": "358845",
-       "name": "Thor Evan Seitzberg",
-       "club": "Hørsholm",
-       "us": true
-      }
-     ],
-     "b": [
       {
        "id": "343304",
        "name": "Alfred Stampe Steenberg",
@@ -209,16 +201,24 @@
        "us": false
       }
      ],
-     "result": "Bane 06",
-     "win": "",
+     "b": [
+      {
+       "id": "358845",
+       "name": "Thor Evan Seitzberg",
+       "club": "Hørsholm",
+       "us": true
+      }
+     ],
+     "result": "W.O.",
+     "win": "a",
      "cls": "U11 B"
     },
     {
      "ev": "Herresingle",
      "round": "Pulje 5",
      "no": "",
-     "time": "2026-12-19T13:30",
-     "when": "lø 19-12-2026 13:30",
+     "time": "",
+     "when": "",
      "a": [
       {
        "id": "352138",
@@ -235,8 +235,8 @@
        "us": true
       }
      ],
-     "result": "",
-     "win": "",
+     "result": "W.O.",
+     "win": "a",
      "cls": "U11 B"
     }
    ],
@@ -345,8 +345,8 @@
      "ev": "Damesingle",
      "round": "Pulje 1",
      "no": "",
-     "time": "2026-12-19T14:00",
-     "when": "lø 19-12-2026 14:00",
+     "time": "",
+     "when": "",
      "a": [
       {
        "id": "343280",
@@ -364,8 +364,8 @@
        "us": true
       }
      ],
-     "result": "",
-     "win": "",
+     "result": "15/11,15/5",
+     "win": "a",
      "cls": "U13 A"
     },
     {
@@ -424,17 +424,9 @@
      "ev": "Damesingle",
      "round": "Pulje 2",
      "no": "",
-     "time": "2026-12-19T14:00",
-     "when": "lø 19-12-2026 14:00",
+     "time": "",
+     "when": "",
      "a": [
-      {
-       "id": "330735",
-       "name": "Claudia Orholm Nielsen",
-       "club": "Hørsholm",
-       "us": true
-      }
-     ],
-     "b": [
       {
        "id": "352233",
        "name": "Martha Højrup Hartvig",
@@ -442,8 +434,16 @@
        "us": false
       }
      ],
-     "result": "",
-     "win": "",
+     "b": [
+      {
+       "id": "330735",
+       "name": "Claudia Orholm Nielsen",
+       "club": "Hørsholm",
+       "us": true
+      }
+     ],
+     "result": "15/10,15/13",
+     "win": "a",
      "cls": "U13 A"
     },
     {
@@ -503,8 +503,8 @@
      "ev": "Damesingle",
      "round": "Pulje 3",
      "no": "",
-     "time": "2026-12-19T14:00",
-     "when": "lø 19-12-2026 14:00",
+     "time": "",
+     "when": "",
      "a": [
       {
        "id": "332881",
@@ -521,8 +521,8 @@
        "us": false
       }
      ],
-     "result": "",
-     "win": "",
+     "result": "15/8,7/15,15/10",
+     "win": "a",
      "cls": "U13 A"
     },
     {
@@ -797,18 +797,18 @@
      "ev": "Damedouble",
      "round": "Pulje 1",
      "no": "",
-     "time": "2026-12-19T12:45",
-     "when": "lø 19-12-2026 12:45",
+     "time": "",
+     "when": "",
      "a": [
       {
-       "id": "345645",
-       "name": "Asta Pihl Witten",
+       "id": "357175",
+       "name": "Agnes Kiil",
        "club": "BC37 Amager",
        "us": false
       },
       {
-       "id": "357175",
-       "name": "Agnes Kiil",
+       "id": "345645",
+       "name": "Asta Pihl Witten",
        "club": "BC37 Amager",
        "us": false
       }
@@ -827,31 +827,17 @@
        "us": true
       }
      ],
-     "result": "",
-     "win": "",
+     "result": "15/11,15/9",
+     "win": "a",
      "cls": "U13 A"
     },
     {
      "ev": "Damedouble",
      "round": "Pulje 1",
      "no": "",
-     "time": "2026-12-19T12:45",
-     "when": "lø 19-12-2026 12:45",
+     "time": "",
+     "when": "",
      "a": [
-      {
-       "id": "348494",
-       "name": "Mathilde Dahl Plougmann",
-       "club": "Hørsholm",
-       "us": true
-      },
-      {
-       "id": "358680",
-       "name": "Rose Margrethe Neergaard Bjerring",
-       "club": "Værløse",
-       "us": false
-      }
-     ],
-     "b": [
       {
        "id": "330394",
        "name": "Thea Dang",
@@ -865,8 +851,22 @@
        "us": false
       }
      ],
-     "result": "",
-     "win": "",
+     "b": [
+      {
+       "id": "348494",
+       "name": "Mathilde Dahl Plougmann",
+       "club": "Hørsholm",
+       "us": true
+      },
+      {
+       "id": "358680",
+       "name": "Rose Margrethe Neergaard Bjerring",
+       "club": "Værløse",
+       "us": false
+      }
+     ],
+     "result": "15/6,15/13",
+     "win": "a",
      "cls": "U13 A"
     },
     {
@@ -1400,8 +1400,8 @@
      "ev": "Herresingle",
      "round": "Pulje 2",
      "no": "",
-     "time": "2026-12-19T12:20",
-     "when": "lø 19-12-2026 12:20",
+     "time": "",
+     "when": "",
      "a": [
       {
        "id": "352483",
@@ -1419,16 +1419,16 @@
        "us": false
       }
      ],
-     "result": "NKK-Hallen",
-     "win": "",
+     "result": "12/15,15/5,15/6",
+     "win": "a",
      "cls": "U15 A"
     },
     {
      "ev": "Herresingle",
      "round": "Pulje 2",
      "no": "",
-     "time": "2026-12-19T14:00",
-     "when": "lø 19-12-2026 14:00",
+     "time": "",
+     "when": "",
      "a": [
       {
        "id": "352483",
@@ -1446,8 +1446,8 @@
        "us": false
       }
      ],
-     "result": "NKK-Hallen",
-     "win": "",
+     "result": "15/1,15/11",
+     "win": "a",
      "cls": "U15 A"
     },
     {
@@ -1481,8 +1481,8 @@
      "ev": "Herresingle",
      "round": "Pulje 4",
      "no": "",
-     "time": "2026-12-19T13:10",
-     "when": "lø 19-12-2026 13:10",
+     "time": "",
+     "when": "",
      "a": [
       {
        "id": "325718",
@@ -1500,25 +1500,17 @@
        "us": true
       }
      ],
-     "result": "NKK-Hallen",
-     "win": "",
+     "result": "10/15,15/12,15/10",
+     "win": "a",
      "cls": "U15 A"
     },
     {
      "ev": "Herresingle",
      "round": "Pulje 4",
      "no": "",
-     "time": "2026-12-19T14:25",
-     "when": "lø 19-12-2026 14:25",
+     "time": "",
+     "when": "",
      "a": [
-      {
-       "id": "328599",
-       "name": "Carl Roger Mortensen",
-       "club": "Skovshoved",
-       "us": false
-      }
-     ],
-     "b": [
       {
        "id": "320930",
        "name": "Julius Tolsøe",
@@ -1526,8 +1518,16 @@
        "us": true
       }
      ],
-     "result": "NKK-Hallen",
-     "win": "",
+     "b": [
+      {
+       "id": "328599",
+       "name": "Carl Roger Mortensen",
+       "club": "Skovshoved",
+       "us": false
+      }
+     ],
+     "result": "W.O.",
+     "win": "a",
      "cls": "U15 A"
     },
     {
