@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T11:08:28Z",
+ "updated": "2026-12-20T13:12:40Z",
  "club": "1151",
  "tournaments": [
   {
@@ -1276,7 +1276,7 @@
    ],
    "url": "https://www.badmintonplayer.dk/DBF/Turnering/VisResultater/#118651,",
    "regUrl": "https://www.badmintonplayer.dk/DBF/Turnering/DeltagerListe/118651",
-   "program": true,
+   "program": false,
    "players": [
     {
      "id": "324944",
@@ -1284,139 +1284,7 @@
      "cls": "U15 M"
     }
    ],
-   "matches": [
-    {
-     "ev": "Herresingle",
-     "round": "Pulje 6",
-     "no": "",
-     "time": "",
-     "when": "",
-     "a": [
-      {
-       "id": "326824",
-       "name": "Axel Emil Fogelstrøm",
-       "club": "KMB2010",
-       "us": false
-      }
-     ],
-     "b": [
-      {
-       "id": "324944",
-       "name": "August Drescher (Afbud)",
-       "club": "Hørsholm",
-       "us": true
-      }
-     ],
-     "result": "W.O.",
-     "win": "a",
-     "cls": "U15 M"
-    },
-    {
-     "ev": "Herresingle",
-     "round": "Pulje 6",
-     "no": "",
-     "time": "",
-     "when": "",
-     "a": [
-      {
-       "id": "329546",
-       "name": "Emil Astrup Beck",
-       "club": "Odense OBK",
-       "us": false,
-       "seed": "5/8"
-      }
-     ],
-     "b": [
-      {
-       "id": "324944",
-       "name": "August Drescher (Afbud)",
-       "club": "Hørsholm",
-       "us": true
-      }
-     ],
-     "result": "W.O.",
-     "win": "a",
-     "cls": "U15 M"
-    },
-    {
-     "ev": "Herredouble",
-     "round": "Pulje 1",
-     "no": "",
-     "time": "",
-     "when": "",
-     "a": [
-      {
-       "id": "328570",
-       "name": "Alexander Kirk Nielsen",
-       "club": "Badminton Roskilde",
-       "us": false
-      },
-      {
-       "id": "331761",
-       "name": "Emil Liam Madsen",
-       "club": "Solrød Strand",
-       "us": false
-      }
-     ],
-     "b": [
-      {
-       "id": "327293",
-       "name": "Ludvig Alexander Rosager Pedas (Afbud)",
-       "club": "Gladsaxe Søborg",
-       "us": false
-      },
-      {
-       "id": "324944",
-       "name": "August Drescher (Afbud)",
-       "club": "Hørsholm",
-       "us": true
-      }
-     ],
-     "result": "W.O.",
-     "win": "a",
-     "cls": "U15 M"
-    },
-    {
-     "ev": "Herredouble",
-     "round": "Pulje 1",
-     "no": "",
-     "time": "",
-     "when": "",
-     "a": [
-      {
-       "id": "328046",
-       "name": "Daniel Hvidt Mortensen",
-       "club": "Aarhus AB",
-       "us": false,
-       "seed": "1"
-      },
-      {
-       "id": "318375",
-       "name": "Frederik Kragelund Bøgebjerg",
-       "club": "Aarhus AB",
-       "us": false,
-       "seed": "1"
-      }
-     ],
-     "b": [
-      {
-       "id": "327293",
-       "name": "Ludvig Alexander Rosager Pedas (Afbud)",
-       "club": "Gladsaxe Søborg",
-       "us": false
-      },
-      {
-       "id": "324944",
-       "name": "August Drescher (Afbud)",
-       "club": "Hørsholm",
-       "us": true
-      }
-     ],
-     "result": "W.O.",
-     "win": "a",
-     "cls": "U15 M"
-    }
-   ],
+   "matches": [],
    "regs": [
     {
      "ev": "Herresingle",
@@ -1740,9 +1608,23 @@
      "ev": "Herredouble",
      "round": "Pulje 2",
      "no": "",
-     "time": "2026-12-20T13:35",
-     "when": "sø 20-12-2026 13:35",
+     "time": "",
+     "when": "",
      "a": [
+      {
+       "id": "344216",
+       "name": "Albert Brøgger andersen",
+       "club": "Frederiksberg",
+       "us": false
+      },
+      {
+       "id": "330136",
+       "name": "Carl-Emil Ring Norup",
+       "club": "Skovshoved",
+       "us": false
+      }
+     ],
+     "b": [
       {
        "id": "320930",
        "name": "Julius Tolsøe",
@@ -1758,30 +1640,16 @@
        "seed": "2"
       }
      ],
-     "b": [
-      {
-       "id": "330136",
-       "name": "Carl-Emil Ring Norup",
-       "club": "Skovshoved",
-       "us": false
-      },
-      {
-       "id": "344216",
-       "name": "Albert Brøgger andersen",
-       "club": "Frederiksberg",
-       "us": false
-      }
-     ],
-     "result": "NKK-Hallen",
-     "win": "",
+     "result": "15/5,15/11",
+     "win": "a",
      "cls": "U15 A"
     },
     {
      "ev": "Herredouble",
      "round": "Pulje 2",
      "no": "",
-     "time": "2026-12-20T14:00",
-     "when": "sø 20-12-2026 14:00",
+     "time": "",
+     "when": "",
      "a": [
       {
        "id": "320930",
@@ -1812,17 +1680,31 @@
        "us": false
       }
      ],
-     "result": "NKK-Hallen",
-     "win": "",
+     "result": "15/10,15/10",
+     "win": "a",
      "cls": "U15 A"
     },
     {
      "ev": "Herredouble",
      "round": "Pulje 4",
      "no": "",
-     "time": "2026-12-20T12:45",
-     "when": "sø 20-12-2026 12:45",
+     "time": "",
+     "when": "",
      "a": [
+      {
+       "id": "352483",
+       "name": "Birk Lund Dujardin",
+       "club": "Hørsholm",
+       "us": true
+      },
+      {
+       "id": "325718",
+       "name": "Alexander Venø Sørensen",
+       "club": "Humlebæk",
+       "us": false
+      }
+     ],
+     "b": [
       {
        "id": "337336",
        "name": "Yichen Cao",
@@ -1836,22 +1718,8 @@
        "us": false
       }
      ],
-     "b": [
-      {
-       "id": "325718",
-       "name": "Alexander Venø Sørensen",
-       "club": "Humlebæk",
-       "us": false
-      },
-      {
-       "id": "352483",
-       "name": "Birk Lund Dujardin",
-       "club": "Hørsholm",
-       "us": true
-      }
-     ],
-     "result": "NKK-Hallen",
-     "win": "",
+     "result": "15/11,12/15,17/15",
+     "win": "a",
      "cls": "U15 A"
     },
     {
@@ -1888,7 +1756,7 @@
        "us": true
       }
      ],
-     "result": "NKK-Hallen",
+     "result": "Bane 2",
      "win": "",
      "cls": "U15 A"
     }
