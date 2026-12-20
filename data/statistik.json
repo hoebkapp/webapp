@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T07:45:18+00:00",
+ "updated": "2026-12-20T09:00:21+00:00",
  "scriptVersion": "2026-12-15.2",
  "latest": {
   "players": 120,
@@ -7,8 +7,8 @@
   "loggedIn": 170,
   "active7": 45,
   "active30": 99,
-  "followers": 28,
-  "teamFollows": 34,
+  "followers": 29,
+  "teamFollows": 35,
   "tourFollows": 2,
   "pushDevices": 15,
   "pushUsers": 12,
@@ -964,8 +964,8 @@
    "loggedIn": 170,
    "active7": 45,
    "active30": 99,
-   "followers": 28,
-   "teamFollows": 34,
+   "followers": 29,
+   "teamFollows": 35,
    "tourFollows": 2,
    "pushDevices": 15,
    "pushUsers": 12,
