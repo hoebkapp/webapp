@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T20:45:18+00:00",
+ "updated": "2026-12-20T21:00:18+00:00",
  "status": [
   {
    "e": "m:507825",
@@ -1316,6 +1316,13 @@
    "n": "Albert Klint Henneberg",
    "s": "ja",
    "ts": "2026-11-19T06:37:29.550Z"
+  },
+  {
+   "e": "t:2027-01-04:Voksenfjer",
+   "p": "n:annemiek-chall",
+   "n": "Annemiek Chall",
+   "s": "nej",
+   "ts": "2026-12-20T20:51:45.082Z"
   }
  ],
  "lineups": [
