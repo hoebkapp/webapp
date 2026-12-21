@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T19:16:33Z",
+ "updated": "2026-12-21T13:31:19Z",
  "club": "1151",
  "tournaments": [
   {
@@ -10,7 +10,6 @@
    "deadline": "2026-12-03",
    "links": [
     "deltagere",
-    "program",
     "resultater"
    ],
    "classes": [
@@ -35,7 +34,7 @@
      "U11 D"
     ]
    ],
-   "url": "https://www.badmintonplayer.dk/DBF/Turnering/VisResultater/#117606,-8",
+   "url": "https://www.badmintonplayer.dk/DBF/Turnering/VisResultater/#117606,",
    "regUrl": "https://www.badmintonplayer.dk/DBF/Turnering/DeltagerListe/117606",
    "program": true,
    "players": [
@@ -287,7 +286,6 @@
    "deadline": "2026-12-03",
    "links": [
     "deltagere",
-    "program",
     "resultater"
    ],
    "classes": [
@@ -308,7 +306,7 @@
      "U13 D"
     ]
    ],
-   "url": "https://www.badmintonplayer.dk/DBF/Turnering/VisResultater/#118528,-8",
+   "url": "https://www.badmintonplayer.dk/DBF/Turnering/VisResultater/#118528,",
    "regUrl": "https://www.badmintonplayer.dk/DBF/Turnering/DeltagerListe/118528",
    "program": true,
    "players": [
@@ -988,7 +986,7 @@
      "b": [
       {
        "id": "362602",
-       "name": "Marvin Nørmark",
+       "name": "Marvin Nørmark (Afbud)",
        "club": "Hørsholm",
        "us": true
       }
@@ -1014,7 +1012,7 @@
      "b": [
       {
        "id": "362602",
-       "name": "Marvin Nørmark",
+       "name": "Marvin Nørmark (Afbud)",
        "club": "Hørsholm",
        "us": true
       }
@@ -1040,7 +1038,7 @@
      "b": [
       {
        "id": "362602",
-       "name": "Marvin Nørmark",
+       "name": "Marvin Nørmark (Afbud)",
        "club": "Hørsholm",
        "us": true
       }
@@ -1066,7 +1064,7 @@
      "b": [
       {
        "id": "362602",
-       "name": "Marvin Nørmark",
+       "name": "Marvin Nørmark (Afbud)",
        "club": "Hørsholm",
        "us": true
       }
@@ -1092,7 +1090,7 @@
      "b": [
       {
        "id": "362602",
-       "name": "Marvin Nørmark",
+       "name": "Marvin Nørmark (Afbud)",
        "club": "Hørsholm",
        "us": true
       }
@@ -1485,7 +1483,6 @@
    "deadline": "2026-12-03",
    "links": [
     "deltagere",
-    "program",
     "resultater"
    ],
    "classes": [
@@ -1506,7 +1503,7 @@
      "U15 D"
     ]
    ],
-   "url": "https://www.badmintonplayer.dk/DBF/Turnering/VisResultater/#119380,-8",
+   "url": "https://www.badmintonplayer.dk/DBF/Turnering/VisResultater/#119380,",
    "regUrl": "https://www.badmintonplayer.dk/DBF/Turnering/DeltagerListe/119380",
    "program": true,
    "players": [
@@ -2388,7 +2385,7 @@
      "cls": "U15 A"
     }
    ],
-   "regAt": "2026-12-20T11:08:28Z"
+   "regAt": "2026-12-21T13:31:19Z"
   },
   {
    "id": "118506",
@@ -2398,7 +2395,9 @@
    "deadline": "2026-12-10",
    "links": [
     "deltagere",
-    "invitation"
+    "invitation",
+    "program",
+    "resultater"
    ],
    "classes": [
     [
@@ -2418,11 +2417,94 @@
      "SEN D"
     ]
    ],
-   "url": "",
+   "url": "https://www.badmintonplayer.dk/DBF/Turnering/VisResultater/#118506,-8",
    "regUrl": "https://www.badmintonplayer.dk/DBF/Turnering/DeltagerListe/118506",
-   "program": false,
-   "players": [],
-   "matches": [],
+   "program": true,
+   "players": [
+    {
+     "id": "360548",
+     "name": "MUHAMMAD MOHSIN Ali KHAN",
+     "cls": "SEN B"
+    }
+   ],
+   "matches": [
+    {
+     "ev": "Herredouble",
+     "round": "Pulje 4",
+     "no": "",
+     "time": "2026-12-27T14:30",
+     "when": "sø 27-12-2026 14:30",
+     "a": [
+      {
+       "id": "256503",
+       "name": "Vichai Artsilarat",
+       "club": "Humlebæk",
+       "us": false
+      },
+      {
+       "id": "360548",
+       "name": "MUHAMMAD MOHSIN Ali KHAN",
+       "club": "Hørsholm",
+       "us": true
+      }
+     ],
+     "b": [
+      {
+       "id": "266957",
+       "name": "Julius Heering",
+       "club": "Hillerød",
+       "us": false
+      },
+      {
+       "id": "267754",
+       "name": "Magni Alsøe Ravnsborg",
+       "club": "Græsted",
+       "us": false
+      }
+     ],
+     "result": "",
+     "win": "",
+     "cls": "SEN B"
+    },
+    {
+     "ev": "Herredouble",
+     "round": "Pulje 4",
+     "no": "",
+     "time": "2026-12-27T16:30",
+     "when": "sø 27-12-2026 16:30",
+     "a": [
+      {
+       "id": "256503",
+       "name": "Vichai Artsilarat",
+       "club": "Humlebæk",
+       "us": false
+      },
+      {
+       "id": "360548",
+       "name": "MUHAMMAD MOHSIN Ali KHAN",
+       "club": "Hørsholm",
+       "us": true
+      }
+     ],
+     "b": [
+      {
+       "id": "268691",
+       "name": "Lars Aamodt",
+       "club": "Farum",
+       "us": false
+      },
+      {
+       "id": "295481",
+       "name": "Mathias Jensen",
+       "club": "Farum",
+       "us": false
+      }
+     ],
+     "result": "",
+     "win": "",
+     "cls": "SEN B"
+    }
+   ],
    "regs": [
     {
      "ev": "Herredouble",
@@ -2443,7 +2525,7 @@
      "cls": "SEN B"
     }
    ],
-   "regAt": "2026-12-20T11:08:28Z"
+   "regAt": "2026-12-21T13:31:19Z"
   },
   {
    "id": "115769",
@@ -3756,7 +3838,7 @@
      "cls": "U15 B"
     }
    ],
-   "regAt": "2026-12-20T11:08:28Z"
+   "regAt": "2026-12-21T13:31:19Z"
   },
   {
    "id": "117292",
@@ -4566,7 +4648,7 @@
      "cls": "U15 M"
     }
    ],
-   "regAt": "2026-12-20T11:08:28Z"
+   "regAt": "2026-12-21T13:31:19Z"
   }
  ]
 }
