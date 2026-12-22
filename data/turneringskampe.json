@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T12:57:51Z",
+ "updated": "2026-12-22T21:00:47Z",
  "club": "1151",
  "tournaments": [
   {
@@ -2598,6 +2598,11 @@
    "program": true,
    "players": [
     {
+     "id": "365721",
+     "name": "Sylvester Engen Peetz",
+     "cls": "U09 D"
+    },
+    {
      "id": "332881",
      "name": "Agnes Schroller Broerson",
      "cls": "U13 A"
@@ -2644,6 +2649,32 @@
     }
    ],
    "matches": [
+    {
+     "ev": "Single (M/K)",
+     "round": "Pulje 1",
+     "no": "",
+     "time": "2026-12-28T09:00",
+     "when": "ma 28-12-2026 09:00",
+     "a": [
+      {
+       "id": "365721",
+       "name": "Sylvester Engen Peetz",
+       "club": "Hørsholm",
+       "us": true
+      }
+     ],
+     "b": [
+      {
+       "id": "366341",
+       "name": "Hugo Witt Lefevre",
+       "club": "Ringsted",
+       "us": false
+      }
+     ],
+     "result": "Solrød Idrætscenter U9",
+     "win": "",
+     "cls": "U09 D"
+    },
     {
      "ev": "Herresingle",
      "round": "Pulje 3",
@@ -4649,6 +4680,67 @@
     }
    ],
    "regAt": "2026-12-22T12:57:51Z"
+  },
+  {
+   "id": "117777",
+   "name": "Badminton Roskilde",
+   "start": "2027-01-09",
+   "end": "2027-01-10",
+   "deadline": "2026-12-24",
+   "links": [
+    "invitation",
+    "program",
+    "resultater",
+    "tilmelding"
+   ],
+   "classes": [
+    [
+     "117777",
+     "U13 M"
+    ],
+    [
+     "117783",
+     "U15 M"
+    ]
+   ],
+   "url": "https://www.badmintonplayer.dk/DBF/Turnering/VisResultater/#117777,-8",
+   "regUrl": "https://www.badmintonplayer.dk/DBF/Turnering/DeltagerListe/117777",
+   "program": false,
+   "players": [],
+   "matches": [],
+   "regs": [
+    {
+     "ev": "Herresingle",
+     "players": [
+      {
+       "id": "334106",
+       "name": "Malthe Larsen",
+       "club": "Hørsholm",
+       "us": true
+      }
+     ],
+     "cls": "U15 M"
+    },
+    {
+     "ev": "Mixdouble",
+     "players": [
+      {
+       "id": "329183",
+       "name": "Leonora Birkelund",
+       "club": "Badminton Roskilde",
+       "us": false
+      },
+      {
+       "id": "334106",
+       "name": "Malthe Larsen",
+       "club": "Hørsholm",
+       "us": true
+      }
+     ],
+     "cls": "U15 M"
+    }
+   ],
+   "regAt": "2026-12-22T21:00:47Z"
   }
  ]
 }
