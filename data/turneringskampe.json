@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T12:40:34Z",
+ "updated": "2026-12-23T20:53:18Z",
  "club": "1151",
  "tournaments": [
   {
@@ -4722,6 +4722,54 @@
      "cls": "U15 M"
     },
     {
+     "ev": "Herresingle",
+     "players": [
+      {
+       "id": "324944",
+       "name": "August Drescher",
+       "club": "Hørsholm",
+       "us": true
+      }
+     ],
+     "cls": "U15 M"
+    },
+    {
+     "ev": "Herredouble",
+     "players": [
+      {
+       "id": "320930",
+       "name": "Julius Tolsøe",
+       "club": "Hørsholm",
+       "us": true
+      },
+      {
+       "id": "324944",
+       "name": "August Drescher",
+       "club": "Hørsholm",
+       "us": true
+      }
+     ],
+     "cls": "U15 M"
+    },
+    {
+     "ev": "Damedouble",
+     "players": [
+      {
+       "id": "337844",
+       "name": "Ellen Krogh-Larsen",
+       "club": "Hørsholm",
+       "us": true
+      },
+      {
+       "id": "319935",
+       "name": "Jasmina Phakinee Sorheng",
+       "club": "Værløse",
+       "us": false
+      }
+     ],
+     "cls": "U15 M"
+    },
+    {
      "ev": "Mixdouble",
      "players": [
       {
@@ -4738,9 +4786,27 @@
       }
      ],
      "cls": "U15 M"
+    },
+    {
+     "ev": "Mixdouble",
+     "players": [
+      {
+       "id": "319935",
+       "name": "Jasmina Phakinee Sorheng",
+       "club": "Værløse",
+       "us": false
+      },
+      {
+       "id": "320930",
+       "name": "Julius Tolsøe",
+       "club": "Hørsholm",
+       "us": true
+      }
+     ],
+     "cls": "U15 M"
     }
    ],
-   "regAt": "2026-12-22T21:00:47Z"
+   "regAt": "2026-12-23T20:53:18Z"
   }
  ]
 }
