@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T10:30:21+00:00",
+ "updated": "2026-12-27T10:45:14+00:00",
  "status": [
   {
    "e": "m:507825",
@@ -1318,11 +1318,46 @@
    "ts": "2026-11-19T06:37:29.550Z"
   },
   {
+   "e": "t:2027-01-04:Ungdom:Bredde 3",
+   "p": "n:albert-klint-henneberg",
+   "n": "Albert Klint Henneberg",
+   "s": "ja",
+   "ts": "2026-12-27T10:37:22.179Z"
+  },
+  {
    "e": "t:2027-01-04:Voksenfjer",
    "p": "n:annemiek-chall",
    "n": "Annemiek Chall",
    "s": "nej",
    "ts": "2026-12-20T20:51:45.082Z"
+  },
+  {
+   "e": "t:2027-01-08:Ungdom:Bredde 3",
+   "p": "n:albert-klint-henneberg",
+   "n": "Albert Klint Henneberg",
+   "s": "ja",
+   "ts": "2026-12-27T10:37:24.242Z"
+  },
+  {
+   "e": "t:2027-01-11:Ungdom:Bredde 3",
+   "p": "n:albert-klint-henneberg",
+   "n": "Albert Klint Henneberg",
+   "s": "ja",
+   "ts": "2026-12-27T10:37:26.190Z"
+  },
+  {
+   "e": "t:2027-01-15:Ungdom:Bredde 3",
+   "p": "n:albert-klint-henneberg",
+   "n": "Albert Klint Henneberg",
+   "s": "ja",
+   "ts": "2026-12-27T10:37:28.777Z"
+  },
+  {
+   "e": "t:2027-01-18:Ungdom:Bredde 3",
+   "p": "n:albert-klint-henneberg",
+   "n": "Albert Klint Henneberg",
+   "s": "ja",
+   "ts": "2026-12-27T10:37:29.648Z"
   }
  ],
  "lineups": [
