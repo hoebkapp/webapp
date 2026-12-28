@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T15:30:19+00:00",
+ "updated": "2026-12-28T15:45:17+00:00",
  "status": [
   {
    "e": "m:507825",
@@ -210,6 +210,34 @@
    "n": "MUHAMMAD MOHSIN Ali KHAN",
    "s": "ja",
    "ts": "2026-11-16T19:33:26.905Z"
+  },
+  {
+   "e": "m:510468",
+   "p": "339512",
+   "n": "Anders Franck Berger Christensen",
+   "s": "ja",
+   "ts": "2026-12-28T15:34:34.002Z"
+  },
+  {
+   "e": "m:510470",
+   "p": "339512",
+   "n": "Anders Franck Berger Christensen",
+   "s": "nej",
+   "ts": "2026-12-28T15:35:03.754Z"
+  },
+  {
+   "e": "m:510472",
+   "p": "339512",
+   "n": "Anders Franck Berger Christensen",
+   "s": "ja",
+   "ts": "2026-12-28T15:35:10.993Z"
+  },
+  {
+   "e": "m:510475",
+   "p": "339512",
+   "n": "Anders Franck Berger Christensen",
+   "s": "ja",
+   "ts": "2026-12-28T15:35:26.671Z"
   },
   {
    "e": "m:512945",
@@ -1323,6 +1351,13 @@
    "n": "Albert Klint Henneberg",
    "s": "ja",
    "ts": "2026-12-27T10:37:22.179Z"
+  },
+  {
+   "e": "t:2027-01-04:Voksenfjer",
+   "p": "339512",
+   "n": "Anders Franck Berger Christensen",
+   "s": "ja",
+   "ts": "2026-12-28T15:32:34.819Z"
   },
   {
    "e": "t:2027-01-04:Voksenfjer",
