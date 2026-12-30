@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T20:50:55Z",
+ "updated": "2026-12-30T21:39:56Z",
  "club": "1151",
  "tournaments": [
   {
@@ -10,8 +10,6 @@
    "deadline": "2026-12-10",
    "links": [
     "deltagere",
-    "invitation",
-    "program",
     "resultater"
    ],
    "classes": [
@@ -48,7 +46,7 @@
      "U15 D"
     ]
    ],
-   "url": "https://www.badmintonplayer.dk/DBF/Turnering/VisResultater/#115827,-8",
+   "url": "https://www.badmintonplayer.dk/DBF/Turnering/VisResultater/#115827,",
    "regUrl": "https://www.badmintonplayer.dk/DBF/Turnering/DeltagerListe/115827",
    "program": true,
    "players": [
@@ -295,8 +293,6 @@
    "deadline": "2026-12-10",
    "links": [
     "deltagere",
-    "invitation",
-    "program",
     "resultater"
    ],
    "classes": [
@@ -317,7 +313,7 @@
      "SEN D"
     ]
    ],
-   "url": "https://www.badmintonplayer.dk/DBF/Turnering/VisResultater/#118506,-8",
+   "url": "https://www.badmintonplayer.dk/DBF/Turnering/VisResultater/#118506,",
    "regUrl": "https://www.badmintonplayer.dk/DBF/Turnering/DeltagerListe/118506",
    "program": true,
    "players": [
@@ -435,7 +431,6 @@
    "deadline": "2026-12-10",
    "links": [
     "deltagere",
-    "invitation",
     "program",
     "resultater"
    ],
@@ -553,8 +548,8 @@
      "ev": "Single (M/K)",
      "round": "Pulje 1",
      "no": "",
-     "time": "2026-12-28T09:00",
-     "when": "ma 28-12-2026 09:00",
+     "time": "",
+     "when": "",
      "a": [
       {
        "id": "365721",
@@ -571,16 +566,94 @@
        "us": false
       }
      ],
-     "result": "Solrød Idrætscenter U9",
-     "win": "",
+     "result": "15/2,15/9",
+     "win": "a",
+     "cls": "U09 D"
+    },
+    {
+     "ev": "Single (M/K)",
+     "round": "Pulje 1",
+     "no": "",
+     "time": "",
+     "when": "",
+     "a": [
+      {
+       "id": "365721",
+       "name": "Sylvester Engen Peetz",
+       "club": "Hørsholm",
+       "us": true
+      }
+     ],
+     "b": [
+      {
+       "id": "367047",
+       "name": "Walther West Rohden",
+       "club": "Skovshoved",
+       "us": false
+      }
+     ],
+     "result": "15/11,15/9",
+     "win": "a",
+     "cls": "U09 D"
+    },
+    {
+     "ev": "Single (M/K)",
+     "round": "Pulje 1",
+     "no": "",
+     "time": "",
+     "when": "",
+     "a": [
+      {
+       "id": "365721",
+       "name": "Sylvester Engen Peetz",
+       "club": "Hørsholm",
+       "us": true
+      }
+     ],
+     "b": [
+      {
+       "id": "360007",
+       "name": "Noah Forum",
+       "club": "Lillerød",
+       "us": false
+      }
+     ],
+     "result": "9/15,15/7,17/15",
+     "win": "a",
+     "cls": "U09 D"
+    },
+    {
+     "ev": "Single (M/K)",
+     "round": "Pulje 1",
+     "no": "",
+     "time": "",
+     "when": "",
+     "a": [
+      {
+       "id": "366370",
+       "name": "Oliver Møller Aarestrup",
+       "club": "Dragør",
+       "us": false
+      }
+     ],
+     "b": [
+      {
+       "id": "365721",
+       "name": "Sylvester Engen Peetz",
+       "club": "Hørsholm",
+       "us": true
+      }
+     ],
+     "result": "15/8,15/6",
+     "win": "a",
      "cls": "U09 D"
     },
     {
      "ev": "Herresingle",
      "round": "Pulje 3",
      "no": "",
-     "time": "2026-12-29T09:00",
-     "when": "ti 29-12-2026 09:00",
+     "time": "",
+     "when": "",
      "a": [
       {
        "id": "344177",
@@ -592,21 +665,21 @@
      "b": [
       {
        "id": "358591",
-       "name": "Bertil Emil Bæhrenz Peetz",
+       "name": "Bertil Emil Bæhrenz Peetz (Afbud)",
        "club": "Hørsholm",
        "us": true
       }
      ],
-     "result": "Solrød Idrætscenter",
-     "win": "",
+     "result": "W.O.",
+     "win": "a",
      "cls": "U13 A"
     },
     {
      "ev": "Herresingle",
      "round": "Pulje 3",
      "no": "",
-     "time": "2026-12-29T10:30",
-     "when": "ti 29-12-2026 10:30",
+     "time": "",
+     "when": "",
      "a": [
       {
        "id": "338696",
@@ -619,21 +692,21 @@
      "b": [
       {
        "id": "358591",
-       "name": "Bertil Emil Bæhrenz Peetz",
+       "name": "Bertil Emil Bæhrenz Peetz (Afbud)",
        "club": "Hørsholm",
        "us": true
       }
      ],
-     "result": "Solrød Idrætscenter",
-     "win": "",
+     "result": "W.O.",
+     "win": "a",
      "cls": "U13 A"
     },
     {
      "ev": "Damesingle",
      "round": "Pulje 5",
      "no": "",
-     "time": "2026-12-29T12:00",
-     "when": "ti 29-12-2026 12:00",
+     "time": "",
+     "when": "",
      "a": [
       {
        "id": "346148",
@@ -651,16 +724,16 @@
        "us": true
       }
      ],
-     "result": "Solrød Idrætscenter",
-     "win": "",
+     "result": "15/12,15/12",
+     "win": "a",
      "cls": "U13 A"
     },
     {
      "ev": "Damesingle",
      "round": "Pulje 5",
      "no": "",
-     "time": "2026-12-29T13:30",
-     "when": "ti 29-12-2026 13:30",
+     "time": "",
+     "when": "",
      "a": [
       {
        "id": "341745",
@@ -677,25 +750,17 @@
        "us": true
       }
      ],
-     "result": "Solrød Idrætscenter",
-     "win": "",
+     "result": "16/14,15/8",
+     "win": "a",
      "cls": "U13 A"
     },
     {
      "ev": "Damesingle",
      "round": "Pulje 5",
      "no": "",
-     "time": "2026-12-29T15:00",
-     "when": "ti 29-12-2026 15:00",
+     "time": "",
+     "when": "",
      "a": [
-      {
-       "id": "340216",
-       "name": "Emilia Eskildsen",
-       "club": "Odense OBK",
-       "us": false
-      }
-     ],
-     "b": [
       {
        "id": "332881",
        "name": "Agnes Schroller Broerson",
@@ -703,25 +768,25 @@
        "us": true
       }
      ],
-     "result": "Solrød Idrætscenter",
-     "win": "",
+     "b": [
+      {
+       "id": "340216",
+       "name": "Emilia Eskildsen",
+       "club": "Odense OBK",
+       "us": false
+      }
+     ],
+     "result": "15/11,15/5",
+     "win": "a",
      "cls": "U13 A"
     },
     {
      "ev": "Damesingle",
      "round": "Pulje 8",
      "no": "",
-     "time": "2026-12-29T12:00",
-     "when": "ti 29-12-2026 12:00",
+     "time": "",
+     "when": "",
      "a": [
-      {
-       "id": "335589",
-       "name": "Ellen Sams Riemer",
-       "club": "Hørsholm",
-       "us": true
-      }
-     ],
-     "b": [
       {
        "id": "352233",
        "name": "Martha Højrup Hartvig",
@@ -729,16 +794,24 @@
        "us": false
       }
      ],
-     "result": "Solrød Idrætscenter",
-     "win": "",
+     "b": [
+      {
+       "id": "335589",
+       "name": "Ellen Sams Riemer",
+       "club": "Hørsholm",
+       "us": true
+      }
+     ],
+     "result": "15/6,15/5",
+     "win": "a",
      "cls": "U13 A"
     },
     {
      "ev": "Damesingle",
      "round": "Pulje 8",
      "no": "",
-     "time": "2026-12-29T13:30",
-     "when": "ti 29-12-2026 13:30",
+     "time": "",
+     "when": "",
      "a": [
       {
        "id": "330394",
@@ -756,16 +829,16 @@
        "us": true
       }
      ],
-     "result": "Solrød Idrætscenter",
-     "win": "",
+     "result": "15/12,15/7",
+     "win": "a",
      "cls": "U13 A"
     },
     {
      "ev": "Damesingle",
      "round": "Pulje 8",
      "no": "",
-     "time": "2026-12-29T15:00",
-     "when": "ti 29-12-2026 15:00",
+     "time": "",
+     "when": "",
      "a": [
       {
        "id": "335589",
@@ -777,60 +850,74 @@
      "b": [
       {
        "id": "346156",
-       "name": "Mille Kock Grove",
+       "name": "Mille Kock Grove (Afbud)",
        "club": "Gentofte",
        "us": false
       }
      ],
-     "result": "Solrød Idrætscenter",
-     "win": "",
+     "result": "W.O.",
+     "win": "a",
      "cls": "U13 A"
     },
     {
      "ev": "Damedouble",
      "round": "Pulje 1",
      "no": "",
-     "time": "2026-12-29T09:00",
-     "when": "ti 29-12-2026 09:00",
+     "time": "",
+     "when": "",
      "a": [
       {
-       "id": "332881",
-       "name": "Agnes Schroller Broerson",
+       "id": "335589",
+       "name": "Ellen Sams Riemer",
        "club": "Hørsholm",
        "us": true
       },
       {
-       "id": "335589",
-       "name": "Ellen Sams Riemer",
+       "id": "332881",
+       "name": "Agnes Schroller Broerson",
        "club": "Hørsholm",
        "us": true
       }
      ],
      "b": [
       {
-       "id": "343822",
-       "name": "Emma Hunt Løth",
-       "club": "Lillerød",
-       "us": false
-      },
-      {
        "id": "352233",
        "name": "Martha Højrup Hartvig",
        "club": "Farum",
        "us": false
+      },
+      {
+       "id": "343822",
+       "name": "Emma Hunt Løth",
+       "club": "Lillerød",
+       "us": false
       }
      ],
-     "result": "Solrød Idrætscenter",
-     "win": "",
+     "result": "13/15,15/10,15/13",
+     "win": "a",
      "cls": "U13 A"
     },
     {
      "ev": "Damedouble",
      "round": "Pulje 1",
      "no": "",
-     "time": "2026-12-29T10:00",
-     "when": "ti 29-12-2026 10:00",
+     "time": "",
+     "when": "",
      "a": [
+      {
+       "id": "335589",
+       "name": "Ellen Sams Riemer",
+       "club": "Hørsholm",
+       "us": true
+      },
+      {
+       "id": "332881",
+       "name": "Agnes Schroller Broerson",
+       "club": "Hørsholm",
+       "us": true
+      }
+     ],
+     "b": [
       {
        "id": "330394",
        "name": "Thea Dang (Afbud)",
@@ -846,68 +933,138 @@
        "seed": "1"
       }
      ],
-     "b": [
-      {
-       "id": "332881",
-       "name": "Agnes Schroller Broerson",
-       "club": "Hørsholm",
-       "us": true
-      },
-      {
-       "id": "335589",
-       "name": "Ellen Sams Riemer",
-       "club": "Hørsholm",
-       "us": true
-      }
-     ],
-     "result": "Solrød Idrætscenter",
-     "win": "",
+     "result": "W.O.",
+     "win": "a",
      "cls": "U13 A"
     },
     {
      "ev": "Damedouble",
      "round": "Pulje 1",
      "no": "",
-     "time": "2026-12-29T11:00",
-     "when": "ti 29-12-2026 11:00",
+     "time": "",
+     "when": "",
      "a": [
-      {
-       "id": "332881",
-       "name": "Agnes Schroller Broerson",
-       "club": "Hørsholm",
-       "us": true
-      },
-      {
-       "id": "335589",
-       "name": "Ellen Sams Riemer",
-       "club": "Hørsholm",
-       "us": true
-      }
-     ],
-     "b": [
-      {
-       "id": "342036",
-       "name": "Siena Zenteno",
-       "club": "Solrød Strand",
-       "us": false
-      },
       {
        "id": "343416",
        "name": "Agnes Ebbekær Samuelsen",
        "club": "Badminton Roskilde",
        "us": false
+      },
+      {
+       "id": "342036",
+       "name": "Siena Zenteno",
+       "club": "Solrød Strand",
+       "us": false
       }
      ],
-     "result": "Solrød Idrætscenter",
-     "win": "",
+     "b": [
+      {
+       "id": "335589",
+       "name": "Ellen Sams Riemer",
+       "club": "Hørsholm",
+       "us": true
+      },
+      {
+       "id": "332881",
+       "name": "Agnes Schroller Broerson",
+       "club": "Hørsholm",
+       "us": true
+      }
+     ],
+     "result": "15/12,15/7",
+     "win": "a",
      "cls": "U13 A"
+    },
+    {
+     "ev": "Herresingle",
+     "round": "Finale",
+     "no": "3030",
+     "time": "",
+     "when": "",
+     "a": [
+      {
+       "id": "357320",
+       "name": "Sebastian Feodor Nilsson",
+       "club": "Hørsholm",
+       "us": true,
+       "seed": "1"
+      }
+     ],
+     "b": [
+      {
+       "id": "350772",
+       "name": "Vilfred Dichmann",
+       "club": "Lyngby",
+       "us": false,
+       "seed": "5/8"
+      }
+     ],
+     "result": "15/10,15/9",
+     "win": "a",
+     "cls": "U13 B"
+    },
+    {
+     "ev": "Herresingle",
+     "round": "Semifinaler",
+     "no": "3031",
+     "time": "",
+     "when": "",
+     "a": [
+      {
+       "id": "357320",
+       "name": "Sebastian Feodor Nilsson",
+       "club": "Hørsholm",
+       "us": true,
+       "seed": "1"
+      }
+     ],
+     "b": [
+      {
+       "id": "335665",
+       "name": "Victor Ritter",
+       "club": "Farum",
+       "us": false,
+       "seed": "5/8"
+      }
+     ],
+     "result": "15/9,15/11",
+     "win": "a",
+     "cls": "U13 B"
+    },
+    {
+     "ev": "Herresingle",
+     "round": "Kvartfinaler",
+     "no": "3033",
+     "time": "",
+     "when": "",
+     "a": [
+      {
+       "id": "357320",
+       "name": "Sebastian Feodor Nilsson",
+       "club": "Hørsholm",
+       "us": true,
+       "seed": "1"
+      }
+     ],
+     "b": [
+      {
+       "id": "336174",
+       "name": "Otto Bechshøft",
+       "club": "Hillerød",
+       "us": false,
+       "seed": "5/8"
+      }
+     ],
+     "result": "15/12,15/9",
+     "win": "a",
+     "cls": "U13 B"
     },
     {
      "ev": "Herresingle",
      "round": "Pulje 1",
      "no": "",
-     "time": "2026-12-29T12:00",
-     "when": "ti 29-12-2026 12:00",
+     "time": "",
+     "when": "",
      "a": [
       {
        "id": "357320",
@@ -925,16 +1082,16 @@
        "us": false
       }
      ],
-     "result": "Solrød Idrætscenter",
-     "win": "",
+     "result": "15/2,15/6",
+     "win": "a",
      "cls": "U13 B"
     },
     {
      "ev": "Herresingle",
      "round": "Pulje 1",
      "no": "",
-     "time": "2026-12-29T13:30",
-     "when": "ti 29-12-2026 13:30",
+     "time": "",
+     "when": "",
      "a": [
       {
        "id": "357320",
@@ -952,16 +1109,16 @@
        "us": false
       }
      ],
-     "result": "Solrød Idrætscenter",
-     "win": "",
+     "result": "15/7,15/2",
+     "win": "a",
      "cls": "U13 B"
     },
     {
      "ev": "Herresingle",
      "round": "Pulje 1",
      "no": "",
-     "time": "2026-12-29T15:00",
-     "when": "ti 29-12-2026 15:00",
+     "time": "",
+     "when": "",
      "a": [
       {
        "id": "357320",
@@ -979,17 +1136,71 @@
        "us": false
       }
      ],
-     "result": "Solrød Idrætscenter",
-     "win": "",
+     "result": "15/4,15/6",
+     "win": "a",
+     "cls": "U13 B"
+    },
+    {
+     "ev": "Herredouble",
+     "round": "Finale",
+     "no": "2792",
+     "time": "",
+     "when": "",
+     "a": [
+      {
+       "id": "357320",
+       "name": "Sebastian Feodor Nilsson",
+       "club": "Hørsholm",
+       "us": true
+      },
+      {
+       "id": "352443",
+       "name": "Anton Kromann-Bach",
+       "club": "Hørsholm",
+       "us": true
+      }
+     ],
+     "b": [
+      {
+       "id": "336174",
+       "name": "Otto Bechshøft",
+       "club": "Hillerød",
+       "us": false,
+       "seed": "1"
+      },
+      {
+       "id": "336176",
+       "name": "Vincent Rohde",
+       "club": "Hillerød",
+       "us": false,
+       "seed": "1"
+      }
+     ],
+     "result": "15/9,15/9",
+     "win": "a",
      "cls": "U13 B"
     },
     {
      "ev": "Herredouble",
      "round": "Pulje 2",
      "no": "",
-     "time": "2026-12-29T09:30",
-     "when": "ti 29-12-2026 09:30",
+     "time": "",
+     "when": "",
      "a": [
+      {
+       "id": "357320",
+       "name": "Sebastian Feodor Nilsson",
+       "club": "Hørsholm",
+       "us": true
+      },
+      {
+       "id": "352443",
+       "name": "Anton Kromann-Bach",
+       "club": "Hørsholm",
+       "us": true
+      }
+     ],
+     "b": [
       {
        "id": "355154",
        "name": "Alexander Hansen Kirschberg",
@@ -1003,40 +1214,26 @@
        "us": false
       }
      ],
-     "b": [
-      {
-       "id": "352443",
-       "name": "Anton Kromann-Bach",
-       "club": "Hørsholm",
-       "us": true
-      },
-      {
-       "id": "357320",
-       "name": "Sebastian Feodor Nilsson",
-       "club": "Hørsholm",
-       "us": true
-      }
-     ],
-     "result": "Solrød Idrætscenter",
-     "win": "",
+     "result": "15/8,15/13",
+     "win": "a",
      "cls": "U13 B"
     },
     {
      "ev": "Herredouble",
      "round": "Pulje 2",
      "no": "",
-     "time": "2026-12-29T10:00",
-     "when": "ti 29-12-2026 10:00",
+     "time": "",
+     "when": "",
      "a": [
       {
-       "id": "352443",
-       "name": "Anton Kromann-Bach",
+       "id": "357320",
+       "name": "Sebastian Feodor Nilsson",
        "club": "Hørsholm",
        "us": true
       },
       {
-       "id": "357320",
-       "name": "Sebastian Feodor Nilsson",
+       "id": "352443",
+       "name": "Anton Kromann-Bach",
        "club": "Hørsholm",
        "us": true
       }
@@ -1055,56 +1252,108 @@
        "us": false
       }
      ],
-     "result": "Solrød Idrætscenter",
-     "win": "",
+     "result": "15/8,15/11",
+     "win": "a",
      "cls": "U13 B"
     },
     {
      "ev": "Herredouble",
      "round": "Pulje 2",
      "no": "",
-     "time": "2026-12-29T11:00",
-     "when": "ti 29-12-2026 11:00",
+     "time": "",
+     "when": "",
      "a": [
       {
-       "id": "346231",
-       "name": "Philip Sahlberg",
-       "club": "Lyngby",
-       "us": false,
-       "seed": "2"
+       "id": "357320",
+       "name": "Sebastian Feodor Nilsson",
+       "club": "Hørsholm",
+       "us": true
       },
+      {
+       "id": "352443",
+       "name": "Anton Kromann-Bach",
+       "club": "Hørsholm",
+       "us": true
+      }
+     ],
+     "b": [
       {
        "id": "350772",
        "name": "Vilfred Dichmann",
        "club": "Lyngby",
        "us": false,
        "seed": "2"
+      },
+      {
+       "id": "346231",
+       "name": "Philip Sahlberg",
+       "club": "Lyngby",
+       "us": false,
+       "seed": "2"
+      }
+     ],
+     "result": "15/8,15/11",
+     "win": "a",
+     "cls": "U13 B"
+    },
+    {
+     "ev": "Herresingle",
+     "round": "Finale",
+     "no": "2708",
+     "time": "",
+     "when": "",
+     "a": [
+      {
+       "id": "362187",
+       "name": "Max van Daalen",
+       "club": "Hørsholm",
+       "us": true
       }
      ],
      "b": [
       {
-       "id": "352443",
-       "name": "Anton Kromann-Bach",
-       "club": "Hørsholm",
-       "us": true
-      },
+       "id": "352845",
+       "name": "Elliot Fyrst",
+       "club": "Frederikssund",
+       "us": false
+      }
+     ],
+     "result": "11/15,15/11,15/9",
+     "win": "a",
+     "cls": "U13 C"
+    },
+    {
+     "ev": "Herresingle",
+     "round": "Semifinaler",
+     "no": "2709",
+     "time": "",
+     "when": "",
+     "a": [
       {
-       "id": "357320",
-       "name": "Sebastian Feodor Nilsson",
+       "id": "362187",
+       "name": "Max van Daalen",
        "club": "Hørsholm",
        "us": true
       }
      ],
-     "result": "Solrød Idrætscenter",
-     "win": "",
-     "cls": "U13 B"
+     "b": [
+      {
+       "id": "357763",
+       "name": "Emil Mikkelsen",
+       "club": "Badminton Roskilde",
+       "us": false
+      }
+     ],
+     "result": "15/10,13/15,15/10",
+     "win": "a",
+     "cls": "U13 C"
     },
     {
      "ev": "Herresingle",
      "round": "Pulje 1",
      "no": "",
-     "time": "2026-12-29T09:30",
-     "when": "ti 29-12-2026 09:30",
+     "time": "",
+     "when": "",
      "a": [
       {
        "id": "362187",
@@ -1121,17 +1370,25 @@
        "us": false
       }
      ],
-     "result": "Solrød Idrætscenter",
-     "win": "",
+     "result": "8/15,15/12,15/8",
+     "win": "a",
      "cls": "U13 C"
     },
     {
      "ev": "Herresingle",
      "round": "Pulje 1",
      "no": "",
-     "time": "2026-12-29T11:30",
-     "when": "ti 29-12-2026 11:30",
+     "time": "",
+     "when": "",
      "a": [
+      {
+       "id": "362187",
+       "name": "Max van Daalen",
+       "club": "Hørsholm",
+       "us": true
+      }
+     ],
+     "b": [
       {
        "id": "355847",
        "name": "Alexander Crone",
@@ -1140,7 +1397,17 @@
        "seed": "1"
       }
      ],
-     "b": [
+     "result": "15/11,15/6",
+     "win": "a",
+     "cls": "U13 C"
+    },
+    {
+     "ev": "Herresingle",
+     "round": "Pulje 1",
+     "no": "",
+     "time": "",
+     "when": "",
+     "a": [
       {
        "id": "362187",
        "name": "Max van Daalen",
@@ -1148,17 +1415,7 @@
        "us": true
       }
      ],
-     "result": "Solrød Idrætscenter",
-     "win": "",
-     "cls": "U13 C"
-    },
-    {
-     "ev": "Herresingle",
-     "round": "Pulje 1",
-     "no": "",
-     "time": "2026-12-29T12:30",
-     "when": "ti 29-12-2026 12:30",
-     "a": [
+     "b": [
       {
        "id": "359497",
        "name": "Visti Skive-Thorsen",
@@ -1166,24 +1423,16 @@
        "us": false
       }
      ],
-     "b": [
-      {
-       "id": "362187",
-       "name": "Max van Daalen",
-       "club": "Hørsholm",
-       "us": true
-      }
-     ],
-     "result": "Solrød Idrætscenter",
-     "win": "",
+     "result": "15/5,15/5",
+     "win": "a",
      "cls": "U13 C"
     },
     {
      "ev": "Herresingle",
      "round": "Pulje 1",
      "no": "",
-     "time": "2026-12-30T09:00",
-     "when": "on 30-12-2026 09:00",
+     "time": "",
+     "when": "",
      "a": [
       {
        "id": "336397",
@@ -1201,25 +1450,17 @@
        "us": true
       }
      ],
-     "result": "Solrød Idrætscenter",
-     "win": "",
+     "result": "15/12,14/16,16/14",
+     "win": "a",
      "cls": "U15 A"
     },
     {
      "ev": "Herresingle",
      "round": "Pulje 1",
      "no": "",
-     "time": "2026-12-30T09:30",
-     "when": "on 30-12-2026 09:30",
+     "time": "",
+     "when": "",
      "a": [
-      {
-       "id": "332673",
-       "name": "Bastian Bæk-Sørensen",
-       "club": "Værløse",
-       "us": false
-      }
-     ],
-     "b": [
       {
        "id": "320930",
        "name": "Julius Tolsøe",
@@ -1227,17 +1468,33 @@
        "us": true
       }
      ],
-     "result": "Solrød Idrætscenter",
-     "win": "",
+     "b": [
+      {
+       "id": "332673",
+       "name": "Bastian Bæk-Sørensen (Afbud)",
+       "club": "Værløse",
+       "us": false
+      }
+     ],
+     "result": "W.O.",
+     "win": "a",
      "cls": "U15 A"
     },
     {
      "ev": "Herresingle",
      "round": "Pulje 1",
      "no": "",
-     "time": "2026-12-30T10:30",
-     "when": "on 30-12-2026 10:30",
+     "time": "",
+     "when": "",
      "a": [
+      {
+       "id": "320930",
+       "name": "Julius Tolsøe",
+       "club": "Hørsholm",
+       "us": true
+      }
+     ],
+     "b": [
       {
        "id": "323361",
        "name": "Sander Skov",
@@ -1245,24 +1502,16 @@
        "us": false
       }
      ],
-     "b": [
-      {
-       "id": "320930",
-       "name": "Julius Tolsøe",
-       "club": "Hørsholm",
-       "us": true
-      }
-     ],
-     "result": "Solrød Idrætscenter",
-     "win": "",
+     "result": "15/9,15/13",
+     "win": "a",
      "cls": "U15 A"
     },
     {
      "ev": "Herresingle",
      "round": "Pulje 2",
      "no": "",
-     "time": "2026-12-30T10:00",
-     "when": "on 30-12-2026 10:00",
+     "time": "",
+     "when": "",
      "a": [
       {
        "id": "352483",
@@ -1280,26 +1529,17 @@
        "us": false
       }
      ],
-     "result": "Solrød Idrætscenter",
-     "win": "",
+     "result": "15/11,15/11",
+     "win": "a",
      "cls": "U15 A"
     },
     {
      "ev": "Herresingle",
      "round": "Pulje 2",
      "no": "",
-     "time": "2026-12-30T10:30",
-     "when": "on 30-12-2026 10:30",
+     "time": "",
+     "when": "",
      "a": [
-      {
-       "id": "352483",
-       "name": "Birk Lund Dujardin",
-       "club": "Hørsholm",
-       "us": true,
-       "seed": "2"
-      }
-     ],
-     "b": [
       {
        "id": "327226",
        "name": "Milo Bastegaard",
@@ -1307,16 +1547,25 @@
        "us": false
       }
      ],
-     "result": "Solrød Idrætscenter",
-     "win": "",
+     "b": [
+      {
+       "id": "352483",
+       "name": "Birk Lund Dujardin",
+       "club": "Hørsholm",
+       "us": true,
+       "seed": "2"
+      }
+     ],
+     "result": "15/11,15/8",
+     "win": "a",
      "cls": "U15 A"
     },
     {
      "ev": "Herredouble",
-     "round": "Pulje 1",
-     "no": "",
-     "time": "2026-12-30T12:00",
-     "when": "on 30-12-2026 12:00",
+     "round": "Finale",
+     "no": "1163",
+     "time": "",
+     "when": "",
      "a": [
       {
        "id": "320930",
@@ -1335,28 +1584,70 @@
      ],
      "b": [
       {
-       "id": "325718",
-       "name": "Alexander Venø Sørensen",
-       "club": "Humlebæk",
-       "us": false
+       "id": "330650",
+       "name": "Benjamin Hinge Carlsson",
+       "club": "Gladsaxe Søborg",
+       "us": false,
+       "seed": "2"
       },
+      {
+       "id": "326888",
+       "name": "Buster Nygaard Bilenberg",
+       "club": "Valby BC",
+       "us": false,
+       "seed": "2"
+      }
+     ],
+     "result": "15/6,15/10",
+     "win": "a",
+     "cls": "U15 A"
+    },
+    {
+     "ev": "Herredouble",
+     "round": "Pulje 1",
+     "no": "",
+     "time": "",
+     "when": "",
+     "a": [
+      {
+       "id": "320930",
+       "name": "Julius Tolsøe",
+       "club": "Hørsholm",
+       "us": true,
+       "seed": "1"
+      },
+      {
+       "id": "332900",
+       "name": "Malthe Wetke F. Hallgren",
+       "club": "Værløse",
+       "us": false,
+       "seed": "1"
+      }
+     ],
+     "b": [
       {
        "id": "352483",
        "name": "Birk Lund Dujardin",
        "club": "Hørsholm",
        "us": true
+      },
+      {
+       "id": "325718",
+       "name": "Alexander Venø Sørensen",
+       "club": "Humlebæk",
+       "us": false
       }
      ],
-     "result": "Solrød Idrætscenter",
-     "win": "",
+     "result": "15/11,15/12",
+     "win": "a",
      "cls": "U15 A"
     },
     {
      "ev": "Herredouble",
      "round": "Pulje 1",
      "no": "",
-     "time": "2026-12-30T13:00",
-     "when": "on 30-12-2026 13:00",
+     "time": "",
+     "when": "",
      "a": [
       {
        "id": "320930",
@@ -1375,29 +1666,43 @@
      ],
      "b": [
       {
-       "id": "337442",
-       "name": "Sebastian Oemann Skovgaard",
-       "club": "Mørkøv",
-       "us": false
-      },
-      {
        "id": "355140",
        "name": "Alfred Mejer",
        "club": "Køge",
        "us": false
+      },
+      {
+       "id": "337442",
+       "name": "Sebastian Oemann Skovgaard",
+       "club": "Mørkøv",
+       "us": false
       }
      ],
-     "result": "Solrød Idrætscenter",
-     "win": "",
+     "result": "15/11,15/8",
+     "win": "a",
      "cls": "U15 A"
     },
     {
      "ev": "Herredouble",
      "round": "Pulje 1",
      "no": "",
-     "time": "2026-12-30T13:00",
-     "when": "on 30-12-2026 13:00",
+     "time": "",
+     "when": "",
      "a": [
+      {
+       "id": "352483",
+       "name": "Birk Lund Dujardin",
+       "club": "Hørsholm",
+       "us": true
+      },
+      {
+       "id": "325718",
+       "name": "Alexander Venø Sørensen",
+       "club": "Humlebæk",
+       "us": false
+      }
+     ],
+     "b": [
       {
        "id": "327954",
        "name": "Hjalte B. Stenkjær",
@@ -1411,30 +1716,16 @@
        "us": false
       }
      ],
-     "b": [
-      {
-       "id": "325718",
-       "name": "Alexander Venø Sørensen",
-       "club": "Humlebæk",
-       "us": false
-      },
-      {
-       "id": "352483",
-       "name": "Birk Lund Dujardin",
-       "club": "Hørsholm",
-       "us": true
-      }
-     ],
-     "result": "Solrød Idrætscenter",
-     "win": "",
+     "result": "15/10,15/10",
+     "win": "a",
      "cls": "U15 A"
     },
     {
      "ev": "Herredouble",
      "round": "Pulje 1",
      "no": "",
-     "time": "2026-12-30T14:00",
-     "when": "on 30-12-2026 14:00",
+     "time": "",
+     "when": "",
      "a": [
       {
        "id": "320930",
@@ -1465,54 +1756,54 @@
        "us": false
       }
      ],
-     "result": "Solrød Idrætscenter",
-     "win": "",
+     "result": "15/11,15/7",
+     "win": "a",
      "cls": "U15 A"
     },
     {
      "ev": "Herredouble",
      "round": "Pulje 1",
      "no": "",
-     "time": "2026-12-30T14:00",
-     "when": "on 30-12-2026 14:00",
+     "time": "",
+     "when": "",
      "a": [
-      {
-       "id": "337442",
-       "name": "Sebastian Oemann Skovgaard",
-       "club": "Mørkøv",
-       "us": false
-      },
-      {
-       "id": "355140",
-       "name": "Alfred Mejer",
-       "club": "Køge",
-       "us": false
-      }
-     ],
-     "b": [
-      {
-       "id": "325718",
-       "name": "Alexander Venø Sørensen",
-       "club": "Humlebæk",
-       "us": false
-      },
       {
        "id": "352483",
        "name": "Birk Lund Dujardin",
        "club": "Hørsholm",
        "us": true
+      },
+      {
+       "id": "325718",
+       "name": "Alexander Venø Sørensen",
+       "club": "Humlebæk",
+       "us": false
       }
      ],
-     "result": "Solrød Idrætscenter",
-     "win": "",
+     "b": [
+      {
+       "id": "355140",
+       "name": "Alfred Mejer",
+       "club": "Køge",
+       "us": false
+      },
+      {
+       "id": "337442",
+       "name": "Sebastian Oemann Skovgaard",
+       "club": "Mørkøv",
+       "us": false
+      }
+     ],
+     "result": "15/12,15/9",
+     "win": "a",
      "cls": "U15 A"
     },
     {
      "ev": "Herresingle",
      "round": "Pulje 3",
      "no": "",
-     "time": "2026-12-30T11:30",
-     "when": "on 30-12-2026 11:30",
+     "time": "",
+     "when": "",
      "a": [
       {
        "id": "357481",
@@ -1529,17 +1820,25 @@
        "us": false
       }
      ],
-     "result": "Solrød Idrætscenter",
-     "win": "",
+     "result": "15/12,15/9",
+     "win": "a",
      "cls": "U15 B"
     },
     {
      "ev": "Herresingle",
      "round": "Pulje 3",
      "no": "",
-     "time": "2026-12-30T13:30",
-     "when": "on 30-12-2026 13:30",
+     "time": "",
+     "when": "",
      "a": [
+      {
+       "id": "357481",
+       "name": "Nikolaj Feodor Nilsson",
+       "club": "Hørsholm",
+       "us": true
+      }
+     ],
+     "b": [
       {
        "id": "327425",
        "name": "William E Greenaway-Skive",
@@ -1548,24 +1847,16 @@
        "seed": "3/4"
       }
      ],
-     "b": [
-      {
-       "id": "357481",
-       "name": "Nikolaj Feodor Nilsson",
-       "club": "Hørsholm",
-       "us": true
-      }
-     ],
-     "result": "Solrød Idrætscenter",
-     "win": "",
+     "result": "15/11,16/14",
+     "win": "a",
      "cls": "U15 B"
     },
     {
      "ev": "Herresingle",
      "round": "Pulje 3",
      "no": "",
-     "time": "2026-12-30T14:30",
-     "when": "on 30-12-2026 14:30",
+     "time": "",
+     "when": "",
      "a": [
       {
        "id": "335681",
@@ -1582,8 +1873,8 @@
        "us": true
       }
      ],
-     "result": "Solrød Idrætscenter",
-     "win": "",
+     "result": "15/11,10/15,15/3",
+     "win": "a",
      "cls": "U15 B"
     }
    ],
@@ -1779,8 +2070,6 @@
    "deadline": "2026-12-10",
    "links": [
     "deltagere",
-    "invitation",
-    "program",
     "resultater"
    ],
    "classes": [
@@ -1797,7 +2086,7 @@
      "U19 M"
     ]
    ],
-   "url": "https://www.badmintonplayer.dk/DBF/Turnering/VisResultater/#117292,-8",
+   "url": "https://www.badmintonplayer.dk/DBF/Turnering/VisResultater/#117292,",
    "regUrl": "https://www.badmintonplayer.dk/DBF/Turnering/DeltagerListe/117292",
    "program": true,
    "players": [
@@ -1832,8 +2121,8 @@
      "ev": "Herresingle",
      "round": "Pulje 2",
      "no": "",
-     "time": "2026-12-28T10:30",
-     "when": "ma 28-12-2026 10:30",
+     "time": "",
+     "when": "",
      "a": [
       {
        "id": "336121",
@@ -1850,16 +2139,16 @@
        "us": true
       }
      ],
-     "result": "",
-     "win": "",
+     "result": "15/10,16/14",
+     "win": "a",
      "cls": "U15 M"
     },
     {
      "ev": "Herresingle",
      "round": "Pulje 2",
      "no": "",
-     "time": "2026-12-28T13:30",
-     "when": "ma 28-12-2026 13:30",
+     "time": "",
+     "when": "",
      "a": [
       {
        "id": "326823",
@@ -1877,16 +2166,16 @@
        "us": true
       }
      ],
-     "result": "",
-     "win": "",
+     "result": "15/9,15/12",
+     "win": "a",
      "cls": "U15 M"
     },
     {
      "ev": "Herresingle",
      "round": "Pulje 4",
      "no": "",
-     "time": "2026-12-28T10:30",
-     "when": "ma 28-12-2026 10:30",
+     "time": "",
+     "when": "",
      "a": [
       {
        "id": "324936",
@@ -1903,16 +2192,16 @@
        "us": false
       }
      ],
-     "result": "",
-     "win": "",
+     "result": "15/8,15/6",
+     "win": "a",
      "cls": "U15 M"
     },
     {
      "ev": "Herresingle",
      "round": "Pulje 4",
      "no": "",
-     "time": "2026-12-28T12:00",
-     "when": "ma 28-12-2026 12:00",
+     "time": "",
+     "when": "",
      "a": [
       {
        "id": "324943",
@@ -1930,25 +2219,17 @@
        "us": true
       }
      ],
-     "result": "",
-     "win": "",
+     "result": "15/12,15/12",
+     "win": "a",
      "cls": "U15 M"
     },
     {
      "ev": "Herresingle",
      "round": "Pulje 5",
      "no": "",
-     "time": "2026-12-28T11:00",
-     "when": "ma 28-12-2026 11:00",
+     "time": "",
+     "when": "",
      "a": [
-      {
-       "id": "344335",
-       "name": "Mads Broholm",
-       "club": "Gladsaxe Søborg",
-       "us": false
-      }
-     ],
-     "b": [
       {
        "id": "334106",
        "name": "Malthe Larsen",
@@ -1956,16 +2237,24 @@
        "us": true
       }
      ],
-     "result": "",
-     "win": "",
+     "b": [
+      {
+       "id": "344335",
+       "name": "Mads Broholm (Afbud)",
+       "club": "Gladsaxe Søborg",
+       "us": false
+      }
+     ],
+     "result": "W.O.",
+     "win": "a",
      "cls": "U15 M"
     },
     {
      "ev": "Herresingle",
      "round": "Pulje 5",
      "no": "",
-     "time": "2026-12-28T13:30",
-     "when": "ma 28-12-2026 13:30",
+     "time": "",
+     "when": "",
      "a": [
       {
        "id": "328370",
@@ -1982,31 +2271,57 @@
        "us": true
       }
      ],
-     "result": "",
-     "win": "",
+     "result": "15/12,15/12",
+     "win": "a",
+     "cls": "U15 M"
+    },
+    {
+     "ev": "Herredouble",
+     "round": "Semifinaler",
+     "no": "287",
+     "time": "",
+     "when": "",
+     "a": [
+      {
+       "id": "328456",
+       "name": "Lukas Fridberg Olsen",
+       "club": "Kolding BK",
+       "us": false,
+       "seed": "1"
+      },
+      {
+       "id": "314497",
+       "name": "Simon Nielsen",
+       "club": "Solrød Strand",
+       "us": false,
+       "seed": "1"
+      }
+     ],
+     "b": [
+      {
+       "id": "324944",
+       "name": "August Drescher",
+       "club": "Hørsholm",
+       "us": true
+      },
+      {
+       "id": "334106",
+       "name": "Malthe Larsen",
+       "club": "Hørsholm",
+       "us": true
+      }
+     ],
+     "result": "15/6,15/2",
+     "win": "a",
      "cls": "U15 M"
     },
     {
      "ev": "Herredouble",
      "round": "Pulje 2",
      "no": "",
-     "time": "2026-12-28T15:00",
-     "when": "ma 28-12-2026 15:00",
+     "time": "",
+     "when": "",
      "a": [
-      {
-       "id": "320930",
-       "name": "Julius Tolsøe",
-       "club": "Hørsholm",
-       "us": true
-      },
-      {
-       "id": "324936",
-       "name": "Aksel Schroller Broerson",
-       "club": "Hørsholm",
-       "us": true
-      }
-     ],
-     "b": [
       {
        "id": "326824",
        "name": "Axel Emil Fogelstrøm",
@@ -2020,71 +2335,71 @@
        "us": false
       }
      ],
-     "result": "",
-     "win": "",
+     "b": [
+      {
+       "id": "324936",
+       "name": "Aksel Schroller Broerson",
+       "club": "Hørsholm",
+       "us": true
+      },
+      {
+       "id": "320930",
+       "name": "Julius Tolsøe",
+       "club": "Hørsholm",
+       "us": true
+      }
+     ],
+     "result": "15/7,15/13",
+     "win": "a",
      "cls": "U15 M"
     },
     {
      "ev": "Herredouble",
      "round": "Pulje 2",
      "no": "",
-     "time": "2026-12-28T16:00",
-     "when": "ma 28-12-2026 16:00",
+     "time": "",
+     "when": "",
      "a": [
-      {
-       "id": "324943",
-       "name": "Noah Mulvad",
-       "club": "Solrød Strand",
-       "us": false,
-       "seed": "2"
-      },
       {
        "id": "329024",
        "name": "Noah Ellesøe",
        "club": "Solrød Strand",
        "us": false,
        "seed": "2"
+      },
+      {
+       "id": "324943",
+       "name": "Noah Mulvad",
+       "club": "Solrød Strand",
+       "us": false,
+       "seed": "2"
       }
      ],
      "b": [
-      {
-       "id": "320930",
-       "name": "Julius Tolsøe",
-       "club": "Hørsholm",
-       "us": true
-      },
       {
        "id": "324936",
        "name": "Aksel Schroller Broerson",
        "club": "Hørsholm",
        "us": true
+      },
+      {
+       "id": "320930",
+       "name": "Julius Tolsøe",
+       "club": "Hørsholm",
+       "us": true
       }
      ],
-     "result": "",
-     "win": "",
+     "result": "15/10,15/9",
+     "win": "a",
      "cls": "U15 M"
     },
     {
      "ev": "Herredouble",
      "round": "Pulje 4",
      "no": "",
-     "time": "2026-12-28T15:00",
-     "when": "ma 28-12-2026 15:00",
+     "time": "",
+     "when": "",
      "a": [
-      {
-       "id": "334019",
-       "name": "Sihan Lei",
-       "club": "Taastrup BC",
-       "us": false
-      },
-      {
-       "id": "341406",
-       "name": "Alexander Klausen",
-       "club": "Karlslunde",
-       "us": false
-      }
-     ],
-     "b": [
       {
        "id": "324944",
        "name": "August Drescher",
@@ -2098,17 +2413,45 @@
        "us": true
       }
      ],
-     "result": "",
-     "win": "",
+     "b": [
+      {
+       "id": "341406",
+       "name": "Alexander Klausen",
+       "club": "Karlslunde",
+       "us": false
+      },
+      {
+       "id": "334019",
+       "name": "Sihan Lei",
+       "club": "Taastrup BC",
+       "us": false
+      }
+     ],
+     "result": "15/8,15/11",
+     "win": "a",
      "cls": "U15 M"
     },
     {
      "ev": "Herredouble",
      "round": "Pulje 4",
      "no": "",
-     "time": "2026-12-28T16:00",
-     "when": "ma 28-12-2026 16:00",
+     "time": "",
+     "when": "",
      "a": [
+      {
+       "id": "324944",
+       "name": "August Drescher",
+       "club": "Hørsholm",
+       "us": true
+      },
+      {
+       "id": "334106",
+       "name": "Malthe Larsen",
+       "club": "Hørsholm",
+       "us": true
+      }
+     ],
+     "b": [
       {
        "id": "328570",
        "name": "Alexander Kirk Nielsen",
@@ -2122,7 +2465,17 @@
        "us": false
       }
      ],
-     "b": [
+     "result": "15/10,15/12",
+     "win": "a",
+     "cls": "U15 M"
+    },
+    {
+     "ev": "Herredouble",
+     "round": "Pulje 4",
+     "no": "",
+     "time": "",
+     "when": "",
+     "a": [
       {
        "id": "324944",
        "name": "August Drescher",
@@ -2136,17 +2489,7 @@
        "us": true
       }
      ],
-     "result": "",
-     "win": "",
-     "cls": "U15 M"
-    },
-    {
-     "ev": "Herredouble",
-     "round": "Pulje 4",
-     "no": "",
-     "time": "2026-12-28T17:00",
-     "when": "ma 28-12-2026 17:00",
-     "a": [
+     "b": [
       {
        "id": "322454",
        "name": "Gustav Westergaard Clausen",
@@ -2160,41 +2503,27 @@
        "us": false
       }
      ],
-     "b": [
-      {
-       "id": "324944",
-       "name": "August Drescher",
-       "club": "Hørsholm",
-       "us": true
-      },
-      {
-       "id": "334106",
-       "name": "Malthe Larsen",
-       "club": "Hørsholm",
-       "us": true
-      }
-     ],
-     "result": "",
-     "win": "",
+     "result": "15/12,15/7",
+     "win": "a",
      "cls": "U15 M"
     },
     {
      "ev": "Damedouble",
      "round": "Pulje 2",
      "no": "",
-     "time": "2026-12-28T15:30",
-     "when": "ma 28-12-2026 15:30",
+     "time": "",
+     "when": "",
      "a": [
-      {
-       "id": "322979",
-       "name": "Yrsa Enghave Højlyng",
-       "club": "Humlebæk",
-       "us": false
-      },
       {
        "id": "340971",
        "name": "Ella Brink Sørensen",
        "club": "Lyngby",
+       "us": false
+      },
+      {
+       "id": "322979",
+       "name": "Yrsa Enghave Højlyng",
+       "club": "Humlebæk",
        "us": false
       }
      ],
@@ -2212,30 +2541,30 @@
        "us": true
       }
      ],
-     "result": "",
-     "win": "",
+     "result": "17/15,15/4",
+     "win": "a",
      "cls": "U15 M"
     },
     {
      "ev": "Damedouble",
      "round": "Pulje 2",
      "no": "",
-     "time": "2026-12-28T17:00",
-     "when": "ma 28-12-2026 17:00",
+     "time": "",
+     "when": "",
      "a": [
-      {
-       "id": "331488",
-       "name": "Selma Wang",
-       "club": "Kolding BK",
-       "us": false,
-       "seed": "2"
-      },
       {
        "id": "335927",
        "name": "Johanne Aalykke-Andersen",
        "club": "Odense OBK",
        "us": false,
        "seed": "2"
+      },
+      {
+       "id": "331488",
+       "name": "Selma Wang",
+       "club": "Kolding BK",
+       "us": false,
+       "seed": "2"
       }
      ],
      "b": [
@@ -2252,54 +2581,54 @@
        "us": true
       }
      ],
-     "result": "",
-     "win": "",
+     "result": "15/8,15/5",
+     "win": "a",
      "cls": "U15 M"
     },
     {
      "ev": "Mixdouble",
      "round": "Pulje 1",
      "no": "",
-     "time": "2026-12-28T09:00",
-     "when": "ma 28-12-2026 09:00",
+     "time": "",
+     "when": "",
      "a": [
-      {
-       "id": "319935",
-       "name": "Jasmina Phakinee Sorheng",
-       "club": "Værløse",
-       "us": false
-      },
-      {
-       "id": "320930",
-       "name": "Julius Tolsøe",
-       "club": "Hørsholm",
-       "us": true
-      }
-     ],
-     "b": [
-      {
-       "id": "322979",
-       "name": "Yrsa Enghave Højlyng",
-       "club": "Humlebæk",
-       "us": false
-      },
       {
        "id": "324943",
        "name": "Noah Mulvad",
        "club": "Solrød Strand",
        "us": false
+      },
+      {
+       "id": "322979",
+       "name": "Yrsa Enghave Højlyng",
+       "club": "Humlebæk",
+       "us": false
       }
      ],
-     "result": "",
-     "win": "",
+     "b": [
+      {
+       "id": "320930",
+       "name": "Julius Tolsøe",
+       "club": "Hørsholm",
+       "us": true
+      },
+      {
+       "id": "319935",
+       "name": "Jasmina Phakinee Sorheng",
+       "club": "Værløse",
+       "us": false
+      }
+     ],
+     "result": "15/7,15/10",
+     "win": "a",
      "cls": "U15 M"
     },
     {
      "ev": "Mixdouble",
      "round": "Pulje 1",
      "no": "",
-     "time": "2026-12-28T09:00",
-     "when": "ma 28-12-2026 09:00",
+     "time": "",
+     "when": "",
      "a": [
       {
        "id": "328370",
@@ -2318,28 +2647,28 @@
      ],
      "b": [
       {
-       "id": "329183",
-       "name": "Leonora Birkelund",
-       "club": "Badminton Roskilde",
-       "us": false
-      },
-      {
        "id": "334106",
        "name": "Malthe Larsen",
        "club": "Hørsholm",
        "us": true
+      },
+      {
+       "id": "329183",
+       "name": "Leonora Birkelund",
+       "club": "Badminton Roskilde",
+       "us": false
       }
      ],
-     "result": "",
-     "win": "",
+     "result": "15/10,15/9",
+     "win": "a",
      "cls": "U15 M"
     },
     {
      "ev": "Mixdouble",
      "round": "Pulje 1",
      "no": "",
-     "time": "2026-12-28T10:00",
-     "when": "ma 28-12-2026 10:00",
+     "time": "",
+     "when": "",
      "a": [
       {
        "id": "328370",
@@ -2358,96 +2687,96 @@
      ],
      "b": [
       {
-       "id": "319935",
-       "name": "Jasmina Phakinee Sorheng",
-       "club": "Værløse",
-       "us": false
-      },
-      {
        "id": "320930",
        "name": "Julius Tolsøe",
        "club": "Hørsholm",
        "us": true
+      },
+      {
+       "id": "319935",
+       "name": "Jasmina Phakinee Sorheng",
+       "club": "Værløse",
+       "us": false
       }
      ],
-     "result": "",
-     "win": "",
+     "result": "15/7,15/7",
+     "win": "a",
      "cls": "U15 M"
     },
     {
      "ev": "Mixdouble",
      "round": "Pulje 1",
      "no": "",
-     "time": "2026-12-28T10:00",
-     "when": "ma 28-12-2026 10:00",
+     "time": "",
+     "when": "",
      "a": [
-      {
-       "id": "322979",
-       "name": "Yrsa Enghave Højlyng",
-       "club": "Humlebæk",
-       "us": false
-      },
       {
        "id": "324943",
        "name": "Noah Mulvad",
        "club": "Solrød Strand",
        "us": false
+      },
+      {
+       "id": "322979",
+       "name": "Yrsa Enghave Højlyng",
+       "club": "Humlebæk",
+       "us": false
       }
      ],
      "b": [
-      {
-       "id": "329183",
-       "name": "Leonora Birkelund",
-       "club": "Badminton Roskilde",
-       "us": false
-      },
       {
        "id": "334106",
        "name": "Malthe Larsen",
        "club": "Hørsholm",
        "us": true
+      },
+      {
+       "id": "329183",
+       "name": "Leonora Birkelund",
+       "club": "Badminton Roskilde",
+       "us": false
       }
      ],
-     "result": "",
-     "win": "",
+     "result": "15/6,9/15,15/4",
+     "win": "a",
      "cls": "U15 M"
     },
     {
      "ev": "Mixdouble",
      "round": "Pulje 1",
      "no": "",
-     "time": "2026-12-28T10:30",
-     "when": "ma 28-12-2026 10:30",
+     "time": "",
+     "when": "",
      "a": [
-      {
-       "id": "319935",
-       "name": "Jasmina Phakinee Sorheng",
-       "club": "Værløse",
-       "us": false
-      },
       {
        "id": "320930",
        "name": "Julius Tolsøe",
        "club": "Hørsholm",
        "us": true
+      },
+      {
+       "id": "319935",
+       "name": "Jasmina Phakinee Sorheng",
+       "club": "Værløse",
+       "us": false
       }
      ],
      "b": [
-      {
-       "id": "329183",
-       "name": "Leonora Birkelund",
-       "club": "Badminton Roskilde",
-       "us": false
-      },
       {
        "id": "334106",
        "name": "Malthe Larsen",
        "club": "Hørsholm",
        "us": true
+      },
+      {
+       "id": "329183",
+       "name": "Leonora Birkelund",
+       "club": "Badminton Roskilde",
+       "us": false
       }
      ],
-     "result": "",
-     "win": "",
+     "result": "15/11,16/14",
+     "win": "a",
      "cls": "U15 M"
     }
    ],
@@ -2590,8 +2919,7 @@
    "links": [
     "invitation",
     "program",
-    "resultater",
-    "tilmelding"
+    "resultater"
    ],
    "classes": [
     [
@@ -2627,6 +2955,36 @@
       {
        "id": "324944",
        "name": "August Drescher",
+       "club": "Hørsholm",
+       "us": true
+      }
+     ],
+     "cls": "U15 M"
+    },
+    {
+     "ev": "Herresingle",
+     "players": [
+      {
+       "id": "324936",
+       "name": "Aksel Schroller Broerson",
+       "club": "Hørsholm",
+       "us": true
+      }
+     ],
+     "cls": "U15 M"
+    },
+    {
+     "ev": "Herredouble",
+     "players": [
+      {
+       "id": "334106",
+       "name": "Malthe Larsen",
+       "club": "Hørsholm",
+       "us": true
+      },
+      {
+       "id": "324936",
+       "name": "Aksel Schroller Broerson",
        "club": "Hørsholm",
        "us": true
       }
@@ -2706,7 +3064,7 @@
      "cls": "U15 M"
     }
    ],
-   "regAt": "2026-12-24T20:50:55Z"
+   "regAt": "2026-12-30T21:39:56Z"
   }
  ]
 }
