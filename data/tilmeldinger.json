@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T08:15:14+00:00",
+ "updated": "2026-12-30T08:30:29+00:00",
  "status": [
   {
    "e": "m:507825",
@@ -35,6 +35,13 @@
    "n": "Anders Vedsted Nørrelund",
    "s": "ja",
    "ts": "2026-10-25T14:49:24.193Z"
+  },
+  {
+   "e": "m:507832",
+   "p": "12992",
+   "n": "Henriette Stang Hellen",
+   "s": "ja",
+   "ts": "2026-12-30T08:24:08.217Z"
   },
   {
    "e": "m:509692",
@@ -84,6 +91,13 @@
    "n": "Gitte Kruse",
    "s": "nej",
    "ts": "2026-12-11T14:26:43.384Z"
+  },
+  {
+   "e": "m:509699",
+   "p": "12992",
+   "n": "Henriette Stang Hellen",
+   "s": "ja",
+   "ts": "2026-12-30T08:24:07.897Z"
   },
   {
    "e": "m:510396",
@@ -1367,6 +1381,20 @@
    "ts": "2026-12-20T20:51:45.082Z"
   },
   {
+   "e": "t:2027-01-05:Senior",
+   "p": "12992",
+   "n": "Henriette Stang Hellen",
+   "s": "ja",
+   "ts": "2026-12-30T08:20:09.150Z"
+  },
+  {
+   "e": "t:2027-01-07:Senior",
+   "p": "12992",
+   "n": "Henriette Stang Hellen",
+   "s": "ja",
+   "ts": "2026-12-30T08:20:09.929Z"
+  },
+  {
    "e": "t:2027-01-08:Ungdom:Bredde 3",
    "p": "n:albert-klint-henneberg",
    "n": "Albert Klint Henneberg",
@@ -1379,6 +1407,20 @@
    "n": "Albert Klint Henneberg",
    "s": "ja",
    "ts": "2026-12-27T10:37:26.190Z"
+  },
+  {
+   "e": "t:2027-01-12:Senior",
+   "p": "12992",
+   "n": "Henriette Stang Hellen",
+   "s": "ja",
+   "ts": "2026-12-30T08:20:28.214Z"
+  },
+  {
+   "e": "t:2027-01-14:Senior",
+   "p": "12992",
+   "n": "Henriette Stang Hellen",
+   "s": "ja",
+   "ts": "2026-12-30T08:20:29.581Z"
   },
   {
    "e": "t:2027-01-15:Ungdom:Bredde 3",
