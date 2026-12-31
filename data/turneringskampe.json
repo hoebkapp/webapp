@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T13:28:09Z",
+ "updated": "2026-12-31T21:31:06Z",
  "club": "1151",
  "tournaments": [
   {
@@ -3367,7 +3367,135 @@
      "cls": "U15 M"
     }
    ],
-   "regAt": "2026-12-30T21:39:56Z"
+   "regAt": "2026-12-31T21:31:06Z"
+  },
+  {
+   "id": "118114",
+   "name": "Hvidovre",
+   "start": "2027-01-09",
+   "end": "2027-01-10",
+   "deadline": "2026-12-24",
+   "links": [
+    "invitation",
+    "program",
+    "resultater"
+   ],
+   "classes": [
+    [
+     "118114",
+     "U11 A"
+    ],
+    [
+     "118115",
+     "U11 B"
+    ],
+    [
+     "118116",
+     "U13 B"
+    ],
+    [
+     "118117",
+     "U13 C"
+    ]
+   ],
+   "url": "https://www.badmintonplayer.dk/DBF/Turnering/VisResultater/#118114,-8",
+   "regUrl": "https://www.badmintonplayer.dk/DBF/Turnering/DeltagerListe/118114",
+   "program": true,
+   "players": [
+    {
+     "id": "357023",
+     "name": "Ellie Schroller Broerson",
+     "cls": "U13 C"
+    }
+   ],
+   "matches": [
+    {
+     "ev": "Damesingle",
+     "round": "Pulje 2",
+     "no": "",
+     "time": "2027-01-10T09:25",
+     "when": "sø 10-01-2027 09:25",
+     "a": [
+      {
+       "id": "355508",
+       "name": "Sofie Yaxin Zhu",
+       "club": "Lyngby",
+       "us": false
+      }
+     ],
+     "b": [
+      {
+       "id": "357023",
+       "name": "Ellie Schroller Broerson",
+       "club": "Hørsholm",
+       "us": true
+      }
+     ],
+     "result": "",
+     "win": "",
+     "cls": "U13 C"
+    },
+    {
+     "ev": "Damesingle",
+     "round": "Pulje 2",
+     "no": "",
+     "time": "2027-01-10T11:05",
+     "when": "sø 10-01-2027 11:05",
+     "a": [
+      {
+       "id": "347503",
+       "name": "Anna Zhao",
+       "club": "Lyngby",
+       "us": false,
+       "seed": "2"
+      }
+     ],
+     "b": [
+      {
+       "id": "357023",
+       "name": "Ellie Schroller Broerson",
+       "club": "Hørsholm",
+       "us": true
+      }
+     ],
+     "result": "",
+     "win": "",
+     "cls": "U13 C"
+    }
+   ],
+   "regs": [
+    {
+     "ev": "Damesingle",
+     "players": [
+      {
+       "id": "357023",
+       "name": "Ellie Schroller Broerson",
+       "club": "Hørsholm",
+       "us": true
+      }
+     ],
+     "cls": "U13 C"
+    },
+    {
+     "ev": "Mixdouble",
+     "players": [
+      {
+       "id": "360098",
+       "name": "Mathias Mønsted Nybroe",
+       "club": "Nivå-Kokkedal",
+       "us": false
+      },
+      {
+       "id": "357023",
+       "name": "Ellie Schroller Broerson",
+       "club": "Hørsholm",
+       "us": true
+      }
+     ],
+     "cls": "U13 C"
+    }
+   ],
+   "regAt": "2026-12-31T21:31:06Z"
   }
  ]
 }
