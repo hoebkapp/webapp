@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T21:31:06Z",
+ "updated": "2027-01-01T13:56:44Z",
  "club": "1151",
  "tournaments": [
   {
@@ -2489,12 +2489,98 @@
    "regAt": "2026-12-24T12:47:02Z"
   },
   {
+   "id": "117329",
+   "name": "Slangerup",
+   "start": "2027-01-09",
+   "end": "2027-01-10",
+   "deadline": "2026-12-24",
+   "links": [
+    "deltagere",
+    "invitation"
+   ],
+   "classes": [
+    [
+     "117329",
+     "SEN+30 A"
+    ],
+    [
+     "117330",
+     "SEN+30 B"
+    ],
+    [
+     "117331",
+     "SEN+30 C"
+    ],
+    [
+     "117332",
+     "SEN+30 D"
+    ]
+   ],
+   "url": "",
+   "regUrl": "https://www.badmintonplayer.dk/DBF/Turnering/DeltagerListe/117329",
+   "program": false,
+   "players": [],
+   "matches": [],
+   "regs": [
+    {
+     "ev": "Damedouble",
+     "players": [
+      {
+       "id": "337294",
+       "name": "Julie Bille Rannes",
+       "club": "Hørsholm",
+       "us": true
+      },
+      {
+       "id": "339514",
+       "name": "Sutthita Høybye",
+       "club": "Hørsholm",
+       "us": true
+      }
+     ],
+     "cls": "SEN+30 A"
+    },
+    {
+     "ev": "Herredouble",
+     "players": [
+      {
+       "id": "360548",
+       "name": "MUHAMMAD MOHSIN Ali KHAN",
+       "club": "Hørsholm",
+       "us": true
+      }
+     ],
+     "cls": "SEN+30 B"
+    },
+    {
+     "ev": "Herredouble",
+     "players": [
+      {
+       "id": "309153",
+       "name": "Mark saejueng",
+       "club": "Hørsholm",
+       "us": true
+      },
+      {
+       "id": "339512",
+       "name": "Anders Franck Berger Christensen",
+       "club": "Hørsholm",
+       "us": true
+      }
+     ],
+     "cls": "SEN+30 C"
+    }
+   ],
+   "regAt": "2027-01-01T13:56:44Z"
+  },
+  {
    "id": "117777",
    "name": "Badminton Roskilde",
    "start": "2027-01-09",
    "end": "2027-01-10",
    "deadline": "2026-12-24",
    "links": [
+    "deltagere",
     "invitation",
     "program",
     "resultater"
@@ -3376,6 +3462,7 @@
    "end": "2027-01-10",
    "deadline": "2026-12-24",
    "links": [
+    "deltagere",
     "invitation",
     "program",
     "resultater"
@@ -3496,6 +3583,61 @@
     }
    ],
    "regAt": "2026-12-31T21:31:06Z"
+  },
+  {
+   "id": "118386",
+   "name": "abc Aalborg: Puljeturnering i single",
+   "start": "2027-01-09",
+   "end": "2027-01-10",
+   "deadline": "2026-12-24",
+   "links": [
+    "deltagere",
+    "invitation"
+   ],
+   "classes": [
+    [
+     "118386",
+     "U17 E"
+    ]
+   ],
+   "url": "",
+   "regUrl": "https://www.badmintonplayer.dk/DBF/Turnering/DeltagerListe/118386",
+   "program": false,
+   "players": [],
+   "matches": [],
+   "regs": [
+    {
+     "ev": "Damesingle",
+     "players": [
+      {
+       "id": "328467",
+       "name": "Mathilde Baldvinsson Frewald",
+       "club": "Hørsholm",
+       "us": true
+      }
+     ],
+     "cls": "U17 E"
+    },
+    {
+     "ev": "Damedouble",
+     "players": [
+      {
+       "id": "328467",
+       "name": "Mathilde Baldvinsson Frewald",
+       "club": "Hørsholm",
+       "us": true
+      },
+      {
+       "id": "305587",
+       "name": "Eva Vangsgaard Lund",
+       "club": "Solrød Strand",
+       "us": false
+      }
+     ],
+     "cls": "U17 E"
+    }
+   ],
+   "regAt": "2027-01-01T13:56:44Z"
   }
  ]
 }
