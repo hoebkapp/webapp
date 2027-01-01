@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T21:15:23+00:00",
+ "updated": "2027-01-01T21:30:15+00:00",
  "status": [
   {
    "e": "m:507825",
@@ -1400,6 +1400,13 @@
    "n": "Albert Klint Henneberg",
    "s": "ja",
    "ts": "2026-12-27T10:37:24.242Z"
+  },
+  {
+   "e": "t:2027-01-10:Veteran",
+   "p": "339512",
+   "n": "Anders Franck Berger Christensen",
+   "s": "nej",
+   "ts": "2027-01-01T21:20:29.085Z"
   },
   {
    "e": "t:2027-01-11:Ungdom:Bredde 3",
