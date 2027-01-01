@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T21:45:16+00:00",
+ "updated": "2027-01-01T00:00:19+00:00",
  "scriptVersion": "2026-12-15.2",
  "latest": {
   "players": 128,
@@ -1161,6 +1161,23 @@
    "admins": 8,
    "parents": 68,
    "date": "2026-12-31"
+  },
+  {
+   "players": 128,
+   "emails": 115,
+   "loggedIn": 180,
+   "active7": 27,
+   "active30": 82,
+   "followers": 30,
+   "teamFollows": 37,
+   "tourFollows": 2,
+   "pushDevices": 17,
+   "pushUsers": 14,
+   "mailOff": 2,
+   "leaders": 11,
+   "admins": 8,
+   "parents": 68,
+   "date": "2027-01-01"
   }
  ]
 }
